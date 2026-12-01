@@ -1,0 +1,86 @@
+[
+  {
+    "item": "안내문",
+    "revised_days": 10,
+    "check_days": 2,
+    "subject": "안내문 디지털화 전체 기간",
+    "summary": "안내문의 변경 후 전체 디지털화 기간은 32일입니다."
+  },
+  {
+    "item": "회의록",
+    "revised_days": 11,
+    "check_days": 2,
+    "subject": "회의록 디지털화 전체 기간 안내",
+    "summary": "회의록 변경 후 전체 디지털화 기간은 13일입니다."
+  },
+  {
+    "item": "안내문",
+    "revised_days": 14,
+    "check_days": 2,
+    "subject": "안내문 변경 디지털화 전체 기간 안내",
+    "summary": "안내문 변경 디지털화 전체 기간은 14일입니다."
+  },
+  {
+    "item": "회의록",
+    "revised_days": 10,
+    "check_days": 2,
+    "subject": "회의록 디지털화 전체 기간 안내",
+    "summary": "회의록 디지털화 변경 후 전체 기간은 12일입니다."
+  },
+  {
+    "item": "안내문",
+    "revised_days": 14,
+    "check_days": 2,
+    "subject": "안내문 디지털화 전체 기간 안내",
+    "summary": "변경 후 전체 디지털화 기간은 22일입니다."
+  },
+  {
+    "item": "안내문",
+    "revised_days": 14,
+    "check_days": 3,
+    "subject": "안내문 디지털화 전체 기간 안내",
+    "summary": "변경 후 안내문의 전체 디지털화 기간은 14일입니다."
+  },
+  {
+    "item": "안내문",
+    "revised_days": 12,
+    "check_days": 2,
+    "subject": "안내문 디지털화 전체 기간",
+    "summary": "안내문의 변경 후 전체 디지털화 기간은 2일입니다."
+  },
+  {
+    "item": "회의록",
+    "revised_days": 13,
+    "check_days": 3,
+    "subject": "회의록 디지털화 전체 기간 안내",
+    "summary": "회의록 변경 후 전체 디지털화 기간은 13일입니다."
+  },
+  {
+    "item": "회의록",
+    "revised_days": 12,
+    "check_days": 2,
+    "subject": "회의록 digitalization schedule",
+    "summary": "회의록 디지털화 기간은 변경 후 12일이다."
+  },
+  {
+    "item": "회의록",
+    "revised_days": 12,
+    "check_days": 3,
+    "subject": "회의록 디지털화 전체 기간 안내",
+    "summary": "회의록 디지털화 변경 후 전체 기간은 12일입니다."
+  },
+  {
+    "item": "회의록",
+    "revised_days": 13,
+    "check_days": 4,
+    "subject": "회의록 디지털화 전체 기간 안내",
+    "summary": "회의록의 전체 디지털화 기간은 17일입니다."
+  },
+  {
+    "item": "신청서",
+    "revised_days": 10,
+    "check_days": 4,
+    "subject": "신청서 디지털화 전체 기간 안내",
+    "summary": "신청서 변경 후 전체 디지털화 기간은 10일입니다."
+  }
+]

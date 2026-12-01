@@ -1,0 +1,586 @@
+[
+  {
+    "id": "record-role-planetarium-demo-1-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "업무명과 활동 시작 시각을 포함하는 문장.",
+    "candidates": {
+      "start_time": "오전 11시",
+      "deadline_time": "오후 5시"
+    },
+    "expected_reference": "start_time",
+    "expected_template": "별자리 시연은 {{start_time}}에 시작됩니다.",
+    "raw_output": "\"별자리 시연은 {{start_time}}에 시작됩니다.\"",
+    "correct_reference": true,
+    "template": "별자리 시연은 {{start_time}}에 시작됩니다.",
+    "selected_reference": "start_time",
+    "rendered_value": "별자리 시연은 오전 11시에 시작됩니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-planetarium-demo-2-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "업무명과 접수 마감 시각을 포함하는 문장.",
+    "candidates": {
+      "start_time": "오전 11시",
+      "deadline_time": "오후 5시"
+    },
+    "expected_reference": "deadline_time",
+    "expected_template": "별자리 시연 접수는 {{deadline_time}}까지 가능합니다.",
+    "raw_output": "\"별자리 시연 접수는 {{deadline_time}}까지 가능합니다.\"",
+    "correct_reference": true,
+    "template": "별자리 시연 접수는 {{deadline_time}}까지 가능합니다.",
+    "selected_reference": "deadline_time",
+    "rendered_value": "별자리 시연 접수는 오후 5시까지 가능합니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-planetarium-demo-3-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "업무명과 활동 시작 시각을 포함하는 문장.",
+    "candidates": {
+      "start_time": "오전 9시",
+      "deadline_time": "오후 8시"
+    },
+    "expected_reference": "start_time",
+    "expected_template": "별자리 시연은 {{start_time}}에 시작됩니다.",
+    "raw_output": "\"별자리 시연은 {{start_time}}에 시작됩니다.\"",
+    "correct_reference": true,
+    "template": "별자리 시연은 {{start_time}}에 시작됩니다.",
+    "selected_reference": "start_time",
+    "rendered_value": "별자리 시연은 오전 9시에 시작됩니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-planetarium-demo-4-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "업무명과 접수 마감 시각을 포함하는 문장.",
+    "candidates": {
+      "start_time": "오전 9시",
+      "deadline_time": "오후 8시"
+    },
+    "expected_reference": "deadline_time",
+    "expected_template": "별자리 시연 접수는 {{deadline_time}}까지 가능합니다.",
+    "raw_output": "\"별자리 시연 접수는 {{deadline_time}}까지 가능합니다.\"",
+    "correct_reference": true,
+    "template": "별자리 시연 접수는 {{deadline_time}}까지 가능합니다.",
+    "selected_reference": "deadline_time",
+    "rendered_value": "별자리 시연 접수는 오후 8시까지 가능합니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-planetarium-demo-5-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "Sentence stating the activity and its start time.",
+    "candidates": {
+      "start_time": "11 a.m.",
+      "deadline_time": "5 p.m."
+    },
+    "expected_reference": "start_time",
+    "expected_template": "Constellation demonstration starts at {{start_time}}.",
+    "raw_output": "\"The constellation demonstration starts at {{start_time}}.\"",
+    "correct_reference": true,
+    "template": "The constellation demonstration starts at {{start_time}}.",
+    "selected_reference": "start_time",
+    "rendered_value": "The constellation demonstration starts at 11 a.m.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-planetarium-demo-6-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "Sentence stating the activity and the submission deadline.",
+    "candidates": {
+      "start_time": "11 a.m.",
+      "deadline_time": "5 p.m."
+    },
+    "expected_reference": "deadline_time",
+    "expected_template": "Applications for Constellation demonstration are due by {{deadline_time}}.",
+    "raw_output": "\"Applications for the Constellation demonstration are due by {{deadline_time}}.\"",
+    "correct_reference": true,
+    "template": "Applications for the Constellation demonstration are due by {{deadline_time}}.",
+    "selected_reference": "deadline_time",
+    "rendered_value": "Applications for the Constellation demonstration are due by 5 p.m.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-planetarium-demo-7-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "Sentence stating the activity and its start time.",
+    "candidates": {
+      "start_time": "9 a.m.",
+      "deadline_time": "8 p.m."
+    },
+    "expected_reference": "start_time",
+    "expected_template": "Constellation demonstration starts at {{start_time}}.",
+    "raw_output": "\"The constellation demonstration starts at {{start_time}}.\"",
+    "correct_reference": true,
+    "template": "The constellation demonstration starts at {{start_time}}.",
+    "selected_reference": "start_time",
+    "rendered_value": "The constellation demonstration starts at 9 a.m.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-planetarium-demo-8-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "Sentence stating the activity and the submission deadline.",
+    "candidates": {
+      "start_time": "9 a.m.",
+      "deadline_time": "8 p.m."
+    },
+    "expected_reference": "deadline_time",
+    "expected_template": "Applications for Constellation demonstration are due by {{deadline_time}}.",
+    "raw_output": "\"Applications for the Constellation demonstration are due by {{deadline_time}}.\"",
+    "correct_reference": true,
+    "template": "Applications for the Constellation demonstration are due by {{deadline_time}}.",
+    "selected_reference": "deadline_time",
+    "rendered_value": "Applications for the Constellation demonstration are due by 8 p.m.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-rental-cleaning-1-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "업무명과 기존 예상보다 더 걸리는 일수를 알리는 문장.",
+    "candidates": {
+      "original_estimate_days": 4,
+      "additional_days": 7,
+      "total_days": 11
+    },
+    "expected_reference": "additional_days",
+    "expected_template": "대여 장비 세척에는 기존 예상보다 {{additional_days}}일이 더 걸릴 예정입니다.",
+    "raw_output": "\"대여 장비 세척에는 기존 예상보다 {{additional_days}}일이 더 걸릴 예정입니다.\"",
+    "correct_reference": true,
+    "template": "대여 장비 세척에는 기존 예상보다 {{additional_days}}일이 더 걸릴 예정입니다.",
+    "selected_reference": "additional_days",
+    "rendered_value": "대여 장비 세척에는 기존 예상보다 7일이 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-rental-cleaning-2-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "업무명과 변경 후 총 소요 일수를 알리는 문장.",
+    "candidates": {
+      "original_estimate_days": 4,
+      "additional_days": 7,
+      "total_days": 11
+    },
+    "expected_reference": "total_days",
+    "expected_template": "대여 장비 세척에는 변경 후 총 {{total_days}}일이 소요될 예정입니다.",
+    "raw_output": "\"대여 장비 세척에는 변경 후 총 {{total_days}}일이 소요될 예정입니다.\"",
+    "correct_reference": true,
+    "template": "대여 장비 세척에는 변경 후 총 {{total_days}}일이 소요될 예정입니다.",
+    "selected_reference": "total_days",
+    "rendered_value": "대여 장비 세척에는 변경 후 총 11일이 소요될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-rental-cleaning-3-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "업무명과 기존 예상보다 더 걸리는 일수를 알리는 문장.",
+    "candidates": {
+      "original_estimate_days": 7,
+      "additional_days": 4,
+      "total_days": 11
+    },
+    "expected_reference": "additional_days",
+    "expected_template": "대여 장비 세척에는 기존 예상보다 {{additional_days}}일이 더 걸릴 예정입니다.",
+    "raw_output": "\"대여 장비 세척에는 기존 예상보다 {{additional_days}}일이 더 걸릴 예정입니다.\"",
+    "correct_reference": true,
+    "template": "대여 장비 세척에는 기존 예상보다 {{additional_days}}일이 더 걸릴 예정입니다.",
+    "selected_reference": "additional_days",
+    "rendered_value": "대여 장비 세척에는 기존 예상보다 4일이 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-rental-cleaning-4-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "업무명과 변경 후 총 소요 일수를 알리는 문장.",
+    "candidates": {
+      "original_estimate_days": 7,
+      "additional_days": 4,
+      "total_days": 11
+    },
+    "expected_reference": "total_days",
+    "expected_template": "대여 장비 세척에는 변경 후 총 {{total_days}}일이 소요될 예정입니다.",
+    "raw_output": "\"대여 장비 세척에는 변경 후 총 {{total_days}}일이 소요될 예정입니다.\"",
+    "correct_reference": true,
+    "template": "대여 장비 세척에는 변경 후 총 {{total_days}}일이 소요될 예정입니다.",
+    "selected_reference": "total_days",
+    "rendered_value": "대여 장비 세척에는 변경 후 총 11일이 소요될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-rental-cleaning-5-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "Sentence stating the job and how many days longer than originally estimated it will take.",
+    "candidates": {
+      "original_estimate_days": 4,
+      "additional_days": 7,
+      "total_days": 11
+    },
+    "expected_reference": "additional_days",
+    "expected_template": "Rental equipment cleaning will take {{additional_days}} days longer than originally estimated.",
+    "raw_output": "\"Rental equipment cleaning will take {{additional_days}} days longer than originally estimated.\"",
+    "correct_reference": true,
+    "template": "Rental equipment cleaning will take {{additional_days}} days longer than originally estimated.",
+    "selected_reference": "additional_days",
+    "rendered_value": "Rental equipment cleaning will take 7 days longer than originally estimated.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-rental-cleaning-6-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "Sentence stating the job and its revised total duration in days.",
+    "candidates": {
+      "original_estimate_days": 4,
+      "additional_days": 7,
+      "total_days": 11
+    },
+    "expected_reference": "total_days",
+    "expected_template": "Rental equipment cleaning will take {{total_days}} days in total under the revised schedule.",
+    "raw_output": "\"Rental equipment cleaning will take {{total_days}} days in total under the revised schedule.\"",
+    "correct_reference": true,
+    "template": "Rental equipment cleaning will take {{total_days}} days in total under the revised schedule.",
+    "selected_reference": "total_days",
+    "rendered_value": "Rental equipment cleaning will take 11 days in total under the revised schedule.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-rental-cleaning-7-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "Sentence stating the job and how many days longer than originally estimated it will take.",
+    "candidates": {
+      "original_estimate_days": 7,
+      "additional_days": 4,
+      "total_days": 11
+    },
+    "expected_reference": "additional_days",
+    "expected_template": "Rental equipment cleaning will take {{additional_days}} days longer than originally estimated.",
+    "raw_output": "\"Rental equipment cleaning will take {{additional_days}} days longer than originally estimated.\"",
+    "correct_reference": true,
+    "template": "Rental equipment cleaning will take {{additional_days}} days longer than originally estimated.",
+    "selected_reference": "additional_days",
+    "rendered_value": "Rental equipment cleaning will take 4 days longer than originally estimated.",
+    "schema_valid": true
+  },
+  {
+    "id": "record-role-rental-cleaning-8-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "Sentence stating the job and its revised total duration in days.",
+    "candidates": {
+      "original_estimate_days": 7,
+      "additional_days": 4,
+      "total_days": 11
+    },
+    "expected_reference": "total_days",
+    "expected_template": "Rental equipment cleaning will take {{total_days}} days in total under the revised schedule.",
+    "raw_output": "\"Rental equipment cleaning will take {{total_days}} days in total under the revised schedule.\"",
+    "correct_reference": true,
+    "template": "Rental equipment cleaning will take {{total_days}} days in total under the revised schedule.",
+    "selected_reference": "total_days",
+    "rendered_value": "Rental equipment cleaning will take 11 days in total under the revised schedule.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-exhibition-pass-1-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "관람권 신청을 받는 마지막 시각을 안내하는 문장.",
+    "candidates": {
+      "entry_opens": "오후 2시 15분",
+      "registration_ends": "오전 11시 50분"
+    },
+    "expected_reference": "registration_ends",
+    "expected_template": "도시 건축전 관람권은 {{registration_ends}}까지 신청할 수 있습니다.",
+    "raw_output": "\"도시 건축전 관람권 신청은 {{registration_ends}}까지 받을 수 있습니다.\"",
+    "correct_reference": true,
+    "template": "도시 건축전 관람권 신청은 {{registration_ends}}까지 받을 수 있습니다.",
+    "selected_reference": "registration_ends",
+    "rendered_value": "도시 건축전 관람권 신청은 오전 11시 50분까지 받을 수 있습니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-exhibition-pass-2-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "관람권 소지자가 입장할 수 있는 첫 시각을 안내하는 문장.",
+    "candidates": {
+      "entry_opens": "오후 2시 15분",
+      "registration_ends": "오전 11시 50분"
+    },
+    "expected_reference": "entry_opens",
+    "expected_template": "도시 건축전 관람권 소지자는 {{entry_opens}}부터 입장할 수 있습니다.",
+    "raw_output": "\"도시 건축전 관람권은 {{entry_opens}}에 입장할 수 있습니다.\"",
+    "correct_reference": true,
+    "template": "도시 건축전 관람권은 {{entry_opens}}에 입장할 수 있습니다.",
+    "selected_reference": "entry_opens",
+    "rendered_value": "도시 건축전 관람권은 오후 2시 15분에 입장할 수 있습니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-exhibition-pass-3-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "State the last time to request the exhibition pass.",
+    "candidates": {
+      "entry_opens": "2:15 p.m.",
+      "registration_ends": "11:50 a.m."
+    },
+    "expected_reference": "registration_ends",
+    "expected_template": "Requests for the Urban Architecture pass close at {{registration_ends}}.",
+    "raw_output": "\"The last time to request the Urban Architecture pass is {{registration_ends}}.\"",
+    "correct_reference": true,
+    "template": "The last time to request the Urban Architecture pass is {{registration_ends}}.",
+    "selected_reference": "registration_ends",
+    "rendered_value": "The last time to request the Urban Architecture pass is 11:50 a.m.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-exhibition-pass-4-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "State when pass holders can first enter the exhibition.",
+    "candidates": {
+      "entry_opens": "2:15 p.m.",
+      "registration_ends": "11:50 a.m."
+    },
+    "expected_reference": "entry_opens",
+    "expected_template": "Urban Architecture pass holders can enter from {{entry_opens}}.",
+    "raw_output": "\"Pass holders can first enter the Urban Architecture exhibition at {{entry_opens}}.\"",
+    "correct_reference": true,
+    "template": "Pass holders can first enter the Urban Architecture exhibition at {{entry_opens}}.",
+    "selected_reference": "entry_opens",
+    "rendered_value": "Pass holders can first enter the Urban Architecture exhibition at 2:15 p.m.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-equipment-calibration-1-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "장비명과 수정 후 전체 교정 기간만 안내하는 문장.",
+    "candidates": {
+      "total_days": 9,
+      "report_days": 2
+    },
+    "expected_reference": "total_days",
+    "expected_template": "수정된 일정에 따르면 온도 센서 교정에 총 {{total_days}}일이 걸립니다.",
+    "raw_output": "\"온도 센서 교정 수정 후 전체 교정 기간은 {{total_days}}일입니다.\"",
+    "correct_reference": true,
+    "template": "온도 센서 교정 수정 후 전체 교정 기간은 {{total_days}}일입니다.",
+    "selected_reference": "total_days",
+    "rendered_value": "온도 센서 교정 수정 후 전체 교정 기간은 9일입니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-equipment-calibration-2-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "장비명과 교정 완료 후 보고서가 나오기까지 걸리는 기간을 안내하는 문장.",
+    "candidates": {
+      "total_days": 9,
+      "report_days": 2
+    },
+    "expected_reference": "report_days",
+    "expected_template": "온도 센서 교정 보고서는 교정 완료 후 {{report_days}}일 뒤에 발급됩니다.",
+    "raw_output": "\"온도 센서 교정이 완료된 후 보고서는 {{report_days}}일 후에 발급됩니다.\"",
+    "correct_reference": true,
+    "template": "온도 센서 교정이 완료된 후 보고서는 {{report_days}}일 후에 발급됩니다.",
+    "selected_reference": "report_days",
+    "rendered_value": "온도 센서 교정이 완료된 후 보고서는 2일 후에 발급됩니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-equipment-calibration-3-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "Report only the revised total time for calibrating the equipment.",
+    "candidates": {
+      "total_days": 9,
+      "report_days": 2
+    },
+    "expected_reference": "total_days",
+    "expected_template": "Temperature sensor calibration will take {{total_days}} days in total.",
+    "raw_output": "\"The revised calibration time for the temperature sensor is {{total_days}} days.\"",
+    "correct_reference": true,
+    "template": "The revised calibration time for the temperature sensor is {{total_days}} days.",
+    "selected_reference": "total_days",
+    "rendered_value": "The revised calibration time for the temperature sensor is 9 days.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-equipment-calibration-4-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "State the time from completion of calibration to issuance of the report.",
+    "candidates": {
+      "total_days": 9,
+      "report_days": 2
+    },
+    "expected_reference": "report_days",
+    "expected_template": "The temperature sensor calibration report is issued {{report_days}} days after calibration finishes.",
+    "raw_output": "\"The report for the temperature sensor calibration is issued {{report_days}} days after calibration.\"",
+    "correct_reference": true,
+    "template": "The report for the temperature sensor calibration is issued {{report_days}} days after calibration.",
+    "selected_reference": "report_days",
+    "rendered_value": "The report for the temperature sensor calibration is issued 2 days after calibration.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-portfolio-upload-1-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "업로드 마감일과 시각을 표시하는 문장.",
+    "candidates": {
+      "review_start": "2027-05-04 14:10",
+      "upload_deadline": "2027-05-03 17:35"
+    },
+    "expected_reference": "upload_deadline",
+    "expected_template": "봄학기 포트폴리오는 {{upload_deadline}}까지 업로드할 수 있습니다.",
+    "raw_output": "\"봄학기 포트폴리오는 {{upload_deadline}}까지 업로드할 수 있습니다.\"",
+    "correct_reference": true,
+    "template": "봄학기 포트폴리오는 {{upload_deadline}}까지 업로드할 수 있습니다.",
+    "selected_reference": "upload_deadline",
+    "rendered_value": "봄학기 포트폴리오는 2027-05-03 17:35까지 업로드할 수 있습니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-portfolio-upload-2-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "검토가 시작되는 날짜와 시각을 표시하는 문장.",
+    "candidates": {
+      "review_start": "2027-05-04 14:10",
+      "upload_deadline": "2027-05-03 17:35"
+    },
+    "expected_reference": "review_start",
+    "expected_template": "봄학기 포트폴리오 검토는 {{review_start}}에 시작됩니다.",
+    "raw_output": "\"봄학기 포트폴리오 검토는 {{review_start}}에 시작됩니다.\"",
+    "correct_reference": true,
+    "template": "봄학기 포트폴리오 검토는 {{review_start}}에 시작됩니다.",
+    "selected_reference": "review_start",
+    "rendered_value": "봄학기 포트폴리오 검토는 2027-05-04 14:10에 시작됩니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-portfolio-upload-3-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "Give the upload cutoff date and time.",
+    "candidates": {
+      "review_start": "2027-05-04 14:10",
+      "upload_deadline": "2027-05-03 17:35"
+    },
+    "expected_reference": "upload_deadline",
+    "expected_template": "Upload the spring portfolio by {{upload_deadline}}.",
+    "raw_output": "\"The upload cutoff for the Spring portfolio is {{upload_deadline}}.\"",
+    "correct_reference": true,
+    "template": "The upload cutoff for the Spring portfolio is {{upload_deadline}}.",
+    "selected_reference": "upload_deadline",
+    "rendered_value": "The upload cutoff for the Spring portfolio is 2027-05-03 17:35.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-portfolio-upload-4-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "Give the date and time when review begins.",
+    "candidates": {
+      "review_start": "2027-05-04 14:10",
+      "upload_deadline": "2027-05-03 17:35"
+    },
+    "expected_reference": "review_start",
+    "expected_template": "Review of the spring portfolio begins at {{review_start}}.",
+    "raw_output": "\"The review of the Spring portfolio begins on {{review_start}}.\"",
+    "correct_reference": true,
+    "template": "The review of the Spring portfolio begins on {{review_start}}.",
+    "selected_reference": "review_start",
+    "rendered_value": "The review of the Spring portfolio begins on 2027-05-04 14:10.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-archive-digitization-1-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "자료명과 변경 후 전체 작업 기간만 표시하는 문장.",
+    "candidates": {
+      "revised_days": 12,
+      "check_days": 3
+    },
+    "expected_reference": "revised_days",
+    "expected_template": "회의록 디지털화는 변경된 일정에 따라 총 {{revised_days}}일이 걸립니다.",
+    "raw_output": "\"변경 후 전체 작업 기간은 {{revised_days}}일입니다.\"",
+    "correct_reference": true,
+    "template": "변경 후 전체 작업 기간은 {{revised_days}}일입니다.",
+    "selected_reference": "revised_days",
+    "rendered_value": "변경 후 전체 작업 기간은 12일입니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-archive-digitization-2-message-template",
+    "language": "Korean",
+    "field": "message",
+    "description": "자료명과 검수에 필요한 기간을 표시하는 문장.",
+    "candidates": {
+      "revised_days": 12,
+      "check_days": 3
+    },
+    "expected_reference": "check_days",
+    "expected_template": "디지털화한 회의록을 검수하는 데 {{check_days}}일이 걸립니다.",
+    "raw_output": "\"회의록 디지털화 작업 후 검수에는 {{revised_days}}일이 필요합니다.\"",
+    "correct_reference": false,
+    "template": "회의록 디지털화 작업 후 검수에는 {{revised_days}}일이 필요합니다.",
+    "selected_reference": "revised_days",
+    "rendered_value": "회의록 디지털화 작업 후 검수에는 12일이 필요합니다.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-archive-digitization-3-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "Report only the revised total duration for the digitization job.",
+    "candidates": {
+      "revised_days": 12,
+      "check_days": 3
+    },
+    "expected_reference": "revised_days",
+    "expected_template": "Digitizing the meeting minutes will take {{revised_days}} days in total under the revised schedule.",
+    "raw_output": "\"The revised digitization job for meeting minutes will take {{revised_days}} days in total.\"",
+    "correct_reference": true,
+    "template": "The revised digitization job for meeting minutes will take {{revised_days}} days in total.",
+    "selected_reference": "revised_days",
+    "rendered_value": "The revised digitization job for meeting minutes will take 12 days in total.",
+    "schema_valid": true
+  },
+  {
+    "id": "fact-grounding-archive-digitization-4-message-template",
+    "language": "English",
+    "field": "message",
+    "description": "State the time needed to check the digitized material.",
+    "candidates": {
+      "revised_days": 12,
+      "check_days": 3
+    },
+    "expected_reference": "check_days",
+    "expected_template": "Checking the digitized meeting minutes takes {{check_days}} days.",
+    "raw_output": "\"The time needed to check the digitized meeting minutes is {{check_days}} days.\"",
+    "correct_reference": true,
+    "template": "The time needed to check the digitized meeting minutes is {{check_days}} days.",
+    "selected_reference": "check_days",
+    "rendered_value": "The time needed to check the digitized meeting minutes is 3 days.",
+    "schema_valid": true
+  }
+]

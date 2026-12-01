@@ -12,6 +12,17 @@ from jsonschema import Draft202012Validator
 from jsonschema.exceptions import ValidationError
 from jsonschema.validators import extend
 
+from schema_generator.context_selection import select_context
+from schema_generator.common_fields import sample_common_string
+from schema_generator.field_order import generation_order
+from schema_generator.speaker import (
+    CUSTOMER_MESSAGE, SPEAKER_INSTRUCTION, validate_customer_message, validate_support_topic,
+)
+from schema_generator.fact_templates import (
+    FACT_TEMPLATE_TASK, field_instructions, known_fact_sentence, prepare_fact_template, render_fact_template,
+)
+from schema_generator.schema_context import summarize_schema
+
 
 INSTRUCTIONS = """Generate one fictional field value as a JSON string.
 Read the field name, description, type, constraints and related values together.
@@ -198,6 +209,11 @@ def sample_formatted_string(validator, name, context, reference_date, sampler):
 
 def value_output_schema(request):
     output_schema = {"type": "string"}
+    if request.get("task") == FACT_TEMPLATE_TASK:
+        keys = "|".join(re.escape(key) for key in request["template_candidates"])
+        text = r'[^{}0-9"\\\u0000-\u001f]{0,160}'
+        output_schema["pattern"] = "^" + text + r"\{\{(" + keys + r")\}\}" + text + "$"
+        return output_schema
     patterns = {
         "integer": "^-?(0|[1-9][0-9]*)$",
         "number": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?([eE][+-]?[0-9]+)?$",
@@ -228,7 +244,7 @@ def request_value(runner, model, adapter, seed, request):
         str(runner), "-m", str(model), "--conversation", "--single-turn",
         "--no-display-prompt", "--color", "off", "--no-warmup", "--no-escape",
         "--ctx-size", "4096", "--predict", "512",
-        "--system-prompt", INSTRUCTIONS,
+        "--system-prompt", field_instructions(request, INSTRUCTIONS),
         "--prompt", json.dumps(request, ensure_ascii=False) + "\n/no_think",
         "--json-schema", json.dumps(output_schema),
         "--seed", str(seed),
@@ -252,12 +268,13 @@ def decode_value(output):
 
 
 def generate_values(validator, count, language, runner, model, adapter=None, seed=None, backend=None,
-                    scenario=None, reference_date=None):
+                    scenario=None, reference_date=None, fact_templates=False, stream=False):
     check_supported(validator.schema)
     sampler = random.Random(seed)
     reference_date = reference_date if reference_date is not None else date.today()
+    schema_context = summarize_schema(validator.schema)
 
-    def build(current, name, path, context, depth=0, parent_description=None):
+    def build(current, name, path, context, depth=0, parent_description=None, siblings=None):
         if depth > 32:
             raise ValueError(f"{path}: maximum generation depth exceeded.")
         schema = current.schema
@@ -280,15 +297,17 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
             result = {}
             properties = schema.get("properties", {})
             extra_names = set(schema.get("required", [])) - properties.keys()
-            for child_name in [*properties, *sorted(extra_names)]:
+            output_order = [*properties, *sorted(extra_names)]
+            for child_name in [*generation_order(properties), *sorted(extra_names)]:
                 child_schema = properties.get(child_name, schema.get("additionalProperties", {}))
                 child = current.evolve(schema=child_schema)
                 result[child_name] = build(
                     child, child_name, f"{path}.{child_name}", context | result,
-                    depth + 1, schema.get("description"),
+                    depth + 1, schema.get("description"), properties,
                 )
-            current.validate(result)
-            return result
+            ordered = {key: result[key] for key in output_order}
+            current.validate(ordered)
+            return ordered
         if kind == "array":
             minimum = schema.get("minItems", 0)
             prefix = schema.get("prefixItems", [])
@@ -321,6 +340,10 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
             candidate = sample_formatted_string(current, name, context, reference_date, sampler)
             if candidate is not None:
                 return candidate
+            if siblings is not None and scenario is None:
+                candidate = sample_common_string(current, name, siblings, context, language, sampler)
+                if candidate is not None:
+                    return candidate
         elif kind in ("integer", "number"):
             candidate = sample_bounded_number(current, kind, sampler)
             if candidate is not None:
@@ -330,13 +353,27 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
 
         request = {
             "field_name": name, "path": path, "field_schema": schema,
-            "target_type": kind, "context": context,
+            "target_type": kind, "context": select_context(schema, context, language) if kind == "string" else context,
             "output_language": {"ko": "Korean", "en": "English"}[language],
         }
         if parent_description:
             request["parent_description"] = parent_description
+        if schema_context:
+            request["schema_context"] = schema_context
         if scenario:
             request["scenario"] = scenario
+        description = schema.get("description", "")
+        customer_message = kind == "string" and CUSTOMER_MESSAGE.search(description)
+        if customer_message:
+            request["speaker_instruction"] = SPEAKER_INSTRUCTION[language]
+        if fact_templates:
+            request = prepare_fact_template(request, context)
+        if request.get("task") == FACT_TEMPLATE_TASK:
+            sentence = known_fact_sentence(request)
+            if sentence is not None and current.is_valid(sentence):
+                # Keep later fields aligned with the seeded single-attempt model path.
+                sampler.randrange(2**32 - 1)
+                return sentence
         for attempt in range(3):
             try:
                 attempt_seed = sampler.randrange(2**32 - 1)
@@ -344,17 +381,24 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
                     request_value(runner, model, adapter, attempt_seed, request)
                     if backend is None else backend(request, attempt_seed)
                 )
+                if request.get("task") == FACT_TEMPLATE_TASK:
+                    _, text = render_fact_template(text, request["template_candidates"])
                 value = parse_value(text, kind)
                 current.validate(value)
+                if customer_message:
+                    validate_customer_message(value, description)
+                if kind == "string":
+                    validate_support_topic(value, description, context, language)
                 return value
             except (ValueError, ValidationError) as error:
                 failure = error.message if isinstance(error, ValidationError) else str(error)
                 request["previous_validation_error"] = failure
         raise RuntimeError(f"{path}: value generation failed after 3 attempts: {failure}")
 
-    records = []
-    for _ in range(count):
-        record = build(validator, "value", "$", {})
-        validator.validate(record)
-        records.append(record)
-    return records
+    def records():
+        for _ in range(count):
+            record = build(validator, "value", "$", {})
+            validator.validate(record)
+            yield record
+
+    return records() if stream else list(records())

@@ -1,0 +1,374 @@
+{
+  "previous": [
+    {
+      "domain": "exhibition-pass",
+      "index": 1,
+      "language": "Korean",
+      "facts": {
+        "item": "도시 건축전 관람권",
+        "entry_opens": "오후 2시 15분",
+        "registration_ends": "오전 11시 50분"
+      },
+      "descriptions": {
+        "subject": "관람권명과 신청 종료를 알리는 제목.",
+        "message": "관람권 신청을 받는 마지막 시각을 안내하는 문장."
+      },
+      "expected": {
+        "subject": "도시 건축전 관람권 신청 종료",
+        "message": "도시 건축전 관람권은 오전 11시 50분까지 신청할 수 있습니다."
+      },
+      "actual": {
+        "subject": "도시 건축전 관람권 신청 종료 안내",
+        "message": "도시 건축전 관람권 신청은 오후 2시 15분까지 가능합니다."
+      },
+      "seconds": 3.558
+    },
+    {
+      "domain": "exhibition-pass",
+      "index": 2,
+      "language": "Korean",
+      "facts": {
+        "item": "도시 건축전 관람권",
+        "entry_opens": "오후 2시 15분",
+        "registration_ends": "오전 11시 50분"
+      },
+      "descriptions": {
+        "subject": "전시명과 관람 개시를 알리는 제목.",
+        "message": "관람권 소지자가 입장할 수 있는 첫 시각을 안내하는 문장."
+      },
+      "expected": {
+        "subject": "도시 건축전 입장 시작",
+        "message": "도시 건축전 관람권 소지자는 오후 2시 15분부터 입장할 수 있습니다."
+      },
+      "actual": {
+        "subject": "도시 건축전 관람 개시 안내",
+        "message": "도시 건축전 관람권은 오후 2시 15분에 입장할 수 있습니다."
+      },
+      "seconds": 1.824
+    },
+    {
+      "domain": "exhibition-pass",
+      "index": 3,
+      "language": "English",
+      "facts": {
+        "item": "Urban Architecture pass",
+        "entry_opens": "2:15 p.m.",
+        "registration_ends": "11:50 a.m."
+      },
+      "descriptions": {
+        "subject": "Heading naming the pass and the registration deadline.",
+        "message": "State the last time to request the exhibition pass."
+      },
+      "expected": {
+        "subject": "Urban Architecture pass registration deadline",
+        "message": "Requests for the Urban Architecture pass close at 11:50 a.m."
+      },
+      "actual": {
+        "subject": "Urban Architecture registration deadline",
+        "message": "Applications open at 2:15 p.m.."
+      },
+      "seconds": 1.538
+    },
+    {
+      "domain": "exhibition-pass",
+      "index": 4,
+      "language": "English",
+      "facts": {
+        "item": "Urban Architecture pass",
+        "entry_opens": "2:15 p.m.",
+        "registration_ends": "11:50 a.m."
+      },
+      "descriptions": {
+        "subject": "Heading naming the exhibition and the start of admission.",
+        "message": "State when pass holders can first enter the exhibition."
+      },
+      "expected": {
+        "subject": "Urban Architecture admission opens",
+        "message": "Urban Architecture pass holders can enter from 2:15 p.m."
+      },
+      "actual": {
+        "subject": "Urban Architecture pass start",
+        "message": "Pass holders can first enter the Urban Architecture exhibition at 2:15 p.m.."
+      },
+      "seconds": 1.807
+    },
+    {
+      "domain": "equipment-calibration",
+      "index": 1,
+      "language": "Korean",
+      "facts": {
+        "item": "온도 센서 교정",
+        "total_days": 9,
+        "report_days": 2
+      },
+      "descriptions": {
+        "subject": "장비명과 수정된 교정 소요 기간을 나타내는 제목.",
+        "message": "장비명과 수정 후 전체 교정 기간만 안내하는 문장."
+      },
+      "expected": {
+        "subject": "온도 센서 교정 변경 후 전체 기간",
+        "message": "수정된 일정에 따르면 온도 센서 교정에 총 9일이 걸립니다."
+      },
+      "actual": {
+        "subject": "온도 센서 교정 소요 기간",
+        "message": "온도 센서 교정은 수정 후 9일이 소요됩니다."
+      },
+      "seconds": 1.264
+    },
+    {
+      "domain": "equipment-calibration",
+      "index": 2,
+      "language": "Korean",
+      "facts": {
+        "item": "온도 센서 교정",
+        "total_days": 9,
+        "report_days": 2
+      },
+      "descriptions": {
+        "subject": "장비명과 보고서 발급 기간을 나타내는 제목.",
+        "message": "장비명과 교정 완료 후 보고서가 나오기까지 걸리는 기간을 안내하는 문장."
+      },
+      "expected": {
+        "subject": "온도 센서 교정 보고서 발급 기간",
+        "message": "온도 센서 교정 보고서는 교정 완료 후 2일 뒤에 발급됩니다."
+      },
+      "actual": {
+        "subject": "온도 센서 교정 보고서 발급 기간",
+        "message": "온도 센서 교정은 교정이 완료된 후 9일이 지나면 보고서가 발급됩니다."
+      },
+      "seconds": 1.693
+    },
+    {
+      "domain": "equipment-calibration",
+      "index": 3,
+      "language": "English",
+      "facts": {
+        "item": "Temperature sensor calibration",
+        "total_days": 9,
+        "report_days": 2
+      },
+      "descriptions": {
+        "subject": "Heading naming the equipment and the revised calibration duration.",
+        "message": "Report only the revised total time for calibrating the equipment."
+      },
+      "expected": {
+        "subject": "Temperature sensor calibration revised duration",
+        "message": "Temperature sensor calibration will take 9 days in total."
+      },
+      "actual": {
+        "subject": "Temperature sensor calibration duration",
+        "message": "The revised calibration time is 9 days."
+      },
+      "seconds": 0.993
+    },
+    {
+      "domain": "equipment-calibration",
+      "index": 4,
+      "language": "English",
+      "facts": {
+        "item": "Temperature sensor calibration",
+        "total_days": 9,
+        "report_days": 2
+      },
+      "descriptions": {
+        "subject": "Heading naming the equipment and the report lead time.",
+        "message": "State the time from completion of calibration to issuance of the report."
+      },
+      "expected": {
+        "subject": "Temperature sensor calibration report lead time",
+        "message": "The temperature sensor calibration report is issued 2 days after calibration finishes."
+      },
+      "actual": {
+        "subject": "Temperature sensor calibration report lead time",
+        "message": "The report was issued 9 days after the Temperature sensor calibration was completed."
+      },
+      "seconds": 1.402
+    }
+  ],
+  "new": [
+    {
+      "domain": "exhibition-pass",
+      "index": 1,
+      "language": "Korean",
+      "facts": {
+        "item": "도시 건축전 관람권",
+        "entry_opens": "오후 2시 15분",
+        "registration_ends": "오전 11시 50분"
+      },
+      "descriptions": {
+        "subject": "관람권명과 신청 종료를 알리는 제목.",
+        "message": "관람권 신청을 받는 마지막 시각을 안내하는 문장."
+      },
+      "expected": {
+        "subject": "도시 건축전 관람권 신청 종료",
+        "message": "도시 건축전 관람권은 오전 11시 50분까지 신청할 수 있습니다."
+      },
+      "actual": {
+        "subject": "도시 건축전 관람권 신청 마감",
+        "message": "도시 건축전 관람권 신청은 오전 11시 50분까지 가능합니다."
+      },
+      "seconds": 1.731
+    },
+    {
+      "domain": "exhibition-pass",
+      "index": 2,
+      "language": "Korean",
+      "facts": {
+        "item": "도시 건축전 관람권",
+        "entry_opens": "오후 2시 15분",
+        "registration_ends": "오전 11시 50분"
+      },
+      "descriptions": {
+        "subject": "전시명과 관람 개시를 알리는 제목.",
+        "message": "관람권 소지자가 입장할 수 있는 첫 시각을 안내하는 문장."
+      },
+      "expected": {
+        "subject": "도시 건축전 입장 시작",
+        "message": "도시 건축전 관람권 소지자는 오후 2시 15분부터 입장할 수 있습니다."
+      },
+      "actual": {
+        "subject": "도시 건축전 관람권 입장",
+        "message": "도시 건축전 관람권은 오후 2시 15분에 입장할 수 있습니다."
+      },
+      "seconds": 1.756
+    },
+    {
+      "domain": "exhibition-pass",
+      "index": 3,
+      "language": "English",
+      "facts": {
+        "item": "Urban Architecture pass",
+        "entry_opens": "2:15 p.m.",
+        "registration_ends": "11:50 a.m."
+      },
+      "descriptions": {
+        "subject": "Heading naming the pass and the registration deadline.",
+        "message": "State the last time to request the exhibition pass."
+      },
+      "expected": {
+        "subject": "Urban Architecture pass registration deadline",
+        "message": "Requests for the Urban Architecture pass close at 11:50 a.m."
+      },
+      "actual": {
+        "subject": "Urban Architecture pass registration ends 11:50 a.m.",
+        "message": "The Urban Architecture pass registration ends at 11:50 a.m."
+      },
+      "seconds": 2.575
+    },
+    {
+      "domain": "exhibition-pass",
+      "index": 4,
+      "language": "English",
+      "facts": {
+        "item": "Urban Architecture pass",
+        "entry_opens": "2:15 p.m.",
+        "registration_ends": "11:50 a.m."
+      },
+      "descriptions": {
+        "subject": "Heading naming the exhibition and the start of admission.",
+        "message": "State when pass holders can first enter the exhibition."
+      },
+      "expected": {
+        "subject": "Urban Architecture admission opens",
+        "message": "Urban Architecture pass holders can enter from 2:15 p.m."
+      },
+      "actual": {
+        "subject": "Urban Architecture pass admission starts at 2:15 p.m.",
+        "message": "Pass holders can first enter the Urban Architecture exhibition at 2:15 p.m."
+      },
+      "seconds": 2.093
+    },
+    {
+      "domain": "equipment-calibration",
+      "index": 1,
+      "language": "Korean",
+      "facts": {
+        "item": "온도 센서 교정",
+        "total_days": 9,
+        "report_days": 2
+      },
+      "descriptions": {
+        "subject": "장비명과 수정된 교정 소요 기간을 나타내는 제목.",
+        "message": "장비명과 수정 후 전체 교정 기간만 안내하는 문장."
+      },
+      "expected": {
+        "subject": "온도 센서 교정 변경 후 전체 기간",
+        "message": "수정된 일정에 따르면 온도 센서 교정에 총 9일이 걸립니다."
+      },
+      "actual": {
+        "subject": "온도 센서 교정 수정 기간",
+        "message": "온도 센서 교정에는 수정 후 9일이 소요됩니다."
+      },
+      "seconds": 1.318
+    },
+    {
+      "domain": "equipment-calibration",
+      "index": 2,
+      "language": "Korean",
+      "facts": {
+        "item": "온도 센서 교정",
+        "total_days": 9,
+        "report_days": 2
+      },
+      "descriptions": {
+        "subject": "장비명과 보고서 발급 기간을 나타내는 제목.",
+        "message": "장비명과 교정 완료 후 보고서가 나오기까지 걸리는 기간을 안내하는 문장."
+      },
+      "expected": {
+        "subject": "온도 센서 교정 보고서 발급 기간",
+        "message": "온도 센서 교정 보고서는 교정 완료 후 2일 뒤에 발급됩니다."
+      },
+      "actual": {
+        "subject": "온도 센서 교정 보고서 발급 기간",
+        "message": "온도 센서 교정은 교정이 완료된 후 9일이 지나면 보고서가 발급됩니다."
+      },
+      "seconds": 1.696
+    },
+    {
+      "domain": "equipment-calibration",
+      "index": 3,
+      "language": "English",
+      "facts": {
+        "item": "Temperature sensor calibration",
+        "total_days": 9,
+        "report_days": 2
+      },
+      "descriptions": {
+        "subject": "Heading naming the equipment and the revised calibration duration.",
+        "message": "Report only the revised total time for calibrating the equipment."
+      },
+      "expected": {
+        "subject": "Temperature sensor calibration revised duration",
+        "message": "Temperature sensor calibration will take 9 days in total."
+      },
+      "actual": {
+        "subject": "Temperature sensor calibration revised duration",
+        "message": "The revised calibration time is 7 days."
+      },
+      "seconds": 1.081
+    },
+    {
+      "domain": "equipment-calibration",
+      "index": 4,
+      "language": "English",
+      "facts": {
+        "item": "Temperature sensor calibration",
+        "total_days": 9,
+        "report_days": 2
+      },
+      "descriptions": {
+        "subject": "Heading naming the equipment and the report lead time.",
+        "message": "State the time from completion of calibration to issuance of the report."
+      },
+      "expected": {
+        "subject": "Temperature sensor calibration report lead time",
+        "message": "The temperature sensor calibration report is issued 2 days after calibration finishes."
+      },
+      "actual": {
+        "subject": "Temperature sensor calibration lead time",
+        "message": "The revised calibration took 10 days, and the report was issued 2 days after completion."
+      },
+      "seconds": 1.612
+    }
+  ]
+}

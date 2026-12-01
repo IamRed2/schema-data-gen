@@ -1,0 +1,702 @@
+[
+  {
+    "mag": 5.5,
+    "magType": "mww",
+    "place": "153 km S of Isangel, Vanuatu",
+    "time": 1735706358208,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "13 km NW of Āwash, Ethiopia",
+    "time": 1735718987701,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "64 km NW of Rabaul, Papua New Guinea",
+    "time": 1735724382334,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mww",
+    "place": "74 km NW of Rabaul, Papua New Guinea",
+    "time": 1735734382490,
+    "status": "reviewed"
+  },
+  {
+    "mag": 6.1,
+    "magType": "mww",
+    "place": "South Sandwich Islands region",
+    "time": 1735739304752,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.3,
+    "magType": "mww",
+    "place": "southeast of Easter Island",
+    "time": 1735756071182,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mb",
+    "place": "southern Mid-Atlantic Ridge",
+    "time": 1735766861595,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mb",
+    "place": "111 km E of ‘Ohonua, Tonga",
+    "time": 1735780264639,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.5,
+    "magType": "mww",
+    "place": "Balleny Islands region",
+    "time": 1735786457931,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mb",
+    "place": "110 km SE of Modisi, Indonesia",
+    "time": 1735795943434,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.4,
+    "magType": "mww",
+    "place": "72 km NW of Rabaul, Papua New Guinea",
+    "time": 1735801599333,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mww",
+    "place": "33 km N of Āwash, Ethiopia",
+    "time": 1735803690364,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "66 km WNW of Rabaul, Papua New Guinea",
+    "time": 1735833427193,
+    "status": "reviewed"
+  },
+  {
+    "mag": 6.1,
+    "magType": "mww",
+    "place": "84 km NNW of Calama, Chile",
+    "time": 1735850615253,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.4,
+    "magType": "mww",
+    "place": "52 km NNE of Āwash, Ethiopia",
+    "time": 1735852706833,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mww",
+    "place": "71 km NW of Rabaul, Papua New Guinea",
+    "time": 1735868848923,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.5,
+    "magType": "mww",
+    "place": "South Sandwich Islands region",
+    "time": 1735871597419,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "128 km SE of Phek, India",
+    "time": 1735878758138,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mww",
+    "place": "19 km NW of Metahāra, Ethiopia",
+    "time": 1735914436790,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.5,
+    "magType": "mww",
+    "place": "45 km NNE of Āwash, Ethiopia",
+    "time": 1735923706324,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "Southwest Indian Ridge",
+    "time": 1735944926242,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.7,
+    "magType": "mww",
+    "place": "52 km N of Āwash, Ethiopia",
+    "time": 1735951941078,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "35 km N of Āwash, Ethiopia",
+    "time": 1736021145606,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.3,
+    "magType": "mww",
+    "place": "7 km E of Lakatoro, Vanuatu",
+    "time": 1736029417252,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mww",
+    "place": "40 km ENE of Pondaguitan, Philippines",
+    "time": 1736068602355,
+    "status": "reviewed"
+  },
+  {
+    "mag": 6.2,
+    "magType": "mww",
+    "place": "56 km SSE of La Libertad, El Salvador",
+    "time": 1736097525784,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "73 km NW of Rabaul, Papua New Guinea",
+    "time": 1736097883116,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mww",
+    "place": "31 km S of Kirakira, Solomon Islands",
+    "time": 1736124731514,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mb",
+    "place": "Tibetan Plateau",
+    "time": 1736177206849,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mww",
+    "place": "113 km E of Hasaki, Japan",
+    "time": 1736181879772,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mww",
+    "place": "77 km SSW of Fīrūzābād, Iran",
+    "time": 1736182790092,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "43 km WSW of Port-Vila, Vanuatu",
+    "time": 1736198445820,
+    "status": "reviewed"
+  },
+  {
+    "mag": 7.1,
+    "magType": "mww",
+    "place": "2025 Southern Tibetan Plateau Earthquake",
+    "time": 1736211916734,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.4,
+    "magType": "mb",
+    "place": "96 km NNE of Lobuche, Nepal",
+    "time": 1736212153529,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mb",
+    "place": "100 km NNE of Lobuche, Nepal",
+    "time": 1736212254880,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mb",
+    "place": "Southern Tibetan Plateau",
+    "time": 1736212407197,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mb",
+    "place": "83 km NE of Lobuche, Nepal",
+    "time": 1736212482239,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "Southern Tibetan Plateau",
+    "time": 1736213065911,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "Southern Tibetan Plateau",
+    "time": 1736213833647,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "Fiji region",
+    "time": 1736223330187,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.6,
+    "magType": "mww",
+    "place": "Izu Islands, Japan region",
+    "time": 1736238690553,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mww",
+    "place": "Mid-Indian Ridge",
+    "time": 1736267939524,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.3,
+    "magType": "mww",
+    "place": "Volcano Islands, Japan region",
+    "time": 1736270628611,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "38 km NNW of Komodo, Indonesia",
+    "time": 1736272341671,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.3,
+    "magType": "mww",
+    "place": "12 km WNW of Āwash, Ethiopia",
+    "time": 1736297608175,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "Southern Tibetan Plateau",
+    "time": 1736308281676,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.5,
+    "magType": "mww",
+    "place": "Southern Qinghai, China",
+    "time": 1736322262866,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "Reykjanes Ridge",
+    "time": 1736345759970,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.3,
+    "magType": "mww",
+    "place": "Drake Passage",
+    "time": 1736371886393,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "93 km SW of Port-Vila, Vanuatu",
+    "time": 1736390638720,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.8,
+    "magType": "mww",
+    "place": "10 km E of Acajutla, El Salvador",
+    "time": 1736440305323,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.3,
+    "magType": "mb",
+    "place": "81 km WNW of Pangai, Tonga",
+    "time": 1736472880147,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.6,
+    "magType": "mww",
+    "place": "31 km SSW of Bahía Solano, Colombia",
+    "time": 1736496872949,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mww",
+    "place": "southeast of Easter Island",
+    "time": 1736519493406,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mww",
+    "place": "39 km NNW of Āwash, Ethiopia",
+    "time": 1736554740999,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "29 km NE of Yigo Village, Guam",
+    "time": 1736581909299,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mww",
+    "place": "19 km NNE of Metahāra, Ethiopia",
+    "time": 1736608784936,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mb",
+    "place": "74 km ESE of Hihifo, Tonga",
+    "time": 1736626408437,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "south of the Kermadec Islands",
+    "time": 1736626875676,
+    "status": "reviewed"
+  },
+  {
+    "mag": 6.2,
+    "magType": "mww",
+    "place": "18 km SE of Aquila, Mexico",
+    "time": 1736670769944,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "237 km E of Levuka, Fiji",
+    "time": 1736694237239,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.4,
+    "magType": "mww",
+    "place": "20 km W of Taguisa, Philippines",
+    "time": 1736727587641,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "16 km SE of Eloy Alfaro, Ecuador",
+    "time": 1736734854549,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "53 km N of Lae, Papua New Guinea",
+    "time": 1736752084121,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "23 km SW of Burias, Philippines",
+    "time": 1736768469141,
+    "status": "reviewed"
+  },
+  {
+    "mag": 6.8,
+    "magType": "mww",
+    "place": "15 km SE of Miyazaki, Japan",
+    "time": 1736770772252,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.4,
+    "magType": "mww",
+    "place": "central Mid-Atlantic Ridge",
+    "time": 1736771046542,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "111 km WSW of Abepura, Indonesia",
+    "time": 1736772877585,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "Southern Tibetan Plateau",
+    "time": 1736773057995,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mb",
+    "place": "Southern Tibetan Plateau",
+    "time": 1736773102257,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mb",
+    "place": "24 km ESE of Takanabe, Japan",
+    "time": 1736784897255,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "Southwest Indian Ridge",
+    "time": 1736790728992,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "178 km WSW of Hihifo, Tonga",
+    "time": 1736827942044,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mww",
+    "place": "115 km SSE of Akureyri, Iceland",
+    "time": 1736841921537,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mww",
+    "place": "central East Pacific Rise",
+    "time": 1736863763297,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "19 km SE of Metahāra, Ethiopia",
+    "time": 1736866556553,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.3,
+    "magType": "mww",
+    "place": "43 km ENE of Nichinan, Japan",
+    "time": 1736874759509,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.6,
+    "magType": "mww",
+    "place": "central Mid-Atlantic Ridge",
+    "time": 1736881324457,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mb",
+    "place": "73 km NW of Kimbe, Papua New Guinea",
+    "time": 1736883624723,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "30 km ESE of Vanimo, Papua New Guinea",
+    "time": 1736906919540,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mww",
+    "place": "Kermadec Islands, New Zealand",
+    "time": 1736914847191,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "39 km NNW of Port-Vila, Vanuatu",
+    "time": 1736926340793,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mb",
+    "place": "South Sandwich Islands region",
+    "time": 1736942796533,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.7,
+    "magType": "mww",
+    "place": "26 km SE of Lata, Solomon Islands",
+    "time": 1736977021080,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "147 km S of Isangel, Vanuatu",
+    "time": 1737034052356,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "southern Mid-Atlantic Ridge",
+    "time": 1737076218502,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "4 km NNE of Talacogon, Philippines",
+    "time": 1737104152080,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "87 km SW of Panguna, Papua New Guinea",
+    "time": 1737138116835,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mb",
+    "place": "106 km SW of Ternate, Indonesia",
+    "time": 1737189466200,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "65 km NE of Yonakuni, Japan",
+    "time": 1737228689159,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mww",
+    "place": "69 km NE of Yonakuni, Japan",
+    "time": 1737229458024,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "Macquarie Island region",
+    "time": 1737242138446,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5,
+    "magType": "mb",
+    "place": "217 km SW of Port Blair, India",
+    "time": 1737352630327,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.5,
+    "magType": "mww",
+    "place": "62 km S of Lata, Solomon Islands",
+    "time": 1737362322816,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.4,
+    "magType": "mww",
+    "place": "6 km WSW of Talisay, Philippines",
+    "time": 1737369778290,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.3,
+    "magType": "mww",
+    "place": "Nicobar Islands, India region",
+    "time": 1737372036839,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.2,
+    "magType": "mb",
+    "place": "Easter Island region",
+    "time": 1737384373061,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.3,
+    "magType": "mww",
+    "place": "Easter Island region",
+    "time": 1737384577811,
+    "status": "reviewed"
+  },
+  {
+    "mag": 6,
+    "magType": "mww",
+    "place": "10 km NE of Yujing, Taiwan",
+    "time": 1737389846812,
+    "status": "reviewed"
+  },
+  {
+    "mag": 5.1,
+    "magType": "mb",
+    "place": "2 km WNW of Yujing, Taiwan",
+    "time": 1737390384700,
+    "status": "reviewed"
+  }
+]

@@ -113,7 +113,9 @@ def generate_records(validator, count, language, runner, model, adapter=None, se
 def main():
     parser = argparse.ArgumentParser(description="Generate fictional data from a JSON Schema.")
     parser.add_argument("schema", type=Path)
-    parser.add_argument("--out", type=Path, help="Write the JSON array to this file (default: stdout)")
+    parser.add_argument("--out", type=Path, help="Write records to this file (default: stdout)")
+    parser.add_argument("--format", choices=("json", "jsonl"), default="json",
+                        help="JSON array or streaming newline-delimited JSON")
     parser.add_argument("--count", type=int, default=5, help="Number of records (default: 5)")
     parser.add_argument("--seed", type=int, default=42, help="Seed for Python and local model sampling (default: 42)")
     parser.add_argument("--mode", choices=("auto", "record", "field"), default="auto",
@@ -123,6 +125,8 @@ def main():
     parser.add_argument("--reference-date", type=date.fromisoformat, help="Date sampling reference (YYYY-MM-DD; default: today)")
     parser.add_argument("--model", type=Path, default=APP_DIR / "models/model.gguf", help="Local GGUF file")
     parser.add_argument("--adapter", type=Path, help="Optional local LoRA adapter in GGUF format")
+    parser.add_argument("--fact-templates", action="store_true",
+                        help="Use an adapter trained to preserve dates and durations via templates")
     parser.add_argument("--device", choices=("auto", "cpu", "gpu", "npu"), default="auto")
     parser.add_argument("--ov-model", type=Path, help="OpenVINO GenAI model directory for NPU/GPU generation")
     parser.add_argument("--server-runner", type=Path, help="Local llama-server executable to reuse GGUF between fields")
@@ -134,6 +138,10 @@ def main():
         parser.error("--count must be greater than zero")
     if args.mode == "record" and (args.scenario is not None or args.reference_date is not None):
         parser.error("--scenario and --reference-date require value generation mode.")
+    if args.fact_templates and args.mode == "record":
+        parser.error("--fact-templates requires value generation mode.")
+    if args.format == "jsonl" and args.mode == "record":
+        parser.error("--format jsonl requires value generation mode.")
 
     try:
         schema = json.loads(args.schema.read_text(encoding="utf-8-sig"))
@@ -203,8 +211,17 @@ def main():
                 records = generate_values(
                     validator, args.count, args.language, runner, model,
                     seed=args.seed, backend=generate_field, scenario=args.scenario,
-                    reference_date=args.reference_date,
+                    reference_date=args.reference_date, fact_templates=args.fact_templates,
+                    stream=args.format == "jsonl",
                 )
+                if args.format == "jsonl":
+                    destination = (sys.stdout.buffer if args.out is None else
+                                   stack.enter_context(args.out.open("wb")))
+                    for record in records:
+                        line = json.dumps(record, ensure_ascii=False, allow_nan=False) + "\n"
+                        destination.write(line.encode("utf-8"))
+                        destination.flush()
+                    return
         output = (json.dumps(records, ensure_ascii=False, indent=2, allow_nan=False) + "\n").encode("utf-8")
         if args.out is None:
             sys.stdout.buffer.write(output)

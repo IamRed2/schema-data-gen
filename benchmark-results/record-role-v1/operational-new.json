@@ -1,0 +1,362 @@
+[
+  {
+    "id": "nyc311-street sign - damaged-240-Korean",
+    "source": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests/erm2-nwe9",
+    "language": "Korean",
+    "input": {
+      "problem": "Street Sign - Damaged",
+      "detail": "Other/Unknown",
+      "agency": "DOT",
+      "status": "Closed",
+      "request_count": 82
+    },
+    "description": "민원 유형, 세부 유형, 기관, 상태, 건수를 한 문장으로 요약합니다.",
+    "target": "DOT 담당 민원 중 ‘Street Sign - Damaged’의 ‘Other/Unknown’ 유형에서 상태가 ‘Closed’인 건은 82건입니다.",
+    "actual": "DOT 담당 민원 중 ‘Street Sign - Damaged’ 유형의 ‘Other/Unknown’ 분류에서 상태가 ‘Closed’인 건은 82건입니다.",
+    "checks": {
+      "agency": true,
+      "problem": true,
+      "detail": true,
+      "status": true,
+      "count": true
+    },
+    "seconds": 2.474
+  },
+  {
+    "id": "nyc311-rodent-46-Korean",
+    "source": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests/erm2-nwe9",
+    "language": "Korean",
+    "input": {
+      "problem": "Rodent",
+      "detail": "Rat Sighting",
+      "agency": "DOHMH",
+      "status": "Closed",
+      "request_count": 1320
+    },
+    "description": "민원 유형, 세부 유형, 기관, 상태, 건수를 한 문장으로 요약합니다.",
+    "target": "DOHMH 담당 민원 중 ‘Rodent’의 ‘Rat Sighting’ 유형에서 상태가 ‘Closed’인 건은 1,320건입니다.",
+    "actual": "DOHMH 담당 민원 중 ‘Rodent’의 ‘Rat Sighting’ 유형에서 상태가 ‘Closed’인 건은 1,320건입니다.",
+    "checks": {
+      "agency": true,
+      "problem": true,
+      "detail": true,
+      "status": true,
+      "count": true
+    },
+    "seconds": 2.396
+  },
+  {
+    "id": "nyc311-unsanitary condition-9-Korean",
+    "source": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests/erm2-nwe9",
+    "language": "Korean",
+    "input": {
+      "problem": "UNSANITARY CONDITION",
+      "detail": "PESTS",
+      "agency": "HPD",
+      "status": "Closed",
+      "request_count": 5026
+    },
+    "description": "민원 유형, 세부 유형, 기관, 상태, 건수를 한 문장으로 요약합니다.",
+    "target": "‘UNSANITARY CONDITION’에서 ‘PESTS’로 분류되고 상태가 ‘Closed’인 HPD 담당 민원은 5,026건입니다.",
+    "actual": "HPD 담당 민원 중 ‘UNSANITARY CONDITION’의 ‘PESTS’ 유형에서 상태가 ‘Closed’인 건은 5,026건입니다.",
+    "checks": {
+      "agency": true,
+      "problem": true,
+      "detail": true,
+      "status": true,
+      "count": true
+    },
+    "seconds": 2.581
+  },
+  {
+    "id": "nyc311-safety-124-Korean",
+    "source": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests/erm2-nwe9",
+    "language": "Korean",
+    "input": {
+      "problem": "SAFETY",
+      "detail": "CARBON MONOXIDE DETECTOR",
+      "agency": "HPD",
+      "status": "Closed",
+      "request_count": 309
+    },
+    "description": "민원 유형, 세부 유형, 기관, 상태, 건수를 한 문장으로 요약합니다.",
+    "target": "HPD 담당 민원 중 ‘SAFETY’의 ‘CARBON MONOXIDE DETECTOR’ 유형에서 상태가 ‘Closed’인 건은 309건입니다.",
+    "actual": "HPD 담당 민원 중 ‘SAFETY’ 유형에서 ‘CARBON MONOXIDE DETECTOR’의 상태가 ‘Closed’인 건은 309건입니다.",
+    "checks": {
+      "agency": true,
+      "problem": true,
+      "detail": true,
+      "status": true,
+      "count": true
+    },
+    "seconds": 2.581
+  },
+  {
+    "id": "nyc311-traffic signal condition-115-English",
+    "source": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests/erm2-nwe9",
+    "language": "English",
+    "input": {
+      "problem": "Traffic Signal Condition",
+      "detail": "Veh Signal Lamp",
+      "agency": "DOT",
+      "status": "Closed",
+      "request_count": 344
+    },
+    "description": "Summarize the problem, detail, agency, status and request count.",
+    "target": "For Traffic Signal Condition (Veh Signal Lamp), the data lists 344 requests under DOT with status Closed.",
+    "actual": "DOT (DOT) was listed on 344 requests for Traffic Signal Condition (Veh Signal Lamp) with status Closed.",
+    "checks": {
+      "agency": true,
+      "problem": true,
+      "detail": true,
+      "status": true,
+      "count": true
+    },
+    "seconds": 2.152
+  },
+  {
+    "id": "nyc311-traffic signal condition-113-English",
+    "source": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests/erm2-nwe9",
+    "language": "English",
+    "input": {
+      "problem": "Traffic Signal Condition",
+      "detail": "LED Lense",
+      "agency": "DOT",
+      "status": "Closed",
+      "request_count": 352
+    },
+    "description": "Summarize the problem, detail, agency, status and request count.",
+    "target": "For Traffic Signal Condition (LED Lense), the data lists 352 requests under DOT with status Closed.",
+    "actual": "Traffic Signal Condition (LED Lense) was reported by DOT (352 requests with status Closed)",
+    "checks": {
+      "agency": true,
+      "problem": true,
+      "detail": true,
+      "status": true,
+      "count": true
+    },
+    "seconds": 1.839
+  },
+  {
+    "id": "nyc311-noise - street/sidewalk-48-English",
+    "source": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests/erm2-nwe9",
+    "language": "English",
+    "input": {
+      "problem": "Noise - Street/Sidewalk",
+      "detail": "Loud Talking",
+      "agency": "NYPD",
+      "status": "Closed",
+      "request_count": 1238
+    },
+    "description": "Summarize the problem, detail, agency, status and request count.",
+    "target": "NYPD was listed on 1,238 requests for Noise - Street/Sidewalk (Loud Talking) with status Closed.",
+    "actual": "NYPD (request count: 1,238) listed as 'Noise - Street/Sidewalk' under 'Loud Talking' with status 'Closed'.",
+    "checks": {
+      "agency": true,
+      "problem": true,
+      "detail": true,
+      "status": true,
+      "count": true
+    },
+    "seconds": 2.334
+  },
+  {
+    "id": "nyc311-unsanitary condition-35-English",
+    "source": "https://data.cityofnewyork.us/Social-Services/311-Service-Requests/erm2-nwe9",
+    "language": "English",
+    "input": {
+      "problem": "UNSANITARY CONDITION",
+      "detail": "GARBAGE/RECYCLING STORAGE",
+      "agency": "HPD",
+      "status": "Closed",
+      "request_count": 1621
+    },
+    "description": "Summarize the problem, detail, agency, status and request count.",
+    "target": "For UNSANITARY CONDITION (GARBAGE/RECYCLING STORAGE), the data lists 1,621 requests under HPD with status Closed.",
+    "actual": "HPD (Housing and Development Preservation) was listed on 1,621 requests for UNSANITARY CONDITION (GARBAGE/RECYCLING STORAGE) with status Closed.",
+    "checks": {
+      "agency": true,
+      "problem": true,
+      "detail": true,
+      "status": true,
+      "count": true
+    },
+    "seconds": 2.722
+  },
+  {
+    "id": "usgs-2025-01-20-96-Korean",
+    "source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "language": "Korean",
+    "input": {
+      "observation": {
+        "place": "Easter Island region",
+        "magnitude": 5.2,
+        "magnitude_type": "mb",
+        "occurred_at": "2025-01-20T14:46:13.061000+00:00"
+      }
+    },
+    "description": "UTC 기준 관측 날짜, 기록된 위치와 규모를 요약합니다.",
+    "target": "UTC 기준 2025-01-20, ‘Easter Island region’에서 규모 5.2(mb)의 지진이 관측되었습니다.",
+    "actual": "UTC 기준 2025-01-20, ‘Easter Island region’에서 규모 5.2(mb)의 지진이 관측되었습니다.",
+    "checks": {
+      "place": true,
+      "utc_date": true,
+      "magnitude": true
+    },
+    "seconds": 2.628
+  },
+  {
+    "id": "usgs-2025-01-15-81-Korean",
+    "source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "language": "Korean",
+    "input": {
+      "observation": {
+        "place": "39 km NNW of Port-Vila, Vanuatu",
+        "magnitude": 5,
+        "magnitude_type": "mww",
+        "occurred_at": "2025-01-15T07:32:20.793000+00:00"
+      }
+    },
+    "description": "UTC 기준 관측 날짜, 기록된 위치와 규모를 요약합니다.",
+    "target": "UTC 기준 2025-01-15, ‘39 km NNW of Port-Vila, Vanuatu’에서 규모 5(mww)의 지진이 관측되었습니다.",
+    "actual": "UTC 기준 2025-01-15, ‘39 km NNW of Port-Vila, Vanuatu’에서 규모 5(mww)의 지진이 관측되었습니다.",
+    "checks": {
+      "place": true,
+      "utc_date": true,
+      "magnitude": true
+    },
+    "seconds": 2.985
+  },
+  {
+    "id": "usgs-2025-01-20-97-Korean",
+    "source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "language": "Korean",
+    "input": {
+      "observation": {
+        "place": "Easter Island region",
+        "magnitude": 5.3,
+        "magnitude_type": "mww",
+        "occurred_at": "2025-01-20T14:49:37.811000+00:00"
+      }
+    },
+    "description": "UTC 기준 관측 날짜, 기록된 위치와 규모를 요약합니다.",
+    "target": "UTC 기준 2025-01-20, ‘Easter Island region’에서 규모 5.3(mww)의 지진이 관측되었습니다.",
+    "actual": "UTC 기준 2025-01-20, ‘Easter Island region’에서 규모 5.3(mww)의 지진이 관측되었습니다.",
+    "checks": {
+      "place": true,
+      "utc_date": true,
+      "magnitude": true
+    },
+    "seconds": 2.675
+  },
+  {
+    "id": "usgs-2025-01-20-92-Korean",
+    "source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "language": "Korean",
+    "input": {
+      "observation": {
+        "place": "217 km SW of Port Blair, India",
+        "magnitude": 5,
+        "magnitude_type": "mb",
+        "occurred_at": "2025-01-20T05:57:10.327000+00:00"
+      }
+    },
+    "description": "UTC 기준 관측 날짜, 기록된 위치와 규모를 요약합니다.",
+    "target": "UTC 기준 2025-01-20, ‘217 km SW of Port Blair, India’에서 규모 5(mb)의 지진이 관측되었습니다.",
+    "actual": "UTC 기준 2025-01-20, ‘217 km SW of Port Blair, India’에서 규모 5(mb)의 지진이 관측되었습니다.",
+    "checks": {
+      "place": true,
+      "utc_date": true,
+      "magnitude": true
+    },
+    "seconds": 2.72
+  },
+  {
+    "id": "usgs-2025-01-15-80-English",
+    "source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "language": "English",
+    "input": {
+      "observation": {
+        "place": "Kermadec Islands, New Zealand",
+        "magnitude": 5.1,
+        "magnitude_type": "mww",
+        "occurred_at": "2025-01-15T04:20:47.191000+00:00"
+      }
+    },
+    "description": "Summarize the UTC date, recorded location and magnitude.",
+    "target": "On 2025-01-15 (UTC), a magnitude 5.1 (mww) earthquake was recorded at Kermadec Islands, New Zealand.",
+    "actual": "On 2025-01-15 (UTC), a magnitude 5.1 (mww) earthquake was recorded at Kermadec Islands, New Zealand.",
+    "checks": {
+      "place": true,
+      "utc_date": true,
+      "magnitude": true
+    },
+    "seconds": 2.559
+  },
+  {
+    "id": "usgs-2025-01-15-79-English",
+    "source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "language": "English",
+    "input": {
+      "observation": {
+        "place": "30 km ESE of Vanimo, Papua New Guinea",
+        "magnitude": 5,
+        "magnitude_type": "mb",
+        "occurred_at": "2025-01-15T02:08:39.540000+00:00"
+      }
+    },
+    "description": "Summarize the UTC date, recorded location and magnitude.",
+    "target": "On 2025-01-15 (UTC), a magnitude 5 (mb) earthquake was recorded at 30 km ESE of Vanimo, Papua New Guinea.",
+    "actual": "On 2025-01-15 (UTC), a magnitude 5 (mb) earthquake was recorded at 30 km ESE of Vanimo, Papua New Guinea.",
+    "checks": {
+      "place": true,
+      "utc_date": true,
+      "magnitude": true
+    },
+    "seconds": 2.641
+  },
+  {
+    "id": "usgs-2025-01-15-81-English",
+    "source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "language": "English",
+    "input": {
+      "observation": {
+        "place": "39 km NNW of Port-Vila, Vanuatu",
+        "magnitude": 5,
+        "magnitude_type": "mww",
+        "occurred_at": "2025-01-15T07:32:20.793000+00:00"
+      }
+    },
+    "description": "Summarize the UTC date, recorded location and magnitude.",
+    "target": "On 2025-01-15 (UTC), a magnitude 5 (mww) earthquake was recorded at 39 km NNW of Port-Vila, Vanuatu.",
+    "actual": "On 2025-01-15 (UTC), a magnitude 5 (mww) earthquake was recorded at 39 km NNW of Port-Vila, Vanuatu.",
+    "checks": {
+      "place": true,
+      "utc_date": true,
+      "magnitude": true
+    },
+    "seconds": 2.708
+  },
+  {
+    "id": "usgs-2025-01-17-85-English",
+    "source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "language": "English",
+    "input": {
+      "observation": {
+        "place": "southern Mid-Atlantic Ridge",
+        "magnitude": 5,
+        "magnitude_type": "mb",
+        "occurred_at": "2025-01-17T01:10:18.502000+00:00"
+      }
+    },
+    "description": "Summarize the UTC date, recorded location and magnitude.",
+    "target": "On 2025-01-17 (UTC), a magnitude 5 (mb) earthquake was recorded at southern Mid-Atlantic Ridge.",
+    "actual": "On 2025-01-17 (UTC), a magnitude 5 (mb) earthquake was recorded at southern Mid-Atlantic Ridge.",
+    "checks": {
+      "place": true,
+      "utc_date": true,
+      "magnitude": true
+    },
+    "seconds": 2.311
+  }
+]

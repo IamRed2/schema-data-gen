@@ -1,0 +1,1752 @@
+[
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - Residential",
+    "descriptor": "Loud Music/Party",
+    "status": "Closed",
+    "case_count": "56100"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "HEAT/HOT WATER",
+    "descriptor": "ENTIRE BUILDING",
+    "status": "Closed",
+    "case_count": "42123"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "HEAT/HOT WATER",
+    "descriptor": "APARTMENT ONLY",
+    "status": "Closed",
+    "case_count": "25088"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - Residential",
+    "descriptor": "Banging/Pounding",
+    "status": "Closed",
+    "case_count": "11810"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Blocked Hydrant",
+    "status": "Closed",
+    "case_count": "11805"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Blocked Driveway",
+    "descriptor": "No Access",
+    "status": "Closed",
+    "case_count": "10769"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Posted Parking Sign Violation",
+    "status": "Closed",
+    "case_count": "10078"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Blocked Sidewalk",
+    "status": "Closed",
+    "case_count": "6591"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Abandoned Vehicle",
+    "descriptor": "With License Plate",
+    "status": "Closed",
+    "case_count": "5626"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "UNSANITARY CONDITION",
+    "descriptor": "PESTS",
+    "status": "Closed",
+    "case_count": "5026"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Snow or Ice",
+    "descriptor": "Sidewalk",
+    "status": "Closed",
+    "case_count": "4281"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Blocked Driveway",
+    "descriptor": "Partial Access",
+    "status": "Closed",
+    "case_count": "3891"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Condition",
+    "descriptor": "Pothole",
+    "status": "Closed",
+    "case_count": "3665"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - Commercial",
+    "descriptor": "Loud Music/Party",
+    "status": "Closed",
+    "case_count": "3568"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Derelict Vehicles",
+    "descriptor": "Derelict Vehicles",
+    "status": "Closed",
+    "case_count": "3539"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Dirty Condition",
+    "descriptor": "Trash",
+    "status": "Closed",
+    "case_count": "3483"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "UNSANITARY CONDITION",
+    "descriptor": "MOLD",
+    "status": "Closed",
+    "case_count": "3068"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Commercial Overnight Parking",
+    "status": "Closed",
+    "case_count": "3030"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "PAINT/PLASTER",
+    "descriptor": "WALL",
+    "status": "Closed",
+    "case_count": "2710"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - Street/Sidewalk",
+    "descriptor": "Loud Music/Party",
+    "status": "Closed",
+    "case_count": "2519"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "PAINT/PLASTER",
+    "descriptor": "CEILING",
+    "status": "Closed",
+    "case_count": "2517"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Blocked Crosswalk",
+    "status": "Closed",
+    "case_count": "2378"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "DOOR/WINDOW",
+    "descriptor": "DOOR",
+    "status": "Closed",
+    "case_count": "2365"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "FLOORING/STAIRS",
+    "descriptor": "FLOOR",
+    "status": "Closed",
+    "case_count": "2325"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Illegal Dumping",
+    "descriptor": "Removal Request",
+    "status": "Closed",
+    "case_count": "2286"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "PLUMBING",
+    "descriptor": "WATER SUPPLY",
+    "status": "Closed",
+    "case_count": "2217"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - Residential",
+    "descriptor": "Loud Talking",
+    "status": "Closed",
+    "case_count": "2203"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Double Parked Blocking Traffic",
+    "status": "Closed",
+    "case_count": "2106"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Traffic Signal Condition",
+    "descriptor": "Controller",
+    "status": "Closed",
+    "case_count": "1972"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Parking Permit Improper Use",
+    "status": "Closed",
+    "case_count": "1870"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "DOOR/WINDOW",
+    "descriptor": "WINDOW FRAME",
+    "status": "Closed",
+    "case_count": "1784"
+  },
+  {
+    "agency": "EDC",
+    "complaint_type": "Noise - Helicopter",
+    "descriptor": "Other",
+    "status": "Closed",
+    "case_count": "1775"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Encampment",
+    "descriptor": "N/A",
+    "status": "Closed",
+    "case_count": "1774"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "PLUMBING",
+    "descriptor": "BASIN/SINK",
+    "status": "Closed",
+    "case_count": "1707"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Light Condition",
+    "descriptor": "Street Light Out",
+    "status": "Closed",
+    "case_count": "1693"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "UNSANITARY CONDITION",
+    "descriptor": "GARBAGE/RECYCLING STORAGE",
+    "status": "Closed",
+    "case_count": "1621"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Noise",
+    "descriptor": "Noise: Construction Before/After Hours (NM1)",
+    "status": "Closed",
+    "case_count": "1596"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Lead",
+    "descriptor": "Lead Kit Request (Residential) (L10)",
+    "status": "Closed",
+    "case_count": "1560"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "WATER LEAK",
+    "descriptor": "HEAVY FLOW",
+    "status": "Closed",
+    "case_count": "1542"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Water System",
+    "descriptor": "Leak (Use Comments) (WA2)",
+    "status": "Closed",
+    "case_count": "1533"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "WATER LEAK",
+    "descriptor": "SLOW LEAK",
+    "status": "Closed",
+    "case_count": "1518"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Blocked Bike Lane",
+    "status": "Closed",
+    "case_count": "1517"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Graffiti",
+    "descriptor": "Graffiti",
+    "status": "Closed",
+    "case_count": "1419"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "APPLIANCE",
+    "descriptor": "ELECTRIC/GAS RANGE",
+    "status": "Closed",
+    "case_count": "1382"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Drug Activity",
+    "descriptor": "Use Outside",
+    "status": "Closed",
+    "case_count": "1379"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "PLUMBING",
+    "descriptor": "BATHTUB/SHOWER",
+    "status": "Closed",
+    "case_count": "1322"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Rodent",
+    "descriptor": "Rat Sighting",
+    "status": "Closed",
+    "case_count": "1320"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Double Parked Blocking Vehicle",
+    "status": "Closed",
+    "case_count": "1254"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - Street/Sidewalk",
+    "descriptor": "Loud Talking",
+    "status": "Closed",
+    "case_count": "1238"
+  },
+  {
+    "agency": "TLC",
+    "complaint_type": "For Hire Vehicle Complaint",
+    "descriptor": "Driver Complaint - Non Passenger",
+    "status": "Closed",
+    "case_count": "1183"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Water System",
+    "descriptor": "Possible Water Main Break (Use Comments) (WA1)",
+    "status": "Closed",
+    "case_count": "1113"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Panhandling",
+    "descriptor": "N/A",
+    "status": "Closed",
+    "case_count": "1092"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "License Plate Obscured",
+    "status": "Closed",
+    "case_count": "1088"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Missed Collection",
+    "descriptor": "Trash",
+    "status": "Closed",
+    "case_count": "1061"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "Elevator",
+    "descriptor": "Elevator - Single Device On Property/No Alternate Service",
+    "status": "Closed",
+    "case_count": "1037"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Water System",
+    "descriptor": "Dirty Water (WE)",
+    "status": "Closed",
+    "case_count": "1036"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "Building/Use",
+    "descriptor": "Illegal Conversion Of Residential Building/Space",
+    "status": "Closed",
+    "case_count": "1009"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "GENERAL",
+    "descriptor": "BELL/BUZZER/INTERCOM",
+    "status": "Closed",
+    "case_count": "947"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "PLUMBING",
+    "descriptor": "TOILET",
+    "status": "Closed",
+    "case_count": "931"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Non-Emergency Police Matter",
+    "descriptor": "Other (complaint details)",
+    "status": "Closed",
+    "case_count": "919"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "PLUMBING",
+    "descriptor": "RADIATOR",
+    "status": "Closed",
+    "case_count": "918"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Vendor Enforcement",
+    "descriptor": "Food Vendor",
+    "status": "Closed",
+    "case_count": "917"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "GENERAL",
+    "descriptor": "CABINET",
+    "status": "Closed",
+    "case_count": "812"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Water System",
+    "descriptor": "Hydrant Leaking (WC1)",
+    "status": "Closed",
+    "case_count": "801"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - Vehicle",
+    "descriptor": "Car/Truck Music",
+    "status": "Closed",
+    "case_count": "785"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - Vehicle",
+    "descriptor": "Engine Idling",
+    "status": "Closed",
+    "case_count": "770"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "ELECTRIC",
+    "descriptor": "POWER OUTAGE",
+    "status": "Closed",
+    "case_count": "740"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "APPLIANCE",
+    "descriptor": "REFRIGERATOR",
+    "status": "Closed",
+    "case_count": "739"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "ELECTRIC",
+    "descriptor": "OUTLET/SWITCH",
+    "status": "Closed",
+    "case_count": "729"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Snow or Ice",
+    "descriptor": "Roadway",
+    "status": "Closed",
+    "case_count": "718"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Residential Disposal Complaint",
+    "descriptor": "Trash or Recycling Not Secure",
+    "status": "Closed",
+    "case_count": "705"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Water System",
+    "descriptor": "Hydrant Running (WC3)",
+    "status": "Closed",
+    "case_count": "703"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "ELECTRIC",
+    "descriptor": "NO LIGHTING",
+    "status": "Closed",
+    "case_count": "702"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - Residential",
+    "descriptor": "Loud Television",
+    "status": "Closed",
+    "case_count": "691"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Noise",
+    "descriptor": "Noise, Barking Dog (NR5)",
+    "status": "Closed",
+    "case_count": "673"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Missed Collection",
+    "descriptor": "Compost",
+    "status": "Closed",
+    "case_count": "655"
+  },
+  {
+    "agency": "DHS",
+    "complaint_type": "Encampment",
+    "descriptor": "N/A",
+    "status": "Closed",
+    "case_count": "649"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Paper License Plates",
+    "status": "Closed",
+    "case_count": "643"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Sidewalk Condition",
+    "descriptor": "Sidewalk Violation",
+    "status": "Closed",
+    "case_count": "639"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Noise",
+    "descriptor": "Noise: Construction Equipment (NC1)",
+    "status": "Closed",
+    "case_count": "629"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "General Construction/Plumbing",
+    "descriptor": "Building Permit - None",
+    "status": "Closed",
+    "case_count": "609"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Sewer",
+    "descriptor": "Sewer Backup (Use Comments) (SA)",
+    "status": "Closed",
+    "case_count": "608"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Non-Emergency Police Matter",
+    "descriptor": "Trespassing",
+    "status": "Closed",
+    "case_count": "589"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Obstruction",
+    "descriptor": "Trash or Recycling",
+    "status": "Closed",
+    "case_count": "583"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Noise",
+    "descriptor": "Noise: Alarms (NR3)",
+    "status": "Closed",
+    "case_count": "573"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "Elevator",
+    "descriptor": "Elevator - Multiple Devices On Property",
+    "status": "Closed",
+    "case_count": "568"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - Commercial",
+    "descriptor": "Banging/Pounding",
+    "status": "Closed",
+    "case_count": "543"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Sidewalk Condition",
+    "descriptor": "Broken Sidewalk",
+    "status": "Closed",
+    "case_count": "534"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Smoking or Vaping",
+    "descriptor": "Allowed in Smoke Free Area",
+    "status": "Closed",
+    "case_count": "532"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Obstruction",
+    "descriptor": "Cone",
+    "status": "Closed",
+    "case_count": "532"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "WATER LEAK",
+    "descriptor": "DAMP SPOT",
+    "status": "Closed",
+    "case_count": "530"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Root/Sewer/Sidewalk Condition",
+    "descriptor": "Trees and Sidewalks Program",
+    "status": "Closed",
+    "case_count": "505"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "Boilers",
+    "descriptor": "Boiler - Defective/Inoperative/No Permit",
+    "status": "Closed",
+    "case_count": "502"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Fireworks",
+    "descriptor": "N/A",
+    "status": "Closed",
+    "case_count": "479"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Curb Condition",
+    "descriptor": "Broken Curb",
+    "status": "Closed",
+    "case_count": "475"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Water System",
+    "descriptor": "No Water (WNW)",
+    "status": "Closed",
+    "case_count": "471"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Non-Residential Heat",
+    "descriptor": "Inadequate or No Heat",
+    "status": "Closed",
+    "case_count": "464"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "GENERAL",
+    "descriptor": "COOKING GAS",
+    "status": "Closed",
+    "case_count": "460"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Traffic",
+    "descriptor": "Chronic Speeding",
+    "status": "Closed",
+    "case_count": "453"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "Real Time Enforcement",
+    "descriptor": "Work Without A Permit - Occupied Multiple Dwelling",
+    "status": "Closed",
+    "case_count": "452"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Air Quality",
+    "descriptor": "Air: Odor/Fumes, Vehicle Idling (AD3)",
+    "status": "Closed",
+    "case_count": "440"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - Vehicle",
+    "descriptor": "Car/Truck Horn",
+    "status": "Closed",
+    "case_count": "424"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "DOOR/WINDOW",
+    "descriptor": "DOOR FRAME",
+    "status": "Closed",
+    "case_count": "403"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Animal-Abuse",
+    "descriptor": "Neglected",
+    "status": "Closed",
+    "case_count": "402"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Noise",
+    "descriptor": "Noise: air condition/ventilation equipment (NV1)",
+    "status": "Closed",
+    "case_count": "392"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Vendor Enforcement",
+    "descriptor": "Non-Food Vendor",
+    "status": "Closed",
+    "case_count": "390"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "SAFETY",
+    "descriptor": "SMOKE DETECTOR",
+    "status": "Closed",
+    "case_count": "387"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "ELECTRIC",
+    "descriptor": "LIGHTING",
+    "status": "Closed",
+    "case_count": "383"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Damaged Tree",
+    "descriptor": "Branch or Limb Has Fallen Down",
+    "status": "Closed",
+    "case_count": "377"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Rodent",
+    "descriptor": "Signs of Rodents",
+    "status": "Closed",
+    "case_count": "373"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Traffic Signal Condition",
+    "descriptor": "Pedestrian Signal",
+    "status": "Closed",
+    "case_count": "370"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Missed Collection",
+    "descriptor": "Recycling - Paper/Metal/Glass/Rigid Plastic",
+    "status": "Closed",
+    "case_count": "367"
+  },
+  {
+    "agency": "TLC",
+    "complaint_type": "Taxi Complaint",
+    "descriptor": "Driver Complaint - Passenger",
+    "status": "Closed",
+    "case_count": "365"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Traffic Signal Condition",
+    "descriptor": "LED Lense",
+    "status": "Closed",
+    "case_count": "352"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Condition",
+    "descriptor": "Defective Hardware",
+    "status": "Closed",
+    "case_count": "349"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Traffic Signal Condition",
+    "descriptor": "Veh Signal Lamp",
+    "status": "Closed",
+    "case_count": "344"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Rodent",
+    "descriptor": "Condition Attracting Rodents",
+    "status": "Closed",
+    "case_count": "336"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Condition",
+    "descriptor": "Cave-in",
+    "status": "Closed",
+    "case_count": "334"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "DOOR/WINDOW",
+    "descriptor": "WINDOW PANE",
+    "status": "Closed",
+    "case_count": "332"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Overnight Commercial Storage",
+    "status": "Closed",
+    "case_count": "328"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Water System",
+    "descriptor": "Hydrant Running Full (WA4)",
+    "status": "Closed",
+    "case_count": "325"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Street Sweeping Complaint",
+    "descriptor": "Inadequate Sweeping",
+    "status": "Closed",
+    "case_count": "324"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "ELECTRIC",
+    "descriptor": "WIRING",
+    "status": "Closed",
+    "case_count": "317"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Unauthorized Bus Layover",
+    "status": "Closed",
+    "case_count": "314"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "SAFETY",
+    "descriptor": "CARBON MONOXIDE DETECTOR",
+    "status": "Closed",
+    "case_count": "309"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Condition",
+    "descriptor": "Blocked - Construction",
+    "status": "Closed",
+    "case_count": "301"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Illegal Dumping",
+    "descriptor": "Chronic Dumping",
+    "status": "Closed",
+    "case_count": "296"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Food Establishment",
+    "descriptor": "Rodents/Insects/Garbage",
+    "status": "Closed",
+    "case_count": "291"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Maintenance or Facility",
+    "descriptor": "Snow or Ice",
+    "status": "Closed",
+    "case_count": "291"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "General Construction/Plumbing",
+    "descriptor": "Sidewalk Shed/Pipe Scafford - Inadequate Defective/None",
+    "status": "Closed",
+    "case_count": "287"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Missed Collection",
+    "descriptor": "Recycling - Paper",
+    "status": "Closed",
+    "case_count": "286"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Dirty Condition",
+    "descriptor": "Dog Waste",
+    "status": "Closed",
+    "case_count": "285"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Condition",
+    "descriptor": "Plate Condition - Noisy",
+    "status": "Closed",
+    "case_count": "283"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Dead Animal",
+    "descriptor": "Cat",
+    "status": "Closed",
+    "case_count": "282"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Drug Activity",
+    "descriptor": "Use Indoor",
+    "status": "Closed",
+    "case_count": "278"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Illegal Posting",
+    "descriptor": "Poster or Sign",
+    "status": "Closed",
+    "case_count": "276"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "GENERAL",
+    "descriptor": "JANITOR/SUPER",
+    "status": "Closed",
+    "case_count": "260"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "UNSANITARY CONDITION",
+    "descriptor": "SEWAGE",
+    "status": "Closed",
+    "case_count": "257"
+  },
+  {
+    "agency": "TLC",
+    "complaint_type": "Lost Property",
+    "descriptor": "Bag/Wallet",
+    "status": "Closed",
+    "case_count": "256"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Missed Collection",
+    "descriptor": "Bulky Trash",
+    "status": "Closed",
+    "case_count": "255"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Dead/Dying Tree",
+    "descriptor": "Planted More Than 2 Years Ago",
+    "status": "Closed",
+    "case_count": "250"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "GENERAL",
+    "descriptor": "VENTILATION SYSTEM",
+    "status": "Closed",
+    "case_count": "248"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Indoor Air Quality",
+    "descriptor": "Chemical Vapors/Gases/Odors",
+    "status": "Closed",
+    "case_count": "247"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "PLUMBING",
+    "descriptor": "STEAM PIPE/RISER",
+    "status": "Closed",
+    "case_count": "246"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Residential Disposal Complaint",
+    "descriptor": "Waste Set Out Too Early or Too Late",
+    "status": "Closed",
+    "case_count": "245"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "General Construction/Plumbing",
+    "descriptor": "Cons - Contrary/Beyond Approved Plans/Permits",
+    "status": "Closed",
+    "case_count": "241"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "General Construction/Plumbing",
+    "descriptor": "Building Shaking/Vibrating/Structural Stability",
+    "status": "Closed",
+    "case_count": "240"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "SAFETY",
+    "descriptor": "WINDOW GUARD BROKEN/MISSING",
+    "status": "Closed",
+    "case_count": "236"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Noise",
+    "descriptor": "Noise: Jack Hammering (NC2)",
+    "status": "Closed",
+    "case_count": "220"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "Emergency Response Team (ERT)",
+    "descriptor": "After Hours Work - Illegal",
+    "status": "Closed",
+    "case_count": "218"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Food Poisoning",
+    "descriptor": "1 or 2",
+    "status": "Closed",
+    "case_count": "217"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Sidewalk Condition",
+    "descriptor": "Blocked - Construction",
+    "status": "Closed",
+    "case_count": "212"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Traffic",
+    "descriptor": "Congestion/Gridlock",
+    "status": "Closed",
+    "case_count": "208"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "SAFETY",
+    "descriptor": "FIRE ESCAPE",
+    "status": "Closed",
+    "case_count": "204"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Damaged Tree",
+    "descriptor": "Branch Cracked and Will Fall",
+    "status": "Closed",
+    "case_count": "201"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Maintenance or Facility",
+    "descriptor": "Garbage or Litter",
+    "status": "Closed",
+    "case_count": "197"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Missed Collection",
+    "descriptor": "Recycling - Metal/Glass/Rigid Plastic",
+    "status": "Closed",
+    "case_count": "194"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "Electrical",
+    "descriptor": "Electrical Wiring Defective/Exposed",
+    "status": "Closed",
+    "case_count": "188"
+  },
+  {
+    "agency": "TLC",
+    "complaint_type": "Taxi Complaint",
+    "descriptor": "Driver Complaint - Non Passenger",
+    "status": "Closed",
+    "case_count": "188"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - Commercial",
+    "descriptor": "Loud Talking",
+    "status": "Closed",
+    "case_count": "183"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Residential Disposal Complaint",
+    "descriptor": "Waste Left in Front of Other Residence",
+    "status": "Closed",
+    "case_count": "179"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Water Conservation",
+    "descriptor": "Water Meter Broken/Leaking - Private Residence (CMR)",
+    "status": "Closed",
+    "case_count": "177"
+  },
+  {
+    "agency": "DOE",
+    "complaint_type": "School Maintenance",
+    "descriptor": "Heating Problem",
+    "status": "Closed",
+    "case_count": "176"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Traffic Signal Condition",
+    "descriptor": "APS",
+    "status": "Closed",
+    "case_count": "174"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Animal in a Park",
+    "descriptor": "Dog Off Leash",
+    "status": "Closed",
+    "case_count": "172"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Abandoned Bike",
+    "descriptor": "Chained to Public Property",
+    "status": "Closed",
+    "case_count": "172"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "General Construction/Plumbing",
+    "descriptor": "Curb Cut/Driveway/Carport - Illegal",
+    "status": "Closed",
+    "case_count": "171"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Sewer",
+    "descriptor": "Catch Basin Clogged/Flooding (Use Comments) (SC)",
+    "status": "Closed",
+    "case_count": "165"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Overgrown Tree/Branches",
+    "descriptor": "Hitting Building",
+    "status": "Closed",
+    "case_count": "165"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Litter Basket Request",
+    "descriptor": "Replacement Basket",
+    "status": "Closed",
+    "case_count": "165"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "GENERAL",
+    "descriptor": "SIGNAGE MISSING",
+    "status": "Closed",
+    "case_count": "162"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "General Construction/Plumbing",
+    "descriptor": "Working Contrary To Stop Work Order",
+    "status": "Closed",
+    "case_count": "161"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Condition",
+    "descriptor": "Failed Street Repair",
+    "status": "Closed",
+    "case_count": "161"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Animal-Abuse",
+    "descriptor": "Other (complaint details)",
+    "status": "Closed",
+    "case_count": "161"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Commercial Disposal Complaint",
+    "descriptor": "Waste Disposal",
+    "status": "Closed",
+    "case_count": "160"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Snow or Ice",
+    "descriptor": "Snow Tracking",
+    "status": "Closed",
+    "case_count": "159"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Water System",
+    "descriptor": "Hydrant Defective (WC2)",
+    "status": "Closed",
+    "case_count": "155"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Outdoor Dining",
+    "descriptor": "Site Setup Condition",
+    "status": "Closed",
+    "case_count": "155"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Rodent",
+    "descriptor": "Mouse Sighting",
+    "status": "Closed",
+    "case_count": "151"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Water System",
+    "descriptor": "Excessive Water In Basement (WEFB)",
+    "status": "Closed",
+    "case_count": "150"
+  },
+  {
+    "agency": "DCWP",
+    "complaint_type": "Consumer Complaint",
+    "descriptor": "Other Store (Non-Food)",
+    "status": "Closed",
+    "case_count": "146"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Day Care",
+    "descriptor": "Day Care Facility",
+    "status": "Closed",
+    "case_count": "146"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Traffic Signal Condition",
+    "descriptor": "Veh Signal Head",
+    "status": "Closed",
+    "case_count": "146"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Sanitation Worker or Vehicle Complaint",
+    "descriptor": "Inappropriate Behavior",
+    "status": "Closed",
+    "case_count": "143"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "Building/Use",
+    "descriptor": "No Certificate Of Occupancy/Illegal/Contrary To CO",
+    "status": "Closed",
+    "case_count": "142"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "Special Projects Inspection Team (SPIT)",
+    "descriptor": "Illegal Hotel Rooms In Residential Building",
+    "status": "Closed",
+    "case_count": "142"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Light Condition",
+    "descriptor": "Street Light Out",
+    "status": "Assigned",
+    "case_count": "140"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Litter Basket Request",
+    "descriptor": "New Basket",
+    "status": "Closed",
+    "case_count": "140"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Noise - House of Worship",
+    "descriptor": "Loud Talking",
+    "status": "Closed",
+    "case_count": "140"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "GENERAL",
+    "descriptor": "MAILBOX",
+    "status": "Closed",
+    "case_count": "137"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Animal-Abuse",
+    "descriptor": "Tortured",
+    "status": "Closed",
+    "case_count": "137"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Detached Trailer",
+    "status": "Closed",
+    "case_count": "136"
+  },
+  {
+    "agency": "TLC",
+    "complaint_type": "Lost Property",
+    "descriptor": "Electronics/Phones",
+    "status": "Closed",
+    "case_count": "135"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Unsanitary Pigeon Condition",
+    "descriptor": "Pigeon Waste",
+    "status": "Closed",
+    "case_count": "134"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Maintenance or Facility",
+    "descriptor": "Structure - Outdoors",
+    "status": "Closed",
+    "case_count": "132"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Missed Collection",
+    "descriptor": "Bulky Recycling",
+    "status": "Closed",
+    "case_count": "130"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Condition",
+    "descriptor": "Rough, Pitted or Cracked Roads",
+    "status": "Closed",
+    "case_count": "127"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Air Quality",
+    "descriptor": "Air: Smoke, Vehicular (AA4)",
+    "status": "Closed",
+    "case_count": "124"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "General Construction/Plumbing",
+    "descriptor": "Fence - None/Inadequate",
+    "status": "Closed",
+    "case_count": "120"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Water System",
+    "descriptor": "LOW WATER PRESSURE - WLWP",
+    "status": "Closed",
+    "case_count": "118"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "ELEVATOR",
+    "descriptor": "MAINTENANCE",
+    "status": "Closed",
+    "case_count": "118"
+  },
+  {
+    "agency": "TLC",
+    "complaint_type": "For Hire Vehicle Complaint",
+    "descriptor": "Driver Complaint - Passenger",
+    "status": "Closed",
+    "case_count": "118"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Indoor Air Quality",
+    "descriptor": "Ventilation",
+    "status": "Closed",
+    "case_count": "114"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Street Sweeping Complaint",
+    "descriptor": "Street Not Swept",
+    "status": "Closed",
+    "case_count": "113"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Indoor Air Quality",
+    "descriptor": "Sewage Odor",
+    "status": "Closed",
+    "case_count": "112"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Damaged Tree",
+    "descriptor": "Entire Tree Has Fallen Down",
+    "status": "Closed",
+    "case_count": "112"
+  },
+  {
+    "agency": "DCWP",
+    "complaint_type": "Consumer Complaint",
+    "descriptor": "Supermarket or Grocery Store",
+    "status": "Closed",
+    "case_count": "111"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Sewer",
+    "descriptor": "Manhole Overflow (Use Comments) (SA1)",
+    "status": "Closed",
+    "case_count": "111"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "Building/Use",
+    "descriptor": "Illegal. Commercial Use In Resident Zone",
+    "status": "Closed",
+    "case_count": "110"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Drinking",
+    "descriptor": "In Public",
+    "status": "Closed",
+    "case_count": "110"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Unsanitary Animal Pvt Property",
+    "descriptor": "Dog",
+    "status": "Closed",
+    "case_count": "109"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Sewer",
+    "descriptor": "Catch Basin Search (SC2)",
+    "status": "Closed",
+    "case_count": "108"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "Building/Use",
+    "descriptor": "Zoning - Non-Conforming/Illegal Vehicle Storage",
+    "status": "Closed",
+    "case_count": "108"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Animal-Abuse",
+    "descriptor": "No Shelter",
+    "status": "Closed",
+    "case_count": "108"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Food Establishment",
+    "descriptor": "Pet/Animal",
+    "status": "Closed",
+    "case_count": "106"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Highway Condition",
+    "descriptor": "Pothole - Highway",
+    "status": "Closed",
+    "case_count": "105"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Damaged Tree",
+    "descriptor": "Tree Leaning/Uprooted",
+    "status": "Closed",
+    "case_count": "105"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Dead Animal",
+    "descriptor": "Raccoon",
+    "status": "Closed",
+    "case_count": "103"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Water System",
+    "descriptor": "Hydrant Knocked Over/Missing (WC)",
+    "status": "Closed",
+    "case_count": "100"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Traffic Signal Condition",
+    "descriptor": "Veh Sgnl Mult Lamps",
+    "status": "Closed",
+    "case_count": "100"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "General Construction/Plumbing",
+    "descriptor": "Egress - Doors Locked/Blocked/Improper/No Secondary Means",
+    "status": "Closed",
+    "case_count": "99"
+  },
+  {
+    "agency": "DCWP",
+    "complaint_type": "Consumer Complaint",
+    "descriptor": "Bodega, Deli, or Convenience Store",
+    "status": "Closed",
+    "case_count": "97"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Sign - Dangling",
+    "descriptor": "Other/Unknown",
+    "status": "Closed",
+    "case_count": "97"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Sewer",
+    "descriptor": "Street Flooding (SJ)",
+    "status": "Closed",
+    "case_count": "95"
+  },
+  {
+    "agency": "DOB",
+    "complaint_type": "General Construction/Plumbing",
+    "descriptor": "Debris - Falling Or In Danger Of Falling",
+    "status": "Closed",
+    "case_count": "95"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Traffic Signal Condition",
+    "descriptor": "LED Pedestrian Unit",
+    "status": "Closed",
+    "case_count": "95"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "PAINT/PLASTER",
+    "descriptor": "RADIATOR",
+    "status": "Closed",
+    "case_count": "94"
+  },
+  {
+    "agency": "DCWP",
+    "complaint_type": "Consumer Complaint",
+    "descriptor": "Tow Truck Company",
+    "status": "Closed",
+    "case_count": "93"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "PAINT/PLASTER",
+    "descriptor": "WINDOW/FRAME",
+    "status": "Closed",
+    "case_count": "92"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Outdoor Dining",
+    "descriptor": "Sidewalk Zone Blocked",
+    "status": "Closed",
+    "case_count": "91"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Traffic Signal Condition",
+    "descriptor": "Vehicle Signal",
+    "status": "Closed",
+    "case_count": "90"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Sign - Damaged",
+    "descriptor": "No Parking, Standing, Stopping",
+    "status": "Closed",
+    "case_count": "88"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "FLOORING/STAIRS",
+    "descriptor": "STAIRS",
+    "status": "Closed",
+    "case_count": "88"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Broken Parking Meter",
+    "descriptor": "Out of Order",
+    "status": "Closed",
+    "case_count": "87"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Indoor Air Quality",
+    "descriptor": "Other (Explain Below)",
+    "status": "Closed",
+    "case_count": "85"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Dead Animal",
+    "descriptor": "Bird",
+    "status": "Closed",
+    "case_count": "84"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Maintenance or Facility",
+    "descriptor": "Graffiti or Vandalism",
+    "status": "Closed",
+    "case_count": "83"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Sanitation Worker or Vehicle Complaint",
+    "descriptor": "Spilled Garbage",
+    "status": "Closed",
+    "case_count": "83"
+  },
+  {
+    "agency": "NYPD",
+    "complaint_type": "Traffic",
+    "descriptor": "Truck Route Violation",
+    "status": "Closed",
+    "case_count": "83"
+  },
+  {
+    "agency": "DOHMH",
+    "complaint_type": "Food Establishment",
+    "descriptor": "Food Spoiled",
+    "status": "Closed",
+    "case_count": "82"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Sign - Damaged",
+    "descriptor": "Other/Unknown",
+    "status": "Closed",
+    "case_count": "82"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Street Sign - Dangling",
+    "descriptor": "No Parking, Standing, Stopping",
+    "status": "Closed",
+    "case_count": "82"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Dumpster Complaint",
+    "descriptor": "Blocking Sidewalk or Street",
+    "status": "Closed",
+    "case_count": "82"
+  },
+  {
+    "agency": "DEP",
+    "complaint_type": "Air Quality",
+    "descriptor": "Air: Smoke, Chimney or vent (AS1)",
+    "status": "Closed",
+    "case_count": "81"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Overgrown Tree/Branches",
+    "descriptor": "Dead Branches in Tree",
+    "status": "Closed",
+    "case_count": "81"
+  },
+  {
+    "agency": "HPD",
+    "complaint_type": "PAINT/PLASTER",
+    "descriptor": "DOOR/FRAME",
+    "status": "Closed",
+    "case_count": "79"
+  },
+  {
+    "agency": "DCWP",
+    "complaint_type": "Consumer Complaint",
+    "descriptor": "Tobacco Sales",
+    "status": "Closed",
+    "case_count": "76"
+  },
+  {
+    "agency": "DOT",
+    "complaint_type": "Traffic Signal Condition",
+    "descriptor": "Ped Lamp",
+    "status": "Closed",
+    "case_count": "76"
+  },
+  {
+    "agency": "DPR",
+    "complaint_type": "Damaged Tree",
+    "descriptor": "Tree Alive - in Poor Condition",
+    "status": "Closed",
+    "case_count": "76"
+  },
+  {
+    "agency": "DSNY",
+    "complaint_type": "Obstruction",
+    "descriptor": "Merchandise",
+    "status": "Closed",
+    "case_count": "76"
+  }
+]

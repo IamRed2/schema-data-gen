@@ -1,0 +1,148 @@
+{
+  "base": [
+    {
+      "id": "temporal-grant-Korean-0",
+      "reference": "지원금 신청서는 2029년 1월 15일까지 제출할 수 있습니다.",
+      "raw": "```json\n{\"field_name\": \"status_check\", \"path\": \"$.status\", \"field_schema\": {\"type\": \"boolean\", \"description\": \"시스템 상태 확인 결과\"}, \"target_type\": \"boolean\", \"context\": {\"last_updated\": \"2023-1",
+      "json_string": false
+    },
+    {
+      "id": "temporal-grant-English-1",
+      "reference": "Grant review results will be announced on February 3, 2029.",
+      "raw": "```json\n{\"field_name\": \"status_update\", \"path\": \"$.status\", \"field_schema\": {\"type\": \"string, minLength\": 3, \"maxLength\": 160, \"description\": \"Status update confirming system readiness for operations.\"}, \"target_type\":",
+      "json_string": false
+    },
+    {
+      "id": "temporal-repair-Korean-2",
+      "reference": "기기 수리에 처음 안내해 드린 기간보다 5일이 더 걸릴 예정입니다.",
+      "raw": "```json\n{\"field_name\": \"processing_time\", \"path\": \"$.queue\", \"field_schema\": {\"type\": \"integer\", \"minimum\": 1, \"maximum\": 14}, \"target_type\": \"integer\", \"context\": {\"current_queue_",
+      "json_string": false
+    },
+    {
+      "id": "temporal-repair-English-0",
+      "reference": "Your device repair will take 2 days longer than originally estimated.",
+      "raw": "```json\n{\"field_name\": \"days_overestimate\", \"path\": \"$.estimates[0].additionalDays\", \"field_schema\": {\"type\": \"integer\", \"minimum\": 1, \"maximum\": 30}, \"target_type\": \"integer\", \"",
+      "json_string": false
+    },
+    {
+      "id": "temporal-repair-Korean-1",
+      "reference": "기기 수리는 오늘부터 2일 후에 완료될 예정입니다.",
+      "raw": "```json\n{\"field_name\": \"device_status\", \"path\": \"$.status\", \"field_schema\": {\"type\": \"string, minLength\": 3, \"maxLength\": 160, \"description\": \"기기 상태 확인. 현재 상태와 수리 소요 시간을 포함합니다.\"",
+      "json_string": false
+    },
+    {
+      "id": "temporal-repair-English-3",
+      "reference": "Your device repair should be complete in 5 days.",
+      "raw": "```json\n{\"field_name\": \"days_remaining\", \"path\": \"$.status\", \"field_schema\": {\"type\": \"integer\", \"minimum\": 1, \"description\": \"Number of days until task completion\"}, \"target_type\": \"integer\", \"context\":",
+      "json_string": false
+    }
+  ],
+  "last_block": {
+    "metrics": {
+      "steps": 24,
+      "train_examples": 170,
+      "test_examples": 70,
+      "test_token_loss": 2.0936198837138558,
+      "method": "last-blocks",
+      "last_blocks": 1,
+      "learning_rate": 1e-05,
+      "device": "xpu",
+      "training_seconds": 35.63703030000033,
+      "trainable_parameters": 35655808,
+      "train_data": "C:\\project\\스키마 기반 데이터 생성 모델 제작\\training\\train\\values.jsonl",
+      "test_data": "C:\\project\\스키마 기반 데이터 생성 모델 제작\\training\\test\\values.jsonl"
+    },
+    "rows": [
+      {
+        "id": "temporal-grant-Korean-0",
+        "reference": "지원금 신청서는 2029년 1월 15일까지 제출할 수 있습니다.",
+        "raw": "\"\n{\"field_name\": \"status\", \"path\": \"$.application\", \"field_schema\": {\"type\": \"boolean\", \"description\": \"신청 상태 확인. 유효한 신청은 true로 표시됩니다.\"}, \"target_type\": \"boolean\", \"context\": {\"last_updated\": \"",
+        "json_string": false
+      },
+      {
+        "id": "temporal-grant-English-1",
+        "reference": "Grant review results will be announced on February 3, 2029.",
+        "raw": "\"Database:alert_status\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-Korean-2",
+        "reference": "기기 수리에 처음 안내해 드린 기간보다 5일이 더 걸릴 예정입니다.",
+        "raw": "\"인쇄물_크기\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-English-0",
+        "reference": "Your device repair will take 2 days longer than originally estimated.",
+        "raw": "\"Retrieving the latest repair estimate from the device's data.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-Korean-1",
+        "reference": "기기 수리는 오늘부터 2일 후에 완료될 예정입니다.",
+        "raw": "\"인쇄물\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-English-3",
+        "reference": "Your device repair should be complete in 5 days.",
+        "raw": "\"  \n{\"field_name\": \"device_status\", \"path\": \"$.device\", \"field_schema\": {\"type\": \"string\", \"minLength\": 5, \"maxLength\": 100, \"description\": \"Current operational status of the device, including error codes and resolution steps",
+        "json_string": false
+      }
+    ]
+  },
+  "lora": {
+    "metrics": {
+      "steps": 24,
+      "train_examples": 170,
+      "test_examples": 70,
+      "test_token_loss": 1.3893825082918323,
+      "method": "lora",
+      "last_blocks": 0,
+      "learning_rate": 0.0003,
+      "device": "xpu",
+      "training_seconds": 57.75242050000088,
+      "trainable_parameters": 1597440,
+      "train_data": "C:\\project\\스키마 기반 데이터 생성 모델 제작\\training\\train\\values.jsonl",
+      "test_data": "C:\\project\\스키마 기반 데이터 생성 모델 제작\\training\\test\\values.jsonl"
+    },
+    "rows": [
+      {
+        "id": "temporal-grant-Korean-0",
+        "reference": "지원금 신청서는 2029년 1월 15일까지 제출할 수 있습니다.",
+        "raw": "\"2029년 1월 15일까지 신청서를 제출해 주세요. 마감일은 2029년 2월 3일입니다.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-grant-English-1",
+        "reference": "Grant review results will be announced on February 3, 2029.",
+        "raw": "\"Reviewing our application deadline for our next team project.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-Korean-2",
+        "reference": "기기 수리에 처음 안내해 드린 기간보다 5일이 더 걸릴 예정입니다.",
+        "raw": "\"수리에 처음 안내한 기간은 2일이었고, 추가로 5일이 더 걸리므로 총 7일이 소요됩니다.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-English-0",
+        "reference": "Your device repair will take 2 days longer than originally estimated.",
+        "raw": "\"Repair will take 7 days.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-Korean-1",
+        "reference": "기기 수리는 오늘부터 2일 후에 완료될 예정입니다.",
+        "raw": "\"수리가 오늘부터 2일 후에 완료될 예정입니다.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-English-3",
+        "reference": "Your device repair should be complete in 5 days.",
+        "raw": "\"Repair will be completed in 5 days.\"",
+        "json_string": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "bf16_lora": {
+    "metrics": {
+      "steps": 24,
+      "train_examples": 170,
+      "test_examples": 70,
+      "test_token_loss": 1.39188149869079,
+      "method": "lora",
+      "last_blocks": 0,
+      "precision": "bf16",
+      "learning_rate": 0.0003,
+      "lora_learning_rate": null,
+      "device": "xpu",
+      "training_seconds": 59.635447900000145,
+      "peak_allocated_bytes": 3655810048,
+      "trainable_parameters": 1597440,
+      "train_data": "C:\\project\\스키마 기반 데이터 생성 모델 제작\\training\\train\\values.jsonl",
+      "test_data": "C:\\project\\스키마 기반 데이터 생성 모델 제작\\training\\test\\values.jsonl"
+    },
+    "rows": [
+      {
+        "id": "temporal-grant-Korean-0",
+        "reference": "지원금 신청서는 2029년 1월 15일까지 제출할 수 있습니다.",
+        "raw": "\"2029년 1월 15일까지 신청서를 제출해 주세요. 마감일은 2029년 2월 3일입니다.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-grant-English-1",
+        "reference": "Grant review results will be announced on February 3, 2029.",
+        "raw": "\"Reviewing results will be announced on February 3, 2029.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-Korean-2",
+        "reference": "기기 수리에 처음 안내해 드린 기간보다 5일이 더 걸릴 예정입니다.",
+        "raw": "\"수리에 처음 안내한 기간은 2일이었고, 추가로 5일이 더 걸리므로 총 7일이 소요됩니다.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-English-0",
+        "reference": "Your device repair will take 2 days longer than originally estimated.",
+        "raw": "\"Additional days beyond the original estimate is 7.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-Korean-1",
+        "reference": "기기 수리는 오늘부터 2일 후에 완료될 예정입니다.",
+        "raw": "\"수리가 오늘부터 2일 남았습니다. 필요한 부품을 오늘 오후 3시에 방문해 주세요.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-English-3",
+        "reference": "Your device repair should be complete in 5 days.",
+        "raw": "\"Repair will be completed in 5 days.\"",
+        "json_string": true
+      }
+    ]
+  },
+  "hybrid": {
+    "metrics": {
+      "steps": 24,
+      "train_examples": 170,
+      "test_examples": 70,
+      "test_token_loss": 1.3337376486151575,
+      "method": "hybrid",
+      "last_blocks": 1,
+      "precision": "bf16",
+      "learning_rate": 1e-05,
+      "lora_learning_rate": 0.0003,
+      "device": "xpu",
+      "training_seconds": 56.76937280000129,
+      "peak_allocated_bytes": 4124047872,
+      "trainable_parameters": 37200000,
+      "train_data": "C:\\project\\스키마 기반 데이터 생성 모델 제작\\training\\train\\values.jsonl",
+      "test_data": "C:\\project\\스키마 기반 데이터 생성 모델 제작\\training\\test\\values.jsonl"
+    },
+    "rows": [
+      {
+        "id": "temporal-grant-Korean-0",
+        "reference": "지원금 신청서는 2029년 1월 15일까지 제출할 수 있습니다.",
+        "raw": "\"신청서를 2029년 1월 15일까지 제출해 주시기 바랍니다.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-grant-English-1",
+        "reference": "Grant review results will be announced on February 3, 2029.",
+        "raw": "\"Reviewing applications will be announced on February 3, 2029.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-Korean-2",
+        "reference": "기기 수리에 처음 안내해 드린 기간보다 5일이 더 걸릴 예정입니다.",
+        "raw": "\"수리에 처음부터 2일이 걸렸고, 추가로 5일이 더 걸릴 예정입니다.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-English-0",
+        "reference": "Your device repair will take 2 days longer than originally estimated.",
+        "raw": "\"Repair will take 7 days.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-Korean-1",
+        "reference": "기기 수리는 오늘부터 2일 후에 완료될 예정입니다.",
+        "raw": "\"수리가 오늘부터 2일 후에 완료될 예정입니다.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-English-3",
+        "reference": "Your device repair should be complete in 5 days.",
+        "raw": "\"Repair will be completed in 5 days.\"",
+        "json_string": true
+      }
+    ]
+  },
+  "fp32_lora": {
+    "metrics": {
+      "steps": 24,
+      "train_examples": 170,
+      "test_examples": 70,
+      "test_token_loss": 1.3893825082918323,
+      "method": "lora",
+      "last_blocks": 0,
+      "precision": "fp32",
+      "learning_rate": 0.0003,
+      "lora_learning_rate": null,
+      "device": "xpu",
+      "training_seconds": 54.266139499995916,
+      "peak_allocated_bytes": 6440974336,
+      "trainable_parameters": 1597440,
+      "train_data": "C:\\project\\스키마 기반 데이터 생성 모델 제작\\training\\train\\values.jsonl",
+      "test_data": "C:\\project\\스키마 기반 데이터 생성 모델 제작\\training\\test\\values.jsonl"
+    },
+    "rows": [
+      {
+        "id": "temporal-grant-Korean-0",
+        "reference": "지원금 신청서는 2029년 1월 15일까지 제출할 수 있습니다.",
+        "raw": "\"2029년 1월 15일까지 신청서를 제출해 주세요. 마감일은 2029년 2월 3일입니다.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-grant-English-1",
+        "reference": "Grant review results will be announced on February 3, 2029.",
+        "raw": "\"Reviewing our application deadline for our next team project.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-Korean-2",
+        "reference": "기기 수리에 처음 안내해 드린 기간보다 5일이 더 걸릴 예정입니다.",
+        "raw": "\"수리에 처음 안내한 기간은 2일이었고, 추가로 5일이 더 걸리므로 총 7일이 소요됩니다.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-English-0",
+        "reference": "Your device repair will take 2 days longer than originally estimated.",
+        "raw": "\"Repair will take 7 days.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-Korean-1",
+        "reference": "기기 수리는 오늘부터 2일 후에 완료될 예정입니다.",
+        "raw": "\"수리가 오늘부터 2일 후에 완료될 예정입니다.\"",
+        "json_string": true
+      },
+      {
+        "id": "temporal-repair-English-3",
+        "reference": "Your device repair should be complete in 5 days.",
+        "raw": "\"Repair will be completed in 5 days.\"",
+        "json_string": true
+      }
+    ]
+  }
+}

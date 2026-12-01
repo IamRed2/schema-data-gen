@@ -2,6 +2,7 @@ import json
 import sys
 
 from schema_generator.value_generator import INSTRUCTIONS, decode_value, value_output_schema
+from schema_generator.fact_templates import field_instructions
 
 
 def load_backend(model, device):
@@ -37,7 +38,7 @@ def load_backend(model, device):
         grammar.json_schema = json.dumps(value_output_schema(request))
         config.structured_output_config = grammar
         history = [
-            {"role": "system", "content": INSTRUCTIONS},
+            {"role": "system", "content": field_instructions(request, INSTRUCTIONS)},
             {"role": "user", "content": json.dumps(request, ensure_ascii=False) + "\n/no_think"},
         ]
         prompt = pipeline.get_tokenizer().apply_chat_template(history, add_generation_prompt=True)

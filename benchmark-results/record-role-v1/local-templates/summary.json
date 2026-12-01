@@ -1,0 +1,242 @@
+[
+  {
+    "case": "duration",
+    "mode": "direct",
+    "seconds": 31.456,
+    "records": 12,
+    "records_per_second": 0.381,
+    "facts_match": 6,
+    "facts_and_item_match": 6,
+    "stderr": "llama-server ready in 1.17s, GPU layers 31/31",
+    "scores": [
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": false
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      }
+    ]
+  },
+  {
+    "case": "duration",
+    "mode": "template",
+    "seconds": 14.067,
+    "records": 12,
+    "records_per_second": 0.853,
+    "facts_match": 12,
+    "facts_and_item_match": 12,
+    "stderr": "llama-server ready in 1.11s, GPU layers 31/31",
+    "scores": [
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      }
+    ]
+  },
+  {
+    "case": "deadline",
+    "mode": "direct",
+    "seconds": 22.676,
+    "records": 12,
+    "records_per_second": 0.529,
+    "facts_match": 1,
+    "facts_and_item_match": 1,
+    "stderr": "llama-server ready in 1.09s, GPU layers 31/31",
+    "scores": [
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      },
+      {
+        "facts_match": false,
+        "item_present": true
+      }
+    ]
+  },
+  {
+    "case": "deadline",
+    "mode": "template",
+    "seconds": 11.065,
+    "records": 12,
+    "records_per_second": 1.084,
+    "facts_match": 12,
+    "facts_and_item_match": 12,
+    "stderr": "llama-server ready in 0.97s, GPU layers 31/31",
+    "scores": [
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      },
+      {
+        "facts_match": true,
+        "item_present": true
+      }
+    ]
+  }
+]

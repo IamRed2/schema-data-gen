@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "category": {"type": "string", "enum": ["refund", "delivery", "account"]},
+    "priority": {"type": "string", "enum": ["low", "normal", "high"]},
+    "subject": {"type": "string", "minLength": 2, "maxLength": 70, "description": "Short title summarizing the customer's issue in the selected category."},
+    "message": {"type": "string", "minLength": 2, "maxLength": 240, "description": "Customer inquiry message. Describe the problem in the title and include the customer's requested action."},
+    "resolution": {"type": "null", "description": "An unresolved ticket has no resolution yet."}
+  },
+  "required": ["category", "priority", "subject", "message", "resolution"],
+  "additionalProperties": false
+}

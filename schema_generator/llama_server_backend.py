@@ -14,6 +14,7 @@ from contextlib import contextmanager
 from pathlib import Path
 
 from schema_generator.value_generator import INSTRUCTIONS, decode_value, value_output_schema
+from schema_generator.fact_templates import FACT_TEMPLATE_TASK, field_instructions
 
 
 @contextmanager
@@ -72,22 +73,27 @@ def load_server_backend(executable, model, adapter=None, device="auto", *, forma
                 placement = f", GPU layers {offload[-1][0]}/{offload[-1][1]}" if offload else ""
                 print(f"llama-server ready in {time.perf_counter() - started:.2f}s{placement}", file=sys.stderr)
 
-                def generate(request, seed):
+                def generate(request, seed, *, output_schema=None):
                     messages = [
-                        {"role": "system", "content": INSTRUCTIONS},
+                        {"role": "system", "content": field_instructions(request, INSTRUCTIONS)},
                         {"role": "user", "content": json.dumps(request, ensure_ascii=False) + "\n/no_think"},
                     ] if format_messages is None else format_messages(request)
                     payload = {
                         "messages": messages,
-                        "response_format": {"type": "json_schema", "schema": value_output_schema(request)},
+                        "response_format": {"type": "json_schema", "schema": (
+                            value_output_schema(request) if output_schema is None else output_schema
+                        )},
                         "max_tokens": 512, "seed": seed, "cache_prompt": True,
                     }
+                    if request.get("task") == FACT_TEMPLATE_TASK:
+                        payload.update(max_tokens=128, temperature=0)
                     try:
                         result = call("/v1/chat/completions", payload)
                     except urllib.error.HTTPError as error:
                         detail = error.read(2000).decode("utf-8", errors="replace")
                         raise RuntimeError(f"llama-server returned HTTP {error.code}: {detail}") from error
-                    return decode_value(result["choices"][0]["message"]["content"])
+                    content = result["choices"][0]["message"]["content"]
+                    return decode_value(content) if output_schema is None else json.loads(content)
 
                 yield generate
             finally:

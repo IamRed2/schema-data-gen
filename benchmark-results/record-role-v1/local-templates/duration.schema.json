@@ -1,0 +1,43 @@
+{
+  "type": "object",
+  "title": "원고 디지털화 일정",
+  "description": "원고 디지털화 일정",
+  "properties": {
+    "item": {
+      "enum": [
+        "회의록",
+        "신청서",
+        "안내문"
+      ]
+    },
+    "revised_days": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 14
+    },
+    "check_days": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 100,
+      "description": "자료명과 전체 작업 기간 안내를 나타내는 제목."
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 160,
+      "description": "자료명과 변경 후 전체 디지털화 기간만 표시하는 문장."
+    }
+  },
+  "required": [
+    "item",
+    "revised_days",
+    "check_days",
+    "subject",
+    "summary"
+  ]
+}

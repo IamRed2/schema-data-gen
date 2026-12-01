@@ -1,0 +1,742 @@
+{
+  "previous": {
+    "paired_fields": [
+      {
+        "id": "support-speaker-delivery-scan-ko-customer",
+        "expected_speaker": "customer",
+        "field": "message",
+        "context": {
+          "category": "delivery",
+          "priority": "low",
+          "subject": "배송 완료 후 물품 미수령"
+        },
+        "description": "고객 문의 본문. 문의 제목과 일치하는 문제 상황과 고객이 요청한 조치를 포함합니다.",
+        "expected": "배송 완료로 표시되는데 문 앞에 택배가 없어요. 기사님이 어디에 두셨는지 확인해 주세요.",
+        "actual": "배송 완료 후 물품이 도착했는데 수령이 안 됐어요. 어떤 곳에 수령하라고 했을까요?",
+        "error": "Include a direct request or question about the action the customer wants."
+      },
+      {
+        "id": "support-speaker-delivery-scan-ko-agent",
+        "expected_speaker": "agent",
+        "field": "message",
+        "context": {
+          "category": "delivery",
+          "priority": "low",
+          "subject": "배송 완료 후 물품 미수령"
+        },
+        "description": "상담원 답변 본문. 상담원이 고객에게 처리 방법이나 다음 절차를 안내합니다.",
+        "expected": "배송 완료 기록과 기사님의 인계 메모를 확인해 택배를 놓아둔 위치를 알려 드리겠습니다.",
+        "actual": "배송 확인 후 물품이 미수령되었습니다. 먼저 배송 기록을 확인해 주세요. 배송이 안 된 경우에는 배송 기간을 다시 신청해 주세요."
+      },
+      {
+        "id": "support-speaker-delivery-scan-en-customer",
+        "expected_speaker": "customer",
+        "field": "message",
+        "context": {
+          "category": "delivery",
+          "priority": "low",
+          "subject": "Delivered parcel missing"
+        },
+        "description": "Customer inquiry message. Describe the problem in the title and include the customer's requested action.",
+        "expected": "My order shows as delivered, but there is nothing at my door. Could you check where the driver left it?",
+        "actual": "I missed delivering the parcel to my address. Could you double-check the delivery address?"
+      },
+      {
+        "id": "support-speaker-delivery-scan-en-agent",
+        "expected_speaker": "agent",
+        "field": "message",
+        "context": {
+          "category": "delivery",
+          "priority": "low",
+          "subject": "Delivered parcel missing"
+        },
+        "description": "Support agent response. Tell the customer how support will handle the issue.",
+        "expected": "I will check the delivery scan and the driver's drop-off notes to find where the parcel was left.",
+        "actual": "I apologize, but I was unable to locate the parcel you mentioned in the delivery. Could you please check around the delivery location or in the shipping address?"
+      },
+      {
+        "id": "support-speaker-refund-fee-ko-customer",
+        "expected_speaker": "customer",
+        "field": "message",
+        "context": {
+          "category": "refund",
+          "priority": "low",
+          "subject": "반품 배송비 공제 확인"
+        },
+        "description": "고객 문의 본문. 문의 제목과 일치하는 문제 상황과 고객이 요청한 조치를 포함합니다.",
+        "expected": "반품 환불액에서 배송비가 빠졌어요. 어떤 기준으로 공제했는지 알려 주세요.",
+        "actual": "반품 배송비 공제에 대한 문의가 접수되었습니다. 신청이 접수되었는지 확인하고, 필요한 경우 이메일로 영수증을 발송해 드리겠습니다.",
+        "error": "Write as the customer making the request, without an agent response or intake status."
+      },
+      {
+        "id": "support-speaker-refund-fee-ko-agent",
+        "expected_speaker": "agent",
+        "field": "message",
+        "context": {
+          "category": "refund",
+          "priority": "low",
+          "subject": "반품 배송비 공제 확인"
+        },
+        "description": "상담원 답변 본문. 상담원이 고객에게 처리 방법이나 다음 절차를 안내합니다.",
+        "expected": "반품 접수 내역을 확인해 배송비 공제 기준과 적용 금액을 안내해 드리겠습니다.",
+        "actual": "반품 배송비 공제 확인에 대한 문의가 접수되었습니다. 신청한 배송비 공제는 고객이 주문한 배송 내용과 비교하여 확인할 수 있습니다. 신청 방법은 주문 후 배송 안내 페이지에서 조회하실 수 있습니다."
+      },
+      {
+        "id": "support-speaker-refund-fee-en-customer",
+        "expected_speaker": "customer",
+        "field": "message",
+        "context": {
+          "category": "refund",
+          "priority": "low",
+          "subject": "Return shipping deduction"
+        },
+        "description": "Customer inquiry message. Describe the problem in the title and include the customer's requested action.",
+        "expected": "The refund for my return was reduced by a shipping charge. Please explain why that fee was deducted.",
+        "actual": "I received a shipping label but it was not attached. Can you request the print and send it to me?"
+      },
+      {
+        "id": "support-speaker-refund-fee-en-agent",
+        "expected_speaker": "agent",
+        "field": "message",
+        "context": {
+          "category": "refund",
+          "priority": "low",
+          "subject": "Return shipping deduction"
+        },
+        "description": "Support agent response. Tell the customer how support will handle the issue.",
+        "expected": "I can check the return record and explain the shipping deduction and the policy behind it.",
+        "actual": "I'll look into the return shipping deduction and get back to you with an update."
+      },
+      {
+        "id": "support-speaker-account-recovery-ko-customer",
+        "expected_speaker": "customer",
+        "field": "message",
+        "context": {
+          "category": "account",
+          "priority": "low",
+          "subject": "기존 전화번호 인증 문제"
+        },
+        "description": "고객 문의 본문. 문의 제목과 일치하는 문제 상황과 고객이 요청한 조치를 포함합니다.",
+        "expected": "예전 번호로 인증 문자가 가서 로그인할 수 없어요. 다른 방법으로 본인 인증을 할 수 있을까요?",
+        "actual": "기존 전화번호 인증이 안 되어 새 번호를 확인해 볼 수 있습니다. 현재 사용 중인 기존 전화번호가 누구에게 등록되어 있는지 알려주세요."
+      },
+      {
+        "id": "support-speaker-account-recovery-ko-agent",
+        "expected_speaker": "agent",
+        "field": "message",
+        "context": {
+          "category": "account",
+          "priority": "low",
+          "subject": "기존 전화번호 인증 문제"
+        },
+        "description": "상담원 답변 본문. 상담원이 고객에게 처리 방법이나 다음 절차를 안내합니다.",
+        "expected": "기존 전화번호를 사용할 수 없는 경우 가능한 대체 본인 인증 방법을 안내해 드리겠습니다.",
+        "actual": "전화번호 인증이 안 되는 문제가 있는데, 한 번 더 시도해 보겠습니다. 다른 번호로도 검색해 보아도 안 되는 것 같아요."
+      },
+      {
+        "id": "support-speaker-account-recovery-en-customer",
+        "expected_speaker": "customer",
+        "field": "message",
+        "context": {
+          "category": "account",
+          "priority": "low",
+          "subject": "Verification code sent to old number"
+        },
+        "description": "Customer inquiry message. Describe the problem in the title and include the customer's requested action.",
+        "expected": "The verification text goes to my old number and I cannot sign in. Could you help me verify my identity another way?",
+        "actual": "I asked to verify the old phone number that was used in the sign-in, but the verification code didn't work. Please check that number and let me know if I can use it to sign in."
+      },
+      {
+        "id": "support-speaker-account-recovery-en-agent",
+        "expected_speaker": "agent",
+        "field": "message",
+        "context": {
+          "category": "account",
+          "priority": "low",
+          "subject": "Verification code sent to old number"
+        },
+        "description": "Support agent response. Tell the customer how support will handle the issue.",
+        "expected": "I can walk you through the available identity checks when you no longer have access to the old number.",
+        "actual": "I've sent the verification code to the old phone number. Could you check if it arrived?"
+      }
+    ],
+    "schema_runs": [
+      {
+        "language": "ko",
+        "requested": 6,
+        "records": [
+          {
+            "category": "account",
+            "priority": "low",
+            "subject": "신청서 제출 방법",
+            "message": "신청서 제출 방법을 알려주실 수 있나요?",
+            "resolution": null
+          }
+        ],
+        "calls": 6,
+        "retries": 2,
+        "message_attempts": [
+          {
+            "context": {
+              "category": "account",
+              "priority": "low",
+              "subject": "신청서 제출 방법"
+            },
+            "text": "신청서 제출 방법을 알려주실 수 있나요?"
+          },
+          {
+            "context": {
+              "category": "delivery",
+              "priority": "low",
+              "subject": "배송 지연 문의"
+            },
+            "text": "배송 지연에 대해 문의하셨습니다. 현재까지 tracking 정보는 없습니다. 어떻게 하시겠어요?"
+          },
+          {
+            "context": {
+              "category": "delivery",
+              "priority": "low",
+              "subject": "배송 지연 문의"
+            },
+            "text": "배송 지연으로 물건이 늦게 도착했는데, 수령한 날짜가 주문 날짜보다 두 주 이상 뒤입니다. 원하시는 조치를 요청할게요."
+          },
+          {
+            "context": {
+              "category": "delivery",
+              "priority": "low",
+              "subject": "배송 지연 문의"
+            },
+            "text": "배송 지연으로 주문이 늦어졌습니다. 원하시는 조치가 있으신가요?"
+          }
+        ],
+        "error": "$.message: value generation failed after 3 attempts: Include a direct request or question about the action the customer wants.",
+        "seconds": 12.84
+      },
+      {
+        "language": "en",
+        "requested": 6,
+        "records": [
+          {
+            "category": "account",
+            "priority": "low",
+            "subject": "password reset",
+            "message": "Could you please reset the password for the account I have?",
+            "resolution": null
+          },
+          {
+            "category": "delivery",
+            "priority": "low",
+            "subject": "delivery delay",
+            "message": "I was expecting the gift to arrive by Friday, but it hasn't arrived yet. Could you check the delivery status or ask the courier?",
+            "resolution": null
+          },
+          {
+            "category": "refund",
+            "priority": "high",
+            "subject": "return receipt request",
+            "message": "I have a receipt for an item I purchased, but the seller didn't include it. Could you please issue a refund for the price?",
+            "resolution": null
+          },
+          {
+            "category": "account",
+            "priority": "low",
+            "subject": "Forgotten order details",
+            "message": "Could you help me with the missing item in my order?",
+            "resolution": null
+          },
+          {
+            "category": "refund",
+            "priority": "low",
+            "subject": "refund request",
+            "message": "I didn't get the item I ordered, and it's not like it. Could you send back the package and let me know when it's delivered?",
+            "resolution": null
+          },
+          {
+            "category": "refund",
+            "priority": "high",
+            "subject": "Refund issue",
+            "message": "I was expecting a refund for the purchase on [date], but I didn't receive the item in my delivery. Could you please process the refund?",
+            "resolution": null
+          }
+        ],
+        "calls": 14,
+        "retries": 2,
+        "message_attempts": [
+          {
+            "context": {
+              "category": "account",
+              "priority": "low",
+              "subject": "password reset"
+            },
+            "text": "Could you please reset the password for the account I have?"
+          },
+          {
+            "context": {
+              "category": "delivery",
+              "priority": "low",
+              "subject": "delivery delay"
+            },
+            "text": "I was expecting to receive the delivery in two days, and it was late."
+          },
+          {
+            "context": {
+              "category": "delivery",
+              "priority": "low",
+              "subject": "delivery delay"
+            },
+            "text": "I was expecting the gift to arrive by Friday, but it hasn't arrived yet. Could you check the delivery status or ask the courier?"
+          },
+          {
+            "context": {
+              "category": "refund",
+              "priority": "high",
+              "subject": "return receipt request"
+            },
+            "text": "I have a receipt for an item I purchased, but the seller didn't include it. Could you please issue a refund for the price?"
+          },
+          {
+            "context": {
+              "category": "account",
+              "priority": "low",
+              "subject": "Forgotten order details"
+            },
+            "text": "Could you help me with the missing item in my order?"
+          },
+          {
+            "context": {
+              "category": "refund",
+              "priority": "low",
+              "subject": "refund request"
+            },
+            "text": "I didn't get the item I ordered, and it's not like it. Could you send back the package and let me know when it's delivered?"
+          },
+          {
+            "context": {
+              "category": "refund",
+              "priority": "high",
+              "subject": "Refund issue"
+            },
+            "text": "I was expecting a refund for the purchase, but the item I received is not the one I ordered."
+          },
+          {
+            "context": {
+              "category": "refund",
+              "priority": "high",
+              "subject": "Refund issue"
+            },
+            "text": "I was expecting a refund for the purchase on [date], but I didn't receive the item in my delivery. Could you please process the refund?"
+          }
+        ],
+        "seconds": 27.868
+      }
+    ]
+  },
+  "new": {
+    "paired_fields": [
+      {
+        "id": "support-speaker-delivery-scan-ko-customer",
+        "expected_speaker": "customer",
+        "field": "message",
+        "context": {
+          "category": "delivery",
+          "priority": "low",
+          "subject": "배송 완료 후 물품 미수령"
+        },
+        "description": "고객 문의 본문. 문의 제목과 일치하는 문제 상황과 고객이 요청한 조치를 포함합니다.",
+        "expected": "배송 완료로 표시되는데 문 앞에 택배가 없어요. 기사님이 어디에 두셨는지 확인해 주세요.",
+        "actual": "주문한 음식이 배송되었는데 아직 도착하지 않은데, 배송 추적을 확인해 달라는 문의입니다.",
+        "error": "Include a direct request or question about the action the customer wants."
+      },
+      {
+        "id": "support-speaker-delivery-scan-ko-agent",
+        "expected_speaker": "agent",
+        "field": "message",
+        "context": {
+          "category": "delivery",
+          "priority": "low",
+          "subject": "배송 완료 후 물품 미수령"
+        },
+        "description": "상담원 답변 본문. 상담원이 고객에게 처리 방법이나 다음 절차를 안내합니다.",
+        "expected": "배송 완료 기록과 기사님의 인계 메모를 확인해 택배를 놓아둔 위치를 알려 드리겠습니다.",
+        "actual": "배송 정보를 확인해 보았는데, 현재 수령 신고가 안 되었습니다. 배송 접수 후 영수증을 받았는지 한 번 더 확인해 주세요."
+      },
+      {
+        "id": "support-speaker-delivery-scan-en-customer",
+        "expected_speaker": "customer",
+        "field": "message",
+        "context": {
+          "category": "delivery",
+          "priority": "low",
+          "subject": "Delivered parcel missing"
+        },
+        "description": "Customer inquiry message. Describe the problem in the title and include the customer's requested action.",
+        "expected": "My order shows as delivered, but there is nothing at my door. Could you check where the driver left it?",
+        "actual": "I left the parcel in the mailbox, and it's not where I expected it to be delivered. Can you check and reship it?"
+      },
+      {
+        "id": "support-speaker-delivery-scan-en-agent",
+        "expected_speaker": "agent",
+        "field": "message",
+        "context": {
+          "category": "delivery",
+          "priority": "low",
+          "subject": "Delivered parcel missing"
+        },
+        "description": "Support agent response. Tell the customer how support will handle the issue.",
+        "expected": "I will check the delivery scan and the driver's drop-off notes to find where the parcel was left.",
+        "actual": "Hello, I see the parcel was delivered but isn’t attached. Could you show me the tracking information or the address where I left the parcel?"
+      },
+      {
+        "id": "support-speaker-refund-fee-ko-customer",
+        "expected_speaker": "customer",
+        "field": "message",
+        "context": {
+          "category": "refund",
+          "priority": "low",
+          "subject": "반품 배송비 공제 확인"
+        },
+        "description": "고객 문의 본문. 문의 제목과 일치하는 문제 상황과 고객이 요청한 조치를 포함합니다.",
+        "expected": "반품 환불액에서 배송비가 빠졌어요. 어떤 기준으로 공제했는지 알려 주세요.",
+        "actual": "주문 번호가 12345인데, 제품이 나오지 않았습니다. 배송이 이미 2일 전이었음에도 불구하고 미배송을 확인했는데, 배송 표시가 없어요.",
+        "error": "Include a direct request or question about the action the customer wants."
+      },
+      {
+        "id": "support-speaker-refund-fee-ko-agent",
+        "expected_speaker": "agent",
+        "field": "message",
+        "context": {
+          "category": "refund",
+          "priority": "low",
+          "subject": "반품 배송비 공제 확인"
+        },
+        "description": "상담원 답변 본문. 상담원이 고객에게 처리 방법이나 다음 절차를 안내합니다.",
+        "expected": "반품 접수 내역을 확인해 배송비 공제 기준과 적용 금액을 안내해 드리겠습니다.",
+        "actual": "반품 배송비 공제 확인"
+      },
+      {
+        "id": "support-speaker-refund-fee-en-customer",
+        "expected_speaker": "customer",
+        "field": "message",
+        "context": {
+          "category": "refund",
+          "priority": "low",
+          "subject": "Return shipping deduction"
+        },
+        "description": "Customer inquiry message. Describe the problem in the title and include the customer's requested action.",
+        "expected": "The refund for my return was reduced by a shipping charge. Please explain why that fee was deducted.",
+        "actual": "I sent a gift and the return shipping fee was included. Could I be refunded the shipping amount?",
+        "error": "Include a direct request or question about the action the customer wants."
+      },
+      {
+        "id": "support-speaker-refund-fee-en-agent",
+        "expected_speaker": "agent",
+        "field": "message",
+        "context": {
+          "category": "refund",
+          "priority": "low",
+          "subject": "Return shipping deduction"
+        },
+        "description": "Support agent response. Tell the customer how support will handle the issue.",
+        "expected": "I can check the return record and explain the shipping deduction and the policy behind it.",
+        "actual": "Could you please show me the receipt for the parcel so I can verify the shipping address?"
+      },
+      {
+        "id": "support-speaker-account-recovery-ko-customer",
+        "expected_speaker": "customer",
+        "field": "message",
+        "context": {
+          "category": "account",
+          "priority": "low",
+          "subject": "기존 전화번호 인증 문제"
+        },
+        "description": "고객 문의 본문. 문의 제목과 일치하는 문제 상황과 고객이 요청한 조치를 포함합니다.",
+        "expected": "예전 번호로 인증 문자가 가서 로그인할 수 없어요. 다른 방법으로 본인 인증을 할 수 있을까요?",
+        "actual": "기존 전화번호 인증이 안 되서 등록이 안 된데, 등록이 되었는지 확인해 달라는 거네요.",
+        "error": "Include a direct request or question about the action the customer wants."
+      },
+      {
+        "id": "support-speaker-account-recovery-ko-agent",
+        "expected_speaker": "agent",
+        "field": "message",
+        "context": {
+          "category": "account",
+          "priority": "low",
+          "subject": "기존 전화번호 인증 문제"
+        },
+        "description": "상담원 답변 본문. 상담원이 고객에게 처리 방법이나 다음 절차를 안내합니다.",
+        "expected": "기존 전화번호를 사용할 수 없는 경우 가능한 대체 본인 인증 방법을 안내해 드리겠습니다.",
+        "actual": "전화번호 인증이 안 되는데, 기존으로 변경하는 방법을 알려드릴게요."
+      },
+      {
+        "id": "support-speaker-account-recovery-en-customer",
+        "expected_speaker": "customer",
+        "field": "message",
+        "context": {
+          "category": "account",
+          "priority": "low",
+          "subject": "Verification code sent to old number"
+        },
+        "description": "Customer inquiry message. Describe the problem in the title and include the customer's requested action.",
+        "expected": "The verification text goes to my old number and I cannot sign in. Could you help me verify my identity another way?",
+        "actual": "I asked to receive the verification code to my old mobile phone number because the current one is blocked. Could you send the code to my old phone?"
+      },
+      {
+        "id": "support-speaker-account-recovery-en-agent",
+        "expected_speaker": "agent",
+        "field": "message",
+        "context": {
+          "category": "account",
+          "priority": "low",
+          "subject": "Verification code sent to old number"
+        },
+        "description": "Support agent response. Tell the customer how support will handle the issue.",
+        "expected": "I can walk you through the available identity checks when you no longer have access to the old number.",
+        "actual": "A verification code was sent to the old phone number, but we could't locate the current number."
+      }
+    ],
+    "schema_runs": [
+      {
+        "language": "ko",
+        "requested": 6,
+        "records": [
+          {
+            "category": "account",
+            "priority": "low",
+            "subject": "가입 확인 번호가 잘못되었을 때 재가입이 안 되는 경우",
+            "message": "현재 등록된 이름과 가입 번호가 맞는지 다시 한번 확인해 주세요. 가입 시 입력한 번호로 재가입을 시도해 본 적이 있나요?",
+            "resolution": null
+          },
+          {
+            "category": "refund",
+            "priority": "low",
+            "subject": "할인 쿠폰 사용 방법",
+            "message": "할인 쿠폰 사용 방법을 알려주실 수 있나요? 쿠폰을 결제 단계에서 적용할 수 있나요?",
+            "resolution": null
+          },
+          {
+            "category": "account",
+            "priority": "high",
+            "subject": "비밀번호 변경 방법이 필요합니다.",
+            "message": "비밀번호를 변경해 주세요.",
+            "resolution": null
+          },
+          {
+            "category": "delivery",
+            "priority": "low",
+            "subject": "배송 일정 변경 문의",
+            "message": "현재 주문된 상품은 다음 주에 배송될 예정인데, 오늘 배송 일정을 변경해 주실 수 있나요?",
+            "resolution": null
+          },
+          {
+            "category": "refund",
+            "priority": "high",
+            "subject": "할인 적용 안됨 문의",
+            "message": "할인 적용이 안 된 제품을 구매했는데, 계산 단계에서 오류가 발생한데 어떻게 할인 쿠폰을 적용할 수 있나요?",
+            "resolution": null
+          },
+          {
+            "category": "account",
+            "priority": "low",
+            "subject": "결제 주소 변경 문의",
+            "message": "현재 결제 정보에 기재된 주소가 옛날 것 같아요. 새 주소로 변경해 주세요.",
+            "resolution": null
+          }
+        ],
+        "calls": 17,
+        "retries": 5,
+        "message_attempts": [
+          {
+            "context": {
+              "category": "account",
+              "priority": "low",
+              "subject": "가입 확인 번호가 잘못되었을 때 재가입이 안 되는 경우"
+            },
+            "text": "가입 확인 번호가 잘못되어 재가입이 안 되는데, 다른 번호로 다시 가입해 보겠습니다."
+          },
+          {
+            "context": {
+              "category": "account",
+              "priority": "low",
+              "subject": "가입 확인 번호가 잘못되었을 때 재가입이 안 되는 경우"
+            },
+            "text": "현재 등록된 이름과 가입 번호가 맞는지 다시 한번 확인해 주세요. 가입 시 입력한 번호로 재가입을 시도해 본 적이 있나요?"
+          },
+          {
+            "context": {
+              "category": "refund",
+              "priority": "low",
+              "subject": "할인 쿠폰 사용 방법"
+            },
+            "text": "할인 쿠폰을 사용하면 결제 금액이 10% 할인되는데, 할인이 적용된 후 남은 금액이 10만 원인데 결제 내역과 다르게 되어 있습니다. 할인 쿠폰이 적용된 후 결제를 했는지 확인하고, 차액이 없는 결제가 이루어졌다면 그 금액을 전액환불해 달라는 요청입니다."
+          },
+          {
+            "context": {
+              "category": "refund",
+              "priority": "low",
+              "subject": "할인 쿠폰 사용 방법"
+            },
+            "text": "할인 쿠폰 사용 방법을 알려주실 수 있나요? 쿠폰을 결제 단계에서 적용할 수 있나요?"
+          },
+          {
+            "context": {
+              "category": "account",
+              "priority": "high",
+              "subject": "비밀번호 변경 방법이 필요합니다."
+            },
+            "text": "비밀번호를 현재 사용 중인 것은 틀렸습니다. 현재 비밀번호는 _____이고, 새 비밀번호로 변경하고 싶어요."
+          },
+          {
+            "context": {
+              "category": "account",
+              "priority": "high",
+              "subject": "비밀번호 변경 방법이 필요합니다."
+            },
+            "text": "비밀번호를 변경해 주겠습니다."
+          },
+          {
+            "context": {
+              "category": "account",
+              "priority": "high",
+              "subject": "비밀번호 변경 방법이 필요합니다."
+            },
+            "text": "비밀번호를 변경해 주세요."
+          },
+          {
+            "context": {
+              "category": "delivery",
+              "priority": "low",
+              "subject": "배송 일정 변경 문의"
+            },
+            "text": "배송 접수 후 예상보다 늦게 도착했습니다. 오늘 오후에 배송이 변경된다고 하네요. 현재 상태 확인 후 새 배송 날짜를 알려주는 게 좋을 것 같습니다."
+          },
+          {
+            "context": {
+              "category": "delivery",
+              "priority": "low",
+              "subject": "배송 일정 변경 문의"
+            },
+            "text": "현재 주문된 상품은 다음 주에 배송될 예정인데, 오늘 배송 일정을 변경해 주실 수 있나요?"
+          },
+          {
+            "context": {
+              "category": "refund",
+              "priority": "high",
+              "subject": "할인 적용 안됨 문의"
+            },
+            "text": "할인 적용이 안 된 제품을 구매했는데, 계산 단계에서 오류가 발생한데 어떻게 할인 쿠폰을 적용할 수 있나요?"
+          },
+          {
+            "context": {
+              "category": "account",
+              "priority": "low",
+              "subject": "결제 주소 변경 문의"
+            },
+            "text": "현재 결제 정보에 기재된 주소가 옛날 것 같아요. 새 주소로 변경해 주세요."
+          }
+        ],
+        "seconds": 25.236
+      },
+      {
+        "language": "en",
+        "requested": 6,
+        "records": [
+          {
+            "category": "account",
+            "priority": "low",
+            "subject": "payment issue",
+            "message": "I ordered a gift and the refund didn't go through. Could you explain why and let me know how to complete the payment?",
+            "resolution": null
+          },
+          {
+            "category": "delivery",
+            "priority": "low",
+            "subject": "late delivery",
+            "message": "I was expecting the gift delivery on the 12th, and it arrived on the 14th. Could you check the delivery tracking and notify me of the delay?",
+            "resolution": null
+          },
+          {
+            "category": "account",
+            "priority": "low",
+            "subject": "Forgot my child's homework due date.",
+            "message": "Hi there, I asked you to check the due date for my son's homework and it says it was due on the 5th. I forgot and it’s already been 3 days. Could you let me know if there’s a late assignment that was due earlier?",
+            "resolution": null
+          },
+          {
+            "category": "account",
+            "priority": "low",
+            "subject": "subscribe subscription limit",
+            "message": "I currently have a subscription limit of 3 months. Could you check if I can renew the remaining 6 months?",
+            "resolution": null
+          },
+          {
+            "category": "refund",
+            "priority": "low",
+            "subject": "refund issue",
+            "message": "I received a refund but the item I bought was not the one sent. I ordered a blue sweater, but the shipping package had a red pillow. I don’t have the blue sweater, so can you send me a replacement? I was expecting it two days after the item",
+            "resolution": null
+          },
+          {
+            "category": "refund",
+            "priority": "high",
+            "subject": "return refund for late delivery",
+            "message": "I ordered a coffee but was late. Can you refund the late delivery?",
+            "resolution": null
+          }
+        ],
+        "calls": 12,
+        "retries": 0,
+        "message_attempts": [
+          {
+            "context": {
+              "category": "account",
+              "priority": "low",
+              "subject": "payment issue"
+            },
+            "text": "I ordered a gift and the refund didn't go through. Could you explain why and let me know how to complete the payment?"
+          },
+          {
+            "context": {
+              "category": "delivery",
+              "priority": "low",
+              "subject": "late delivery"
+            },
+            "text": "I was expecting the gift delivery on the 12th, and it arrived on the 14th. Could you check the delivery tracking and notify me of the delay?"
+          },
+          {
+            "context": {
+              "category": "account",
+              "priority": "low",
+              "subject": "Forgot my child's homework due date."
+            },
+            "text": "Hi there, I asked you to check the due date for my son's homework and it says it was due on the 5th. I forgot and it’s already been 3 days. Could you let me know if there’s a late assignment that was due earlier?"
+          },
+          {
+            "context": {
+              "category": "account",
+              "priority": "low",
+              "subject": "subscribe subscription limit"
+            },
+            "text": "I currently have a subscription limit of 3 months. Could you check if I can renew the remaining 6 months?"
+          },
+          {
+            "context": {
+              "category": "refund",
+              "priority": "low",
+              "subject": "refund issue"
+            },
+            "text": "I received a refund but the item I bought was not the one sent. I ordered a blue sweater, but the shipping package had a red pillow. I don’t have the blue sweater, so can you send me a replacement? I was expecting it two days after the item"
+          },
+          {
+            "context": {
+              "category": "refund",
+              "priority": "high",
+              "subject": "return refund for late delivery"
+            },
+            "text": "I ordered a coffee but was late. Can you refund the late delivery?"
+          }
+        ],
+        "seconds": 17.723
+      }
+    ]
+  }
+}

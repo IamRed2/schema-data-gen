@@ -1,0 +1,16 @@
+{
+  "studio-slot": ["start_time", "deadline_time"],
+  "music-rehearsal": ["start_time", "deadline_time"],
+  "print-queue": ["additional_days", "total_days"],
+  "chair-restoration": ["additional_days", "total_days"],
+  "planetarium-demo": ["start_time", "deadline_time"],
+  "rental-cleaning": ["additional_days", "total_days"],
+  "repair-dropoff": ["booking_deadline", "pickup_start"],
+  "license-review": ["submission_cutoff", "review_starts_at"],
+  "fixture-repaint": ["total_days", "additional_days"],
+  "courier-service": ["total_days", "inspection_days"],
+  "exhibition-pass": ["registration_ends", "entry_opens"],
+  "equipment-calibration": ["total_days", "report_days"],
+  "portfolio-upload": ["upload_deadline", "review_start"],
+  "archive-digitization": ["revised_days", "check_days"]
+}

@@ -1,0 +1,426 @@
+[
+  {
+    "domain": "repair-dropoff",
+    "split": "train",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "수리품 인계 일정",
+        "description": "고객이 수리된 물품을 찾는 일정과 접수 종료 시각을 관리하는 기록.",
+        "facts": {
+          "item": "전동 드릴",
+          "pickup_start": "오전 10시 20분",
+          "booking_deadline": "오후 4시 45분"
+        },
+        "field_descriptions": {
+          "subject": "물품명과 방문 예약 마감 용도가 드러나는 제목.",
+          "message": "방문 예약의 최종 접수 시각을 물품명과 함께 표시하는 문장."
+        },
+        "subject": "전동 드릴 방문 예약 마감",
+        "message": "전동 드릴 수령 방문은 오후 4시 45분까지 예약할 수 있습니다."
+      },
+      {
+        "language": "Korean",
+        "title": "수리품 인계 일정",
+        "description": "고객이 수리된 물품을 찾는 일정과 접수 종료 시각을 관리하는 기록.",
+        "facts": {
+          "item": "전동 드릴",
+          "pickup_start": "오전 10시 20분",
+          "booking_deadline": "오후 4시 45분"
+        },
+        "field_descriptions": {
+          "subject": "물품명과 수령 개시 용도가 드러나는 제목.",
+          "message": "예약과 관계없이 물품을 인수할 수 있는 첫 시각을 알리는 문장."
+        },
+        "subject": "전동 드릴 수령 시작",
+        "message": "전동 드릴은 오전 10시 20분부터 수령할 수 있습니다."
+      },
+      {
+        "language": "English",
+        "title": "Repair collection schedule",
+        "description": "Tracks collection and visit booking for repaired items.",
+        "facts": {
+          "item": "Cordless drill",
+          "pickup_start": "10:20 a.m.",
+          "booking_deadline": "4:45 p.m."
+        },
+        "field_descriptions": {
+          "subject": "Heading identifying the item and the booking cutoff.",
+          "message": "Give the item's latest time for booking a collection visit."
+        },
+        "subject": "Cordless drill booking cutoff",
+        "message": "Book a visit to collect the cordless drill by 4:45 p.m."
+      },
+      {
+        "language": "English",
+        "title": "Repair collection schedule",
+        "description": "Tracks collection and visit booking for repaired items.",
+        "facts": {
+          "item": "Cordless drill",
+          "pickup_start": "10:20 a.m.",
+          "booking_deadline": "4:45 p.m."
+        },
+        "field_descriptions": {
+          "subject": "Heading identifying the item and the opening of collection.",
+          "message": "State when the item first becomes available for collection."
+        },
+        "subject": "Cordless drill collection opening",
+        "message": "The cordless drill is available for collection from 10:20 a.m."
+      }
+    ]
+  },
+  {
+    "domain": "license-review",
+    "split": "train",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "작품 사용 허가 검토",
+        "description": "허가 검토의 시작과 자료 제출 기한을 안내하는 기록.",
+        "facts": {
+          "item": "배경 음악 사용 신청",
+          "review_starts_at": "2027-04-12 13:20",
+          "submission_cutoff": "2027-04-12 09:40"
+        },
+        "field_descriptions": {
+          "subject": "신청명과 보완 자료 제출 마감을 표시하는 제목.",
+          "message": "신청명 및 보완 자료를 제출할 수 있는 마지막 날짜와 시각."
+        },
+        "subject": "배경 음악 사용 신청 보완 마감",
+        "message": "배경 음악 사용 신청의 보완 자료는 2027년 4월 12일 오전 9시 40분까지 제출할 수 있습니다."
+      },
+      {
+        "language": "Korean",
+        "title": "작품 사용 허가 검토",
+        "description": "허가 검토의 시작과 자료 제출 기한을 안내하는 기록.",
+        "facts": {
+          "item": "배경 음악 사용 신청",
+          "review_starts_at": "2027-04-12 13:20",
+          "submission_cutoff": "2027-04-12 09:40"
+        },
+        "field_descriptions": {
+          "subject": "신청명과 검토 개시를 표시하는 제목.",
+          "message": "신청명과 실제 검토가 시작되는 날짜 및 시각."
+        },
+        "subject": "배경 음악 사용 신청 검토 시작",
+        "message": "배경 음악 사용 신청 검토는 2027년 4월 12일 오후 1시 20분에 시작됩니다."
+      },
+      {
+        "language": "English",
+        "title": "License review schedule",
+        "description": "Records the start of review and the cutoff for supporting material.",
+        "facts": {
+          "item": "Background music license",
+          "review_starts_at": "2027-04-12 13:20",
+          "submission_cutoff": "2027-04-12 09:40"
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the license and the supporting material deadline.",
+          "message": "State the last date and time for submitting supporting material."
+        },
+        "subject": "Background music license submission cutoff",
+        "message": "Supporting material for the background music license is due April 12, 2027 at 9:40 a.m."
+      },
+      {
+        "language": "English",
+        "title": "License review schedule",
+        "description": "Records the start of review and the cutoff for supporting material.",
+        "facts": {
+          "item": "Background music license",
+          "review_starts_at": "2027-04-12 13:20",
+          "submission_cutoff": "2027-04-12 09:40"
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the license and the opening of review.",
+          "message": "State the date and time when the review begins."
+        },
+        "subject": "Background music license review begins",
+        "message": "Review of the background music license begins April 12, 2027 at 1:20 p.m."
+      }
+    ]
+  },
+  {
+    "domain": "fixture-repaint",
+    "split": "train",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "매장 집기 도색 일정",
+        "description": "도색 작업의 기존 예상과 변경된 공정 기간을 기록한다.",
+        "facts": {
+          "item": "진열장 도색",
+          "original_estimate_days": 5,
+          "additional_days": 3,
+          "total_days": 8
+        },
+        "field_descriptions": {
+          "subject": "작업명과 변경 후 전체 기간을 나타내는 제목.",
+          "message": "작업명과 변경 후 최종 소요 일수만 표시하는 문장."
+        },
+        "subject": "진열장 도색 변경 후 전체 기간",
+        "message": "변경된 일정에 따르면 진열장 도색에는 총 8일이 걸립니다."
+      },
+      {
+        "language": "Korean",
+        "title": "매장 집기 도색 일정",
+        "description": "도색 작업의 기존 예상과 변경된 공정 기간을 기록한다.",
+        "facts": {
+          "item": "진열장 도색",
+          "original_estimate_days": 5,
+          "additional_days": 3,
+          "total_days": 8
+        },
+        "field_descriptions": {
+          "subject": "작업명과 일정 지연을 나타내는 제목.",
+          "message": "작업명과 기존 예상 대비 더 걸리는 일수를 표시하는 문장."
+        },
+        "subject": "진열장 도색 일정 지연",
+        "message": "진열장 도색은 당초 예상보다 3일 더 걸립니다."
+      },
+      {
+        "language": "English",
+        "title": "Display fixture painting schedule",
+        "description": "Stores the original estimate and revised job durations.",
+        "facts": {
+          "item": "Display case painting",
+          "original_estimate_days": 5,
+          "additional_days": 3,
+          "total_days": 8
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the job and its revised total duration.",
+          "message": "Give the job name and the revised total duration only."
+        },
+        "subject": "Display case painting revised duration",
+        "message": "Display case painting is now expected to take 8 days in total."
+      },
+      {
+        "language": "English",
+        "title": "Display fixture painting schedule",
+        "description": "Stores the original estimate and revised job durations.",
+        "facts": {
+          "item": "Display case painting",
+          "original_estimate_days": 5,
+          "additional_days": 3,
+          "total_days": 8
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the job and the delay.",
+          "message": "State how many days longer the job will take than first estimated."
+        },
+        "subject": "Display case painting delay",
+        "message": "Display case painting will take 3 days longer than originally estimated."
+      }
+    ]
+  },
+  {
+    "domain": "courier-service",
+    "split": "train",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "배송 일정 조정",
+        "description": "배송 서비스의 조정된 소요 기간과 별도 검수 기간을 기록한다.",
+        "facts": {
+          "item": "교재 배송",
+          "total_days": 6,
+          "inspection_days": 2
+        },
+        "field_descriptions": {
+          "subject": "배송명과 변경 후 전체 기간을 알리는 제목.",
+          "message": "배송명과 변경 후 전체 소요 일수만 안내하는 문장."
+        },
+        "subject": "교재 배송 변경 후 전체 소요 기간",
+        "message": "변경 후 교재 배송에는 총 6일이 걸립니다."
+      },
+      {
+        "language": "Korean",
+        "title": "배송 일정 조정",
+        "description": "배송 서비스의 조정된 소요 기간과 별도 검수 기간을 기록한다.",
+        "facts": {
+          "item": "교재 배송",
+          "total_days": 6,
+          "inspection_days": 2
+        },
+        "field_descriptions": {
+          "subject": "배송명과 검수 기간을 알리는 제목.",
+          "message": "배송명과 검수에 필요한 일수만 안내하는 문장."
+        },
+        "subject": "교재 배송 검수 기간",
+        "message": "교재 배송 건의 검수에는 2일이 필요합니다."
+      },
+      {
+        "language": "English",
+        "title": "Delivery schedule update",
+        "description": "Records the revised delivery duration and a separate inspection duration.",
+        "facts": {
+          "item": "Coursebook delivery",
+          "total_days": 6,
+          "inspection_days": 2
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the delivery and its revised total duration.",
+          "message": "Report the delivery and the revised total duration only."
+        },
+        "subject": "Coursebook delivery revised duration",
+        "message": "Coursebook delivery will take 6 days in total under the revised schedule."
+      },
+      {
+        "language": "English",
+        "title": "Delivery schedule update",
+        "description": "Records the revised delivery duration and a separate inspection duration.",
+        "facts": {
+          "item": "Coursebook delivery",
+          "total_days": 6,
+          "inspection_days": 2
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the delivery and the inspection duration.",
+          "message": "Report the delivery and the time needed for inspection only."
+        },
+        "subject": "Coursebook delivery inspection duration",
+        "message": "Inspection for the coursebook delivery takes 2 days."
+      }
+    ]
+  },
+  {
+    "domain": "exhibition-pass",
+    "split": "test",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "전시 관람권 일정",
+        "description": "관람권 신청 종료와 실제 관람 시작을 관리하는 기록.",
+        "facts": {
+          "item": "도시 건축전 관람권",
+          "entry_opens": "오후 2시 15분",
+          "registration_ends": "오전 11시 50분"
+        },
+        "field_descriptions": {
+          "subject": "관람권명과 신청 종료를 알리는 제목.",
+          "message": "관람권 신청을 받는 마지막 시각을 안내하는 문장."
+        },
+        "subject": "도시 건축전 관람권 신청 종료",
+        "message": "도시 건축전 관람권은 오전 11시 50분까지 신청할 수 있습니다."
+      },
+      {
+        "language": "Korean",
+        "title": "전시 관람권 일정",
+        "description": "관람권 신청 종료와 실제 관람 시작을 관리하는 기록.",
+        "facts": {
+          "item": "도시 건축전 관람권",
+          "entry_opens": "오후 2시 15분",
+          "registration_ends": "오전 11시 50분"
+        },
+        "field_descriptions": {
+          "subject": "전시명과 관람 개시를 알리는 제목.",
+          "message": "관람권 소지자가 입장할 수 있는 첫 시각을 안내하는 문장."
+        },
+        "subject": "도시 건축전 입장 시작",
+        "message": "도시 건축전 관람권 소지자는 오후 2시 15분부터 입장할 수 있습니다."
+      },
+      {
+        "language": "English",
+        "title": "Exhibition pass schedule",
+        "description": "Records the registration deadline and the start of admission.",
+        "facts": {
+          "item": "Urban Architecture pass",
+          "entry_opens": "2:15 p.m.",
+          "registration_ends": "11:50 a.m."
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the pass and the registration deadline.",
+          "message": "State the last time to request the exhibition pass."
+        },
+        "subject": "Urban Architecture pass registration deadline",
+        "message": "Requests for the Urban Architecture pass close at 11:50 a.m."
+      },
+      {
+        "language": "English",
+        "title": "Exhibition pass schedule",
+        "description": "Records the registration deadline and the start of admission.",
+        "facts": {
+          "item": "Urban Architecture pass",
+          "entry_opens": "2:15 p.m.",
+          "registration_ends": "11:50 a.m."
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the exhibition and the start of admission.",
+          "message": "State when pass holders can first enter the exhibition."
+        },
+        "subject": "Urban Architecture admission opens",
+        "message": "Urban Architecture pass holders can enter from 2:15 p.m."
+      }
+    ]
+  },
+  {
+    "domain": "equipment-calibration",
+    "split": "test",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "장비 교정 일정",
+        "description": "장비 교정의 전체 기간과 완료 후 보고서 발급 기간을 관리한다.",
+        "facts": {
+          "item": "온도 센서 교정",
+          "total_days": 9,
+          "report_days": 2
+        },
+        "field_descriptions": {
+          "subject": "장비명과 수정된 교정 소요 기간을 나타내는 제목.",
+          "message": "장비명과 수정 후 전체 교정 기간만 안내하는 문장."
+        },
+        "subject": "온도 센서 교정 변경 후 전체 기간",
+        "message": "수정된 일정에 따르면 온도 센서 교정에 총 9일이 걸립니다."
+      },
+      {
+        "language": "Korean",
+        "title": "장비 교정 일정",
+        "description": "장비 교정의 전체 기간과 완료 후 보고서 발급 기간을 관리한다.",
+        "facts": {
+          "item": "온도 센서 교정",
+          "total_days": 9,
+          "report_days": 2
+        },
+        "field_descriptions": {
+          "subject": "장비명과 보고서 발급 기간을 나타내는 제목.",
+          "message": "장비명과 교정 완료 후 보고서가 나오기까지 걸리는 기간을 안내하는 문장."
+        },
+        "subject": "온도 센서 교정 보고서 발급 기간",
+        "message": "온도 센서 교정 보고서는 교정 완료 후 2일 뒤에 발급됩니다."
+      },
+      {
+        "language": "English",
+        "title": "Equipment calibration schedule",
+        "description": "Keeps the revised calibration duration and the lead time for the report.",
+        "facts": {
+          "item": "Temperature sensor calibration",
+          "total_days": 9,
+          "report_days": 2
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the equipment and the revised calibration duration.",
+          "message": "Report only the revised total time for calibrating the equipment."
+        },
+        "subject": "Temperature sensor calibration revised duration",
+        "message": "Temperature sensor calibration will take 9 days in total."
+      },
+      {
+        "language": "English",
+        "title": "Equipment calibration schedule",
+        "description": "Keeps the revised calibration duration and the lead time for the report.",
+        "facts": {
+          "item": "Temperature sensor calibration",
+          "total_days": 9,
+          "report_days": 2
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the equipment and the report lead time.",
+          "message": "State the time from completion of calibration to issuance of the report."
+        },
+        "subject": "Temperature sensor calibration report lead time",
+        "message": "The temperature sensor calibration report is issued 2 days after calibration finishes."
+      }
+    ]
+  }
+]

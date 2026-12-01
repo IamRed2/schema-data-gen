@@ -1,0 +1,2546 @@
+[
+  {
+    "group": "poster-1-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 5,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 5,
+        "additional_days": 2,
+        "total_days": 7
+      }
+    },
+    "raw": "\"포스터 인쇄는 7일 후에 완료될 예정입니다.\"",
+    "value": "포스터 인쇄는 7일 후에 완료될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 5,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 5,
+        "additional_days": 2,
+        "total_days": 7,
+        "selected_duration_role": "기존 예상 기간"
+      }
+    },
+    "raw": "\"포스터 인쇄는 기존 예상 기간인 5일이 걸릴 것입니다.\"",
+    "value": "포스터 인쇄는 기존 예상 기간인 5일이 걸릴 것입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 5,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 5
+      }
+    },
+    "raw": "\"포스터 인쇄는 약 5일이 예상됩니다.\"",
+    "value": "포스터 인쇄는 약 5일이 예상됩니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 5,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 5,
+        "selected_duration_role": "기존 예상 기간"
+      }
+    },
+    "raw": "\"포스터 인쇄는 기존 예상 기간인 5일이 소요될 것입니다.\"",
+    "value": "포스터 인쇄는 기존 예상 기간인 5일이 소요될 것입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-Korean",
+    "role": "additional_days",
+    "expected_days": 2,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 5,
+        "additional_days": 2,
+        "total_days": 7
+      }
+    },
+    "raw": "\"포스터 인쇄는 기존 예상보다 2일 더 걸릴 예정입니다.\"",
+    "value": "포스터 인쇄는 기존 예상보다 2일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-Korean",
+    "role": "additional_days",
+    "expected_days": 2,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 5,
+        "additional_days": 2,
+        "total_days": 7,
+        "selected_duration_role": "기존 예상 대비 추가 소요 기간"
+      }
+    },
+    "raw": "\"포스터 인쇄는 기존 예상보다 2일 더 걸릴 예정입니다.\"",
+    "value": "포스터 인쇄는 기존 예상보다 2일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-Korean",
+    "role": "additional_days",
+    "expected_days": 2,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "additional_days": 2
+      }
+    },
+    "raw": "\"포스터 인쇄는 기존 예상보다 2일 더 걸릴 예정입니다.\"",
+    "value": "포스터 인쇄는 기존 예상보다 2일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-Korean",
+    "role": "additional_days",
+    "expected_days": 2,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "additional_days": 2,
+        "selected_duration_role": "기존 예상 대비 추가 소요 기간"
+      }
+    },
+    "raw": "\"포스터 인쇄는 기존 예상보다 2일 더 걸릴 예정입니다.\"",
+    "value": "포스터 인쇄는 기존 예상보다 2일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-Korean",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 5,
+        "additional_days": 2,
+        "total_days": 7
+      }
+    },
+    "raw": "\"포스터 인쇄는 변경 후 7일이 소요될 것입니다.\"",
+    "value": "포스터 인쇄는 변경 후 7일이 소요될 것입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-Korean",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 5,
+        "additional_days": 2,
+        "total_days": 7,
+        "selected_duration_role": "변경 후 전체 소요 기간"
+      }
+    },
+    "raw": "\"포스터 인쇄는 변경 후 7일이 소요될 예정입니다.\"",
+    "value": "포스터 인쇄는 변경 후 7일이 소요될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-Korean",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "total_days": 7
+      }
+    },
+    "raw": "\"포스터 인쇄는 변경 후 7일이 소요될 것입니다.\"",
+    "value": "포스터 인쇄는 변경 후 7일이 소요될 것입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-Korean",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "total_days": 7,
+        "selected_duration_role": "변경 후 전체 소요 기간"
+      }
+    },
+    "raw": "\"포스터 인쇄 변경 후 전체 소요 기간은 7일이다.\"",
+    "value": "포스터 인쇄 변경 후 전체 소요 기간은 7일이다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-English",
+    "role": "original_estimate_days",
+    "expected_days": 5,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 5,
+        "additional_days": 2,
+        "total_days": 7
+      }
+    },
+    "raw": "\"The original estimate for the poster printing was 5 days.\"",
+    "value": "The original estimate for the poster printing was 5 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-English",
+    "role": "original_estimate_days",
+    "expected_days": 5,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 5,
+        "additional_days": 2,
+        "total_days": 7,
+        "selected_duration_role": "original estimated duration"
+      }
+    },
+    "raw": "\"The original estimate for the poster printing was 5 days.\"",
+    "value": "The original estimate for the poster printing was 5 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-English",
+    "role": "original_estimate_days",
+    "expected_days": 5,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 5
+      }
+    },
+    "raw": "\"The poster printing was originally estimated to take 5 days.\"",
+    "value": "The poster printing was originally estimated to take 5 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-English",
+    "role": "original_estimate_days",
+    "expected_days": 5,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 5,
+        "selected_duration_role": "original estimated duration"
+      }
+    },
+    "raw": "\"The original estimate for the poster printing was 5 days.\"",
+    "value": "The original estimate for the poster printing was 5 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-English",
+    "role": "additional_days",
+    "expected_days": 2,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 5,
+        "additional_days": 2,
+        "total_days": 7
+      }
+    },
+    "raw": "\"The poster printing will take 2 days longer than originally estimated.\"",
+    "value": "The poster printing will take 2 days longer than originally estimated.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-English",
+    "role": "additional_days",
+    "expected_days": 2,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 5,
+        "additional_days": 2,
+        "total_days": 7,
+        "selected_duration_role": "extra duration beyond the original estimate"
+      }
+    },
+    "raw": "\"The poster printing will take 2 days longer than originally estimated.\"",
+    "value": "The poster printing will take 2 days longer than originally estimated.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-English",
+    "role": "additional_days",
+    "expected_days": 2,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "additional_days": 2
+      }
+    },
+    "raw": "\"The poster printing will take two days longer than originally estimated.\"",
+    "value": "The poster printing will take two days longer than originally estimated.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-English",
+    "role": "additional_days",
+    "expected_days": 2,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "additional_days": 2,
+        "selected_duration_role": "extra duration beyond the original estimate"
+      }
+    },
+    "raw": "\"The poster printing will take two days longer than originally estimated.\"",
+    "value": "The poster printing will take two days longer than originally estimated.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-English",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 5,
+        "additional_days": 2,
+        "total_days": 7
+      }
+    },
+    "raw": "\"The revised total duration for the poster printing is 7 days.\"",
+    "value": "The revised total duration for the poster printing is 7 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-English",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 5,
+        "additional_days": 2,
+        "total_days": 7,
+        "selected_duration_role": "revised total duration"
+      }
+    },
+    "raw": "\"The revised total duration for the poster printing is 7 days.\"",
+    "value": "The revised total duration for the poster printing is 7 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-English",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "total_days": 7
+      }
+    },
+    "raw": "\"The revised total duration for the poster printing is 7 days.\"",
+    "value": "The revised total duration for the poster printing is 7 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-1-English",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "total_days": 7,
+        "selected_duration_role": "revised total duration"
+      }
+    },
+    "raw": "\"The revised total duration for the poster printing is 7 days.\"",
+    "value": "The revised total duration for the poster printing is 7 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 2,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 2,
+        "additional_days": 5,
+        "total_days": 7
+      }
+    },
+    "raw": "\"포스터 인쇄는 약 7일이 예상됩니다.\"",
+    "value": "포스터 인쇄는 약 7일이 예상됩니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 2,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 2,
+        "additional_days": 5,
+        "total_days": 7,
+        "selected_duration_role": "기존 예상 기간"
+      }
+    },
+    "raw": "\"포스터 인쇄는 기존 예상 기간인 2일이 소요될 것입니다.\"",
+    "value": "포스터 인쇄는 기존 예상 기간인 2일이 소요될 것입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 2,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 2
+      }
+    },
+    "raw": "\"포스터 인쇄는 약 2일이 예상됩니다.\"",
+    "value": "포스터 인쇄는 약 2일이 예상됩니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 2,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 2,
+        "selected_duration_role": "기존 예상 기간"
+      }
+    },
+    "raw": "\"포스터 인쇄는 기존 예상 기간인 2일이 소요될 것입니다.\"",
+    "value": "포스터 인쇄는 기존 예상 기간인 2일이 소요될 것입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-Korean",
+    "role": "additional_days",
+    "expected_days": 5,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 2,
+        "additional_days": 5,
+        "total_days": 7
+      }
+    },
+    "raw": "\"포스터 인쇄는 기존 예상보다 5일 더 걸릴 예정입니다.\"",
+    "value": "포스터 인쇄는 기존 예상보다 5일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-Korean",
+    "role": "additional_days",
+    "expected_days": 5,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 2,
+        "additional_days": 5,
+        "total_days": 7,
+        "selected_duration_role": "기존 예상 대비 추가 소요 기간"
+      }
+    },
+    "raw": "\"포스터 인쇄는 기존 예상보다 5일 더 걸릴 예정입니다.\"",
+    "value": "포스터 인쇄는 기존 예상보다 5일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-Korean",
+    "role": "additional_days",
+    "expected_days": 5,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "additional_days": 5
+      }
+    },
+    "raw": "\"포스터 인쇄는 기존 예상보다 5일 더 걸릴 예정입니다.\"",
+    "value": "포스터 인쇄는 기존 예상보다 5일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-Korean",
+    "role": "additional_days",
+    "expected_days": 5,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "additional_days": 5,
+        "selected_duration_role": "기존 예상 대비 추가 소요 기간"
+      }
+    },
+    "raw": "\"포스터 인쇄는 기존 예상보다 5일 더 걸릴 예정입니다.\"",
+    "value": "포스터 인쇄는 기존 예상보다 5일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-Korean",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 2,
+        "additional_days": 5,
+        "total_days": 7
+      }
+    },
+    "raw": "\"포스터 인쇄는 변경 후 7일이 소요될 것입니다.\"",
+    "value": "포스터 인쇄는 변경 후 7일이 소요될 것입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-Korean",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "original_estimate_days": 2,
+        "additional_days": 5,
+        "total_days": 7,
+        "selected_duration_role": "변경 후 전체 소요 기간"
+      }
+    },
+    "raw": "\"포스터 인쇄는 변경 후 7일이 소요될 예정입니다.\"",
+    "value": "포스터 인쇄는 변경 후 7일이 소요될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-Korean",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "total_days": 7
+      }
+    },
+    "raw": "\"포스터 인쇄는 변경 후 7일이 소요될 것입니다.\"",
+    "value": "포스터 인쇄는 변경 후 7일이 소요될 것입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-Korean",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "포스터 인쇄 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "포스터 인쇄",
+        "total_days": 7,
+        "selected_duration_role": "변경 후 전체 소요 기간"
+      }
+    },
+    "raw": "\"포스터 인쇄 변경 후 전체 소요 기간은 7일이다.\"",
+    "value": "포스터 인쇄 변경 후 전체 소요 기간은 7일이다.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-English",
+    "role": "original_estimate_days",
+    "expected_days": 2,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 2,
+        "additional_days": 5,
+        "total_days": 7
+      }
+    },
+    "raw": "\"The original estimate for the poster printing was 2 days.\"",
+    "value": "The original estimate for the poster printing was 2 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-English",
+    "role": "original_estimate_days",
+    "expected_days": 2,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 2,
+        "additional_days": 5,
+        "total_days": 7,
+        "selected_duration_role": "original estimated duration"
+      }
+    },
+    "raw": "\"The original estimate for the poster printing was 2 days.\"",
+    "value": "The original estimate for the poster printing was 2 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-English",
+    "role": "original_estimate_days",
+    "expected_days": 2,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 2
+      }
+    },
+    "raw": "\"The poster printing was originally estimated to take 2 days.\"",
+    "value": "The poster printing was originally estimated to take 2 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-English",
+    "role": "original_estimate_days",
+    "expected_days": 2,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 2,
+        "selected_duration_role": "original estimated duration"
+      }
+    },
+    "raw": "\"The original estimate for the poster printing was 2 days.\"",
+    "value": "The original estimate for the poster printing was 2 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-English",
+    "role": "additional_days",
+    "expected_days": 5,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 2,
+        "additional_days": 5,
+        "total_days": 7
+      }
+    },
+    "raw": "\"The poster printing will take 5 days longer than originally estimated.\"",
+    "value": "The poster printing will take 5 days longer than originally estimated.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-English",
+    "role": "additional_days",
+    "expected_days": 5,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 2,
+        "additional_days": 5,
+        "total_days": 7,
+        "selected_duration_role": "extra duration beyond the original estimate"
+      }
+    },
+    "raw": "\"The poster printing will take 5 days longer than originally estimated.\"",
+    "value": "The poster printing will take 5 days longer than originally estimated.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-English",
+    "role": "additional_days",
+    "expected_days": 5,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "additional_days": 5
+      }
+    },
+    "raw": "\"The poster printing will take five days longer than originally estimated.\"",
+    "value": "The poster printing will take five days longer than originally estimated.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-English",
+    "role": "additional_days",
+    "expected_days": 5,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "additional_days": 5,
+        "selected_duration_role": "extra duration beyond the original estimate"
+      }
+    },
+    "raw": "\"The poster printing will take five days longer than originally estimated.\"",
+    "value": "The poster printing will take five days longer than originally estimated.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-English",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 2,
+        "additional_days": 5,
+        "total_days": 7
+      }
+    },
+    "raw": "\"The revised total duration for the poster printing is 7 days.\"",
+    "value": "The revised total duration for the poster printing is 7 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-English",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "original_estimate_days": 2,
+        "additional_days": 5,
+        "total_days": 7,
+        "selected_duration_role": "revised total duration"
+      }
+    },
+    "raw": "\"The revised total duration for the poster printing is 7 days.\"",
+    "value": "The revised total duration for the poster printing is 7 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-English",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "total_days": 7
+      }
+    },
+    "raw": "\"The revised total duration for the poster printing is 7 days.\"",
+    "value": "The revised total duration for the poster printing is 7 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "poster-2-English",
+    "role": "total_days",
+    "expected_days": 7,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Poster printing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Poster printing",
+        "total_days": 7,
+        "selected_duration_role": "revised total duration"
+      }
+    },
+    "raw": "\"The revised total duration for the poster printing is 7 days.\"",
+    "value": "The revised total duration for the poster printing is 7 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 6,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 6,
+        "additional_days": 3,
+        "total_days": 9
+      }
+    },
+    "raw": "\"액자 제작은 9일이 예상됩니다.\"",
+    "value": "액자 제작은 9일이 예상됩니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 6,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 6,
+        "additional_days": 3,
+        "total_days": 9,
+        "selected_duration_role": "기존 예상 기간"
+      }
+    },
+    "raw": "\"액자 제작은 기존 예상 기간인 6일이었습니다.\"",
+    "value": "액자 제작은 기존 예상 기간인 6일이었습니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 6,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 6
+      }
+    },
+    "raw": "\"액자 제작은 6일이 예상됩니다.\"",
+    "value": "액자 제작은 6일이 예상됩니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 6,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 6,
+        "selected_duration_role": "기존 예상 기간"
+      }
+    },
+    "raw": "\"액자 제작은 기존 예상 기간인 6일이 소요될 것으로 예상됩니다.\"",
+    "value": "액자 제작은 기존 예상 기간인 6일이 소요될 것으로 예상됩니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-Korean",
+    "role": "additional_days",
+    "expected_days": 3,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 6,
+        "additional_days": 3,
+        "total_days": 9
+      }
+    },
+    "raw": "\"액자 제작은 기존 예상보다 3일 더 걸릴 예정입니다.\"",
+    "value": "액자 제작은 기존 예상보다 3일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-Korean",
+    "role": "additional_days",
+    "expected_days": 3,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 6,
+        "additional_days": 3,
+        "total_days": 9,
+        "selected_duration_role": "기존 예상 대비 추가 소요 기간"
+      }
+    },
+    "raw": "\"액자 제작은 기존 예상보다 3일 더 걸릴 예정입니다.\"",
+    "value": "액자 제작은 기존 예상보다 3일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-Korean",
+    "role": "additional_days",
+    "expected_days": 3,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "additional_days": 3
+      }
+    },
+    "raw": "\"액자 제작은 기존 예상보다 3일 더 걸릴 예정입니다.\"",
+    "value": "액자 제작은 기존 예상보다 3일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-Korean",
+    "role": "additional_days",
+    "expected_days": 3,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "additional_days": 3,
+        "selected_duration_role": "기존 예상 대비 추가 소요 기간"
+      }
+    },
+    "raw": "\"액자 제작은 기존 예상보다 3일 더 걸릴 예정입니다.\"",
+    "value": "액자 제작은 기존 예상보다 3일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-Korean",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 6,
+        "additional_days": 3,
+        "total_days": 9
+      }
+    },
+    "raw": "\"액자 제작은 변경 후 9일이 소요될 예정입니다.\"",
+    "value": "액자 제작은 변경 후 9일이 소요될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-Korean",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 6,
+        "additional_days": 3,
+        "total_days": 9,
+        "selected_duration_role": "변경 후 전체 소요 기간"
+      }
+    },
+    "raw": "\"액자 제작은 변경 후 9일이 소요될 예정입니다.\"",
+    "value": "액자 제작은 변경 후 9일이 소요될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-Korean",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "total_days": 9
+      }
+    },
+    "raw": "\"액자 제작은 변경 후 9일이 소요될 예정입니다.\"",
+    "value": "액자 제작은 변경 후 9일이 소요될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-Korean",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "total_days": 9,
+        "selected_duration_role": "변경 후 전체 소요 기간"
+      }
+    },
+    "raw": "\"액자 제작은 변경 후 9일이 소요될 예정입니다.\"",
+    "value": "액자 제작은 변경 후 9일이 소요될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-English",
+    "role": "original_estimate_days",
+    "expected_days": 6,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 6,
+        "additional_days": 3,
+        "total_days": 9
+      }
+    },
+    "raw": "\"The original estimate was 6 days.\"",
+    "value": "The original estimate was 6 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-English",
+    "role": "original_estimate_days",
+    "expected_days": 6,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 6,
+        "additional_days": 3,
+        "total_days": 9,
+        "selected_duration_role": "original estimated duration"
+      }
+    },
+    "raw": "\"The original estimate was 6 days.\"",
+    "value": "The original estimate was 6 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-English",
+    "role": "original_estimate_days",
+    "expected_days": 6,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 6
+      }
+    },
+    "raw": "\"The original estimate was 6 days.\"",
+    "value": "The original estimate was 6 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-English",
+    "role": "original_estimate_days",
+    "expected_days": 6,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 6,
+        "selected_duration_role": "original estimated duration"
+      }
+    },
+    "raw": "\"The original estimate was 6 days.\"",
+    "value": "The original estimate was 6 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-English",
+    "role": "additional_days",
+    "expected_days": 3,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 6,
+        "additional_days": 3,
+        "total_days": 9
+      }
+    },
+    "raw": "\"The extra duration is 3 days.\"",
+    "value": "The extra duration is 3 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-English",
+    "role": "additional_days",
+    "expected_days": 3,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 6,
+        "additional_days": 3,
+        "total_days": 9,
+        "selected_duration_role": "extra duration beyond the original estimate"
+      }
+    },
+    "raw": "\"The extra duration is 3 days.\"",
+    "value": "The extra duration is 3 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-English",
+    "role": "additional_days",
+    "expected_days": 3,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "additional_days": 3
+      }
+    },
+    "raw": "\"The extra duration is 3 days.\"",
+    "value": "The extra duration is 3 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-English",
+    "role": "additional_days",
+    "expected_days": 3,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "additional_days": 3,
+        "selected_duration_role": "extra duration beyond the original estimate"
+      }
+    },
+    "raw": "\"The extra duration is 3 days.\"",
+    "value": "The extra duration is 3 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-English",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 6,
+        "additional_days": 3,
+        "total_days": 9
+      }
+    },
+    "raw": "\"The revised total duration for the Picture framing is 9 days.\"",
+    "value": "The revised total duration for the Picture framing is 9 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-English",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 6,
+        "additional_days": 3,
+        "total_days": 9,
+        "selected_duration_role": "revised total duration"
+      }
+    },
+    "raw": "\"The revised total duration is 9 days.\"",
+    "value": "The revised total duration is 9 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-English",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "total_days": 9
+      }
+    },
+    "raw": "\"The revised total duration is 9 days.\"",
+    "value": "The revised total duration is 9 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-1-English",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "total_days": 9,
+        "selected_duration_role": "revised total duration"
+      }
+    },
+    "raw": "\"The revised total duration is 9 days.\"",
+    "value": "The revised total duration is 9 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 3,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 3,
+        "additional_days": 6,
+        "total_days": 9
+      }
+    },
+    "raw": "\"액자 제작은 9일이 예상됩니다.\"",
+    "value": "액자 제작은 9일이 예상됩니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 3,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 3,
+        "additional_days": 6,
+        "total_days": 9,
+        "selected_duration_role": "기존 예상 기간"
+      }
+    },
+    "raw": "\"액자 제작은 기존 예상 기간인 3일보다 6일 더 걸릴 예정입니다.\"",
+    "value": "액자 제작은 기존 예상 기간인 3일보다 6일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 3,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 3
+      }
+    },
+    "raw": "\"액자 제작은 약 3일이 예상됩니다.\"",
+    "value": "액자 제작은 약 3일이 예상됩니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-Korean",
+    "role": "original_estimate_days",
+    "expected_days": 3,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 3,
+        "selected_duration_role": "기존 예상 기간"
+      }
+    },
+    "raw": "\"액자 제작은 기존 예상 기간인 3일이 소요될 것으로 예상됩니다.\"",
+    "value": "액자 제작은 기존 예상 기간인 3일이 소요될 것으로 예상됩니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-Korean",
+    "role": "additional_days",
+    "expected_days": 6,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 3,
+        "additional_days": 6,
+        "total_days": 9
+      }
+    },
+    "raw": "\"액자 제작은 기존 예상보다 6일 더 걸릴 예정입니다.\"",
+    "value": "액자 제작은 기존 예상보다 6일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-Korean",
+    "role": "additional_days",
+    "expected_days": 6,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 3,
+        "additional_days": 6,
+        "total_days": 9,
+        "selected_duration_role": "기존 예상 대비 추가 소요 기간"
+      }
+    },
+    "raw": "\"액자 제작은 기존 예상보다 6일 더 걸릴 예정입니다.\"",
+    "value": "액자 제작은 기존 예상보다 6일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-Korean",
+    "role": "additional_days",
+    "expected_days": 6,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "additional_days": 6
+      }
+    },
+    "raw": "\"액자 제작은 기존보다 6일 더 걸릴 예정입니다.\"",
+    "value": "액자 제작은 기존보다 6일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-Korean",
+    "role": "additional_days",
+    "expected_days": 6,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "additional_days": 6,
+        "selected_duration_role": "기존 예상 대비 추가 소요 기간"
+      }
+    },
+    "raw": "\"액자 제작은 기존 예상보다 6일 더 걸릴 예정입니다.\"",
+    "value": "액자 제작은 기존 예상보다 6일 더 걸릴 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-Korean",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 3,
+        "additional_days": 6,
+        "total_days": 9
+      }
+    },
+    "raw": "\"액자 제작은 변경 후 9일이 소요될 예정입니다.\"",
+    "value": "액자 제작은 변경 후 9일이 소요될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-Korean",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "original_estimate_days": 3,
+        "additional_days": 6,
+        "total_days": 9,
+        "selected_duration_role": "변경 후 전체 소요 기간"
+      }
+    },
+    "raw": "\"액자 제작은 변경 후 9일이 소요될 예정입니다.\"",
+    "value": "액자 제작은 변경 후 9일이 소요될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-Korean",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "total_days": 9
+      }
+    },
+    "raw": "\"액자 제작은 변경 후 9일이 소요될 예정입니다.\"",
+    "value": "액자 제작은 변경 후 9일이 소요될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-Korean",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "액자 제작 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+      },
+      "target_type": "string",
+      "output_language": "Korean",
+      "context": {
+        "work_item": "액자 제작",
+        "total_days": 9,
+        "selected_duration_role": "변경 후 전체 소요 기간"
+      }
+    },
+    "raw": "\"액자 제작은 변경 후 9일이 소요될 예정입니다.\"",
+    "value": "액자 제작은 변경 후 9일이 소요될 예정입니다.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-English",
+    "role": "original_estimate_days",
+    "expected_days": 3,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 3,
+        "additional_days": 6,
+        "total_days": 9
+      }
+    },
+    "raw": "\"The original estimate was 3 days.\"",
+    "value": "The original estimate was 3 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-English",
+    "role": "original_estimate_days",
+    "expected_days": 3,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 3,
+        "additional_days": 6,
+        "total_days": 9,
+        "selected_duration_role": "original estimated duration"
+      }
+    },
+    "raw": "\"The original estimate was 3 days.\"",
+    "value": "The original estimate was 3 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-English",
+    "role": "original_estimate_days",
+    "expected_days": 3,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 3
+      }
+    },
+    "raw": "\"The original estimate was 3 days.\"",
+    "value": "The original estimate was 3 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-English",
+    "role": "original_estimate_days",
+    "expected_days": 3,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the original estimated duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 3,
+        "selected_duration_role": "original estimated duration"
+      }
+    },
+    "raw": "\"The original estimate was 3 days.\"",
+    "value": "The original estimate was 3 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-English",
+    "role": "additional_days",
+    "expected_days": 6,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 3,
+        "additional_days": 6,
+        "total_days": 9
+      }
+    },
+    "raw": "\"The extra duration is 6 days.\"",
+    "value": "The extra duration is 6 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-English",
+    "role": "additional_days",
+    "expected_days": 6,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 3,
+        "additional_days": 6,
+        "total_days": 9,
+        "selected_duration_role": "extra duration beyond the original estimate"
+      }
+    },
+    "raw": "\"The extra duration is 6 days.\"",
+    "value": "The extra duration is 6 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-English",
+    "role": "additional_days",
+    "expected_days": 6,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "additional_days": 6
+      }
+    },
+    "raw": "\"The extra duration is 6 days.\"",
+    "value": "The extra duration is 6 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-English",
+    "role": "additional_days",
+    "expected_days": 6,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the extra duration beyond the original estimate in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "additional_days": 6,
+        "selected_duration_role": "extra duration beyond the original estimate"
+      }
+    },
+    "raw": "\"The extra duration is 6 days.\"",
+    "value": "The extra duration is 6 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-English",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "full",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 3,
+        "additional_days": 6,
+        "total_days": 9
+      }
+    },
+    "raw": "\"The revised total duration for the Picture framing is 9 days.\"",
+    "value": "The revised total duration for the Picture framing is 9 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-English",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "full_role",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "original_estimate_days": 3,
+        "additional_days": 6,
+        "total_days": 9,
+        "selected_duration_role": "revised total duration"
+      }
+    },
+    "raw": "\"The revised total duration is 9 days.\"",
+    "value": "The revised total duration is 9 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-English",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "selected",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "total_days": 9
+      }
+    },
+    "raw": "\"The revised total duration is 9 days.\"",
+    "value": "The revised total duration is 9 days.",
+    "schema_valid": true
+  },
+  {
+    "group": "framing-2-English",
+    "role": "total_days",
+    "expected_days": 9,
+    "mode": "oracle",
+    "request": {
+      "field_name": "message",
+      "path": "$.message",
+      "field_schema": {
+        "type": "string",
+        "minLength": 8,
+        "maxLength": 160,
+        "description": "Picture framing update in one sentence stating the revised total duration in days."
+      },
+      "target_type": "string",
+      "output_language": "English",
+      "context": {
+        "work_item": "Picture framing",
+        "total_days": 9,
+        "selected_duration_role": "revised total duration"
+      }
+    },
+    "raw": "\"The revised total duration is 9 days.\"",
+    "value": "The revised total duration is 9 days.",
+    "schema_valid": true
+  }
+]

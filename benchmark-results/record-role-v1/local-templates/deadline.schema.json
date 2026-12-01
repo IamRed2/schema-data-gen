@@ -1,0 +1,47 @@
+{
+  "type": "object",
+  "title": "Portfolio review schedule",
+  "description": "Portfolio review schedule",
+  "properties": {
+    "item": {
+      "enum": [
+        "Spring portfolio",
+        "Art portfolio",
+        "Design portfolio"
+      ]
+    },
+    "review_start": {
+      "enum": [
+        "2027-05-08",
+        "2027-05-09",
+        "2027-05-10"
+      ]
+    },
+    "upload_deadline": {
+      "enum": [
+        "2027-05-03",
+        "2027-05-04",
+        "2027-05-05"
+      ]
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 100,
+      "description": "Heading naming the portfolio and the upload cutoff."
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 160,
+      "description": "State the portfolio name and the full upload deadline date."
+    }
+  },
+  "required": [
+    "item",
+    "review_start",
+    "upload_deadline",
+    "subject",
+    "summary"
+  ]
+}

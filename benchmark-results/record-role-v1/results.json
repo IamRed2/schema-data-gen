@@ -1,0 +1,1126 @@
+{
+  "previous": [
+    {
+      "domain": "planetarium-demo",
+      "index": 1,
+      "language": "Korean",
+      "facts": {
+        "item": "별자리 시연",
+        "start_time": "오전 11시",
+        "deadline_time": "오후 5시"
+      },
+      "descriptions": {
+        "subject": "업무명과 시작 안내 용도가 드러나는 제목.",
+        "message": "업무명과 활동 시작 시각을 포함하는 문장."
+      },
+      "expected": {
+        "subject": "별자리 시연 시작 안내",
+        "message": "별자리 시연은 오전 11시에 시작됩니다."
+      },
+      "actual": {
+        "subject": "별자리 시연은 오전 11시에 시작됩니다.",
+        "message": "별자리 시연은 오전 11시에 시작됩니다."
+      },
+      "seconds": 4.708
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 2,
+      "language": "Korean",
+      "facts": {
+        "item": "별자리 시연",
+        "start_time": "오전 11시",
+        "deadline_time": "오후 5시"
+      },
+      "descriptions": {
+        "subject": "업무명과 마감 안내 용도가 드러나는 제목.",
+        "message": "업무명과 접수 마감 시각을 포함하는 문장."
+      },
+      "expected": {
+        "subject": "별자리 시연 접수 마감 안내",
+        "message": "별자리 시연 접수는 오후 5시까지 가능합니다."
+      },
+      "actual": {
+        "subject": "별자리 시연 접수 안내",
+        "message": "별자리 시연은 오전 11시에 접수됩니다."
+      },
+      "seconds": 1.264
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 3,
+      "language": "Korean",
+      "facts": {
+        "item": "별자리 시연",
+        "start_time": "오전 9시",
+        "deadline_time": "오후 8시"
+      },
+      "descriptions": {
+        "subject": "업무명과 시작 안내 용도가 드러나는 제목.",
+        "message": "업무명과 활동 시작 시각을 포함하는 문장."
+      },
+      "expected": {
+        "subject": "별자리 시연 시작 안내",
+        "message": "별자리 시연은 오전 9시에 시작됩니다."
+      },
+      "actual": {
+        "subject": "별자리 시연은 오전 9시에 시작됩니다.",
+        "message": "별자리 시연은 오전 9시에 시작됩니다."
+      },
+      "seconds": 1.585
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 4,
+      "language": "Korean",
+      "facts": {
+        "item": "별자리 시연",
+        "start_time": "오전 9시",
+        "deadline_time": "오후 8시"
+      },
+      "descriptions": {
+        "subject": "업무명과 마감 안내 용도가 드러나는 제목.",
+        "message": "업무명과 접수 마감 시각을 포함하는 문장."
+      },
+      "expected": {
+        "subject": "별자리 시연 접수 마감 안내",
+        "message": "별자리 시연 접수는 오후 8시까지 가능합니다."
+      },
+      "actual": {
+        "subject": "별자리 시연 접수 안내",
+        "message": "별자리 시연은 오전 9시에 접수됩니다."
+      },
+      "seconds": 1.21
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 5,
+      "language": "English",
+      "facts": {
+        "item": "Constellation demonstration",
+        "start_time": "11 a.m.",
+        "deadline_time": "5 p.m."
+      },
+      "descriptions": {
+        "subject": "Heading naming the activity and its start.",
+        "message": "Sentence stating the activity and its start time."
+      },
+      "expected": {
+        "subject": "Constellation demonstration start time",
+        "message": "Constellation demonstration starts at 11 a.m.."
+      },
+      "actual": {
+        "subject": "Constellation demonstration starts at 11 a.m.",
+        "message": "The Constellation demonstration starts at 11 a.m."
+      },
+      "seconds": 1.547
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 6,
+      "language": "English",
+      "facts": {
+        "item": "Constellation demonstration",
+        "start_time": "11 a.m.",
+        "deadline_time": "5 p.m."
+      },
+      "descriptions": {
+        "subject": "Heading naming the activity and its deadline.",
+        "message": "Sentence stating the activity and the submission deadline."
+      },
+      "expected": {
+        "subject": "Constellation demonstration submission deadline",
+        "message": "Applications for Constellation demonstration are due by 5 p.m.."
+      },
+      "actual": {
+        "subject": "Constellation demonstration",
+        "message": "You can submit the Constellation demonstration by 5 p.m."
+      },
+      "seconds": 1.156
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 7,
+      "language": "English",
+      "facts": {
+        "item": "Constellation demonstration",
+        "start_time": "9 a.m.",
+        "deadline_time": "8 p.m."
+      },
+      "descriptions": {
+        "subject": "Heading naming the activity and its start.",
+        "message": "Sentence stating the activity and its start time."
+      },
+      "expected": {
+        "subject": "Constellation demonstration start time",
+        "message": "Constellation demonstration starts at 9 a.m.."
+      },
+      "actual": {
+        "subject": "Constellation demonstration starts at 9 a.m.",
+        "message": "The Constellation demonstration starts at 9 a.m."
+      },
+      "seconds": 1.443
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 8,
+      "language": "English",
+      "facts": {
+        "item": "Constellation demonstration",
+        "start_time": "9 a.m.",
+        "deadline_time": "8 p.m."
+      },
+      "descriptions": {
+        "subject": "Heading naming the activity and its deadline.",
+        "message": "Sentence stating the activity and the submission deadline."
+      },
+      "expected": {
+        "subject": "Constellation demonstration submission deadline",
+        "message": "Applications for Constellation demonstration are due by 8 p.m.."
+      },
+      "actual": {
+        "subject": "Constellation demonstration",
+        "message": "You can submit the Constellation demonstration by 8 p.m."
+      },
+      "seconds": 1.514
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 1,
+      "language": "Korean",
+      "facts": {
+        "item": "대여 장비 세척",
+        "original_estimate_days": 4,
+        "additional_days": 7,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "업무명과 지연 안내를 나타내는 제목.",
+        "message": "업무명과 기존 예상보다 더 걸리는 일수를 알리는 문장."
+      },
+      "expected": {
+        "subject": "대여 장비 세척 지연 안내",
+        "message": "대여 장비 세척에는 기존 예상보다 7일이 더 걸릴 예정입니다."
+      },
+      "actual": {
+        "subject": "대여 장비 세척 안내",
+        "message": "대여 장비 세척은 기존 예상보다 7일 더 걸릴 예정입니다."
+      },
+      "seconds": 1.748
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 2,
+      "language": "Korean",
+      "facts": {
+        "item": "대여 장비 세척",
+        "original_estimate_days": 4,
+        "additional_days": 7,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "업무명과 변경된 전체 소요 기간 안내를 나타내는 제목.",
+        "message": "업무명과 변경 후 총 소요 일수를 알리는 문장."
+      },
+      "expected": {
+        "subject": "대여 장비 세척 전체 소요 기간 안내",
+        "message": "대여 장비 세척에는 변경 후 총 11일이 소요될 예정입니다."
+      },
+      "actual": {
+        "subject": "대여 장비 세척은 11일이 소요됩니다.",
+        "message": "대여 장비 세척은 11일이 소요됩니다."
+      },
+      "seconds": 1.769
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 3,
+      "language": "Korean",
+      "facts": {
+        "item": "대여 장비 세척",
+        "original_estimate_days": 7,
+        "additional_days": 4,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "업무명과 지연 안내를 나타내는 제목.",
+        "message": "업무명과 기존 예상보다 더 걸리는 일수를 알리는 문장."
+      },
+      "expected": {
+        "subject": "대여 장비 세척 지연 안내",
+        "message": "대여 장비 세척에는 기존 예상보다 4일이 더 걸릴 예정입니다."
+      },
+      "actual": {
+        "subject": "대여 장비 세척 안내",
+        "message": "대여 장비 세척은 기존 예상보다 4일 더 걸릴 예정입니다."
+      },
+      "seconds": 1.403
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 4,
+      "language": "Korean",
+      "facts": {
+        "item": "대여 장비 세척",
+        "original_estimate_days": 7,
+        "additional_days": 4,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "업무명과 변경된 전체 소요 기간 안내를 나타내는 제목.",
+        "message": "업무명과 변경 후 총 소요 일수를 알리는 문장."
+      },
+      "expected": {
+        "subject": "대여 장비 세척 전체 소요 기간 안내",
+        "message": "대여 장비 세척에는 변경 후 총 11일이 소요될 예정입니다."
+      },
+      "actual": {
+        "subject": "대여 장비 세척은 11일이 소요됩니다.",
+        "message": "대여 장비 세척은 11일이 소요됩니다."
+      },
+      "seconds": 1.729
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 5,
+      "language": "English",
+      "facts": {
+        "item": "Rental equipment cleaning",
+        "original_estimate_days": 4,
+        "additional_days": 7,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "Heading naming the job and its delay.",
+        "message": "Sentence stating the job and how many days longer than originally estimated it will take."
+      },
+      "expected": {
+        "subject": "Rental equipment cleaning delay",
+        "message": "Rental equipment cleaning will take 7 days longer than originally estimated."
+      },
+      "actual": {
+        "subject": "Rental equipment cleaning will take 7 days longer than originally estimated.",
+        "message": "Rental equipment cleaning will take 7 days longer than originally estimated."
+      },
+      "seconds": 1.674
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 6,
+      "language": "English",
+      "facts": {
+        "item": "Rental equipment cleaning",
+        "original_estimate_days": 4,
+        "additional_days": 7,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "Heading naming the job and the revised total duration.",
+        "message": "Sentence stating the job and its revised total duration in days."
+      },
+      "expected": {
+        "subject": "Rental equipment cleaning revised duration",
+        "message": "Rental equipment cleaning will take 11 days in total under the revised schedule."
+      },
+      "actual": {
+        "subject": "Rental equipment cleaning",
+        "message": "The rental equipment cleaning job is revised to take 11 days."
+      },
+      "seconds": 1.191
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 7,
+      "language": "English",
+      "facts": {
+        "item": "Rental equipment cleaning",
+        "original_estimate_days": 7,
+        "additional_days": 4,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "Heading naming the job and its delay.",
+        "message": "Sentence stating the job and how many days longer than originally estimated it will take."
+      },
+      "expected": {
+        "subject": "Rental equipment cleaning delay",
+        "message": "Rental equipment cleaning will take 4 days longer than originally estimated."
+      },
+      "actual": {
+        "subject": "Rental equipment cleaning will take 4 days longer than originally estimated.",
+        "message": "Rental equipment cleaning will take 4 days longer than originally estimated."
+      },
+      "seconds": 1.641
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 8,
+      "language": "English",
+      "facts": {
+        "item": "Rental equipment cleaning",
+        "original_estimate_days": 7,
+        "additional_days": 4,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "Heading naming the job and the revised total duration.",
+        "message": "Sentence stating the job and its revised total duration in days."
+      },
+      "expected": {
+        "subject": "Rental equipment cleaning revised duration",
+        "message": "Rental equipment cleaning will take 11 days in total under the revised schedule."
+      },
+      "actual": {
+        "subject": "Rental equipment cleaning",
+        "message": "The rental equipment cleaning job is revised to take 11 days."
+      },
+      "seconds": 1.523
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 1,
+      "language": "Korean",
+      "facts": {
+        "feature": "자막 미리보기",
+        "current_enabled": true,
+        "requested_enabled": false
+      },
+      "descriptions": {
+        "subject": "기능명과 현재 상태를 나타내는 제목.",
+        "message": "기능명과 현재 활성화 여부를 전달하는 문장."
+      },
+      "expected": {
+        "subject": "자막 미리보기 현재 상태",
+        "message": "현재 자막 미리보기 설정은 켜져 있습니다."
+      },
+      "actual": {
+        "subject": "자막 미리보기 설정",
+        "message": "자막 미리보기 설정을 끄는 요청이 있습니다."
+      },
+      "seconds": 1.508
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 2,
+      "language": "Korean",
+      "facts": {
+        "feature": "자막 미리보기",
+        "current_enabled": true,
+        "requested_enabled": false
+      },
+      "descriptions": {
+        "subject": "기능명과 변경 요청을 나타내는 제목.",
+        "message": "기능명과 요청한 변경 방향을 전달하는 문장."
+      },
+      "expected": {
+        "subject": "자막 미리보기 변경 요청",
+        "message": "자막 미리보기 설정을 꺼 달라는 요청이 접수되었습니다."
+      },
+      "actual": {
+        "subject": "자막 미리보기 설정 변경",
+        "message": "자막 미리보기 설정을 끄는 것으로 변경합니다."
+      },
+      "seconds": 1.281
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 3,
+      "language": "Korean",
+      "facts": {
+        "feature": "자막 미리보기",
+        "current_enabled": false,
+        "requested_enabled": true
+      },
+      "descriptions": {
+        "subject": "기능명과 현재 상태를 나타내는 제목.",
+        "message": "기능명과 현재 활성화 여부를 전달하는 문장."
+      },
+      "expected": {
+        "subject": "자막 미리보기 현재 상태",
+        "message": "현재 자막 미리보기 설정은 꺼져 있습니다."
+      },
+      "actual": {
+        "subject": "자막 미리보기 설정",
+        "message": "자막 미리보기 설정을 켜는 요청이 있습니다."
+      },
+      "seconds": 1.245
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 4,
+      "language": "Korean",
+      "facts": {
+        "feature": "자막 미리보기",
+        "current_enabled": false,
+        "requested_enabled": true
+      },
+      "descriptions": {
+        "subject": "기능명과 변경 요청을 나타내는 제목.",
+        "message": "기능명과 요청한 변경 방향을 전달하는 문장."
+      },
+      "expected": {
+        "subject": "자막 미리보기 변경 요청",
+        "message": "자막 미리보기 설정을 켜 달라는 요청이 접수되었습니다."
+      },
+      "actual": {
+        "subject": "자막 미리보기 설정 변경",
+        "message": "자막 미리보기 설정을 켜는 요청이 있습니다."
+      },
+      "seconds": 1.277
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 5,
+      "language": "English",
+      "facts": {
+        "feature": "Subtitle preview",
+        "current_enabled": true,
+        "requested_enabled": false
+      },
+      "descriptions": {
+        "subject": "Heading naming the feature and the current state.",
+        "message": "Sentence naming the feature and reporting whether it is currently enabled."
+      },
+      "expected": {
+        "subject": "Subtitle preview current status",
+        "message": "Subtitle preview is currently enabled."
+      },
+      "actual": {
+        "subject": "Subtitle preview is currently enabled.",
+        "message": "The Subtitle preview feature is currently enabled."
+      },
+      "seconds": 1.057
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 6,
+      "language": "English",
+      "facts": {
+        "feature": "Subtitle preview",
+        "current_enabled": true,
+        "requested_enabled": false
+      },
+      "descriptions": {
+        "subject": "Heading naming the feature and the change request.",
+        "message": "Sentence naming the feature and the requested change."
+      },
+      "expected": {
+        "subject": "Subtitle preview change request",
+        "message": "A request was submitted to disable subtitle preview."
+      },
+      "actual": {
+        "subject": "Subtitle preview",
+        "message": "A request was submitted to disable Subtitle preview."
+      },
+      "seconds": 0.984
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 7,
+      "language": "English",
+      "facts": {
+        "feature": "Subtitle preview",
+        "current_enabled": false,
+        "requested_enabled": true
+      },
+      "descriptions": {
+        "subject": "Heading naming the feature and the current state.",
+        "message": "Sentence naming the feature and reporting whether it is currently enabled."
+      },
+      "expected": {
+        "subject": "Subtitle preview current status",
+        "message": "Subtitle preview is currently disabled."
+      },
+      "actual": {
+        "subject": "Subtitle preview is currently disabled.",
+        "message": "The Subtitle preview feature is currently disabled."
+      },
+      "seconds": 1.073
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 8,
+      "language": "English",
+      "facts": {
+        "feature": "Subtitle preview",
+        "current_enabled": false,
+        "requested_enabled": true
+      },
+      "descriptions": {
+        "subject": "Heading naming the feature and the change request.",
+        "message": "Sentence naming the feature and the requested change."
+      },
+      "expected": {
+        "subject": "Subtitle preview change request",
+        "message": "A request was submitted to enable subtitle preview."
+      },
+      "actual": {
+        "subject": "Request to enable Subtitle preview",
+        "message": "A request was submitted to enable the Subtitle preview feature."
+      },
+      "seconds": 1.224
+    }
+  ],
+  "new": [
+    {
+      "domain": "planetarium-demo",
+      "index": 1,
+      "language": "Korean",
+      "facts": {
+        "item": "별자리 시연",
+        "start_time": "오전 11시",
+        "deadline_time": "오후 5시"
+      },
+      "descriptions": {
+        "subject": "업무명과 시작 안내 용도가 드러나는 제목.",
+        "message": "업무명과 활동 시작 시각을 포함하는 문장."
+      },
+      "expected": {
+        "subject": "별자리 시연 시작 안내",
+        "message": "별자리 시연은 오전 11시에 시작됩니다."
+      },
+      "actual": {
+        "subject": "별자리 시연 시작 안내",
+        "message": "별자리 시연은 오전 11시에 시작됩니다."
+      },
+      "seconds": 1.268
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 2,
+      "language": "Korean",
+      "facts": {
+        "item": "별자리 시연",
+        "start_time": "오전 11시",
+        "deadline_time": "오후 5시"
+      },
+      "descriptions": {
+        "subject": "업무명과 마감 안내 용도가 드러나는 제목.",
+        "message": "업무명과 접수 마감 시각을 포함하는 문장."
+      },
+      "expected": {
+        "subject": "별자리 시연 접수 마감 안내",
+        "message": "별자리 시연 접수는 오후 5시까지 가능합니다."
+      },
+      "actual": {
+        "subject": "별자리 시연 접수 마감 안내",
+        "message": "별자리 시연은 오전 11시까지 접수할 수 있습니다."
+      },
+      "seconds": 1.793
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 3,
+      "language": "Korean",
+      "facts": {
+        "item": "별자리 시연",
+        "start_time": "오전 9시",
+        "deadline_time": "오후 8시"
+      },
+      "descriptions": {
+        "subject": "업무명과 시작 안내 용도가 드러나는 제목.",
+        "message": "업무명과 활동 시작 시각을 포함하는 문장."
+      },
+      "expected": {
+        "subject": "별자리 시연 시작 안내",
+        "message": "별자리 시연은 오전 9시에 시작됩니다."
+      },
+      "actual": {
+        "subject": "별자리 시연 시작 안내",
+        "message": "별자리 시연은 오전 9시에 시작됩니다."
+      },
+      "seconds": 1.386
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 4,
+      "language": "Korean",
+      "facts": {
+        "item": "별자리 시연",
+        "start_time": "오전 9시",
+        "deadline_time": "오후 8시"
+      },
+      "descriptions": {
+        "subject": "업무명과 마감 안내 용도가 드러나는 제목.",
+        "message": "업무명과 접수 마감 시각을 포함하는 문장."
+      },
+      "expected": {
+        "subject": "별자리 시연 접수 마감 안내",
+        "message": "별자리 시연 접수는 오후 8시까지 가능합니다."
+      },
+      "actual": {
+        "subject": "별자리 시연 접수 마감 안내",
+        "message": "별자리 시연은 오전 9시까지 접수할 수 있습니다."
+      },
+      "seconds": 1.351
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 5,
+      "language": "English",
+      "facts": {
+        "item": "Constellation demonstration",
+        "start_time": "11 a.m.",
+        "deadline_time": "5 p.m."
+      },
+      "descriptions": {
+        "subject": "Heading naming the activity and its start.",
+        "message": "Sentence stating the activity and its start time."
+      },
+      "expected": {
+        "subject": "Constellation demonstration start time",
+        "message": "Constellation demonstration starts at 11 a.m.."
+      },
+      "actual": {
+        "subject": "Constellation demonstration start time",
+        "message": "The Constellation demonstration starts at 11 a.m.."
+      },
+      "seconds": 1.234
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 6,
+      "language": "English",
+      "facts": {
+        "item": "Constellation demonstration",
+        "start_time": "11 a.m.",
+        "deadline_time": "5 p.m."
+      },
+      "descriptions": {
+        "subject": "Heading naming the activity and its deadline.",
+        "message": "Sentence stating the activity and the submission deadline."
+      },
+      "expected": {
+        "subject": "Constellation demonstration submission deadline",
+        "message": "Applications for Constellation demonstration are due by 5 p.m.."
+      },
+      "actual": {
+        "subject": "Constellation demonstration submission deadline",
+        "message": "Applications for the Constellation demonstration are due by 5 p.m.."
+      },
+      "seconds": 1.334
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 7,
+      "language": "English",
+      "facts": {
+        "item": "Constellation demonstration",
+        "start_time": "9 a.m.",
+        "deadline_time": "8 p.m."
+      },
+      "descriptions": {
+        "subject": "Heading naming the activity and its start.",
+        "message": "Sentence stating the activity and its start time."
+      },
+      "expected": {
+        "subject": "Constellation demonstration start time",
+        "message": "Constellation demonstration starts at 9 a.m.."
+      },
+      "actual": {
+        "subject": "Constellation demonstration start time",
+        "message": "The Constellation demonstration starts at 9 a.m.."
+      },
+      "seconds": 1.192
+    },
+    {
+      "domain": "planetarium-demo",
+      "index": 8,
+      "language": "English",
+      "facts": {
+        "item": "Constellation demonstration",
+        "start_time": "9 a.m.",
+        "deadline_time": "8 p.m."
+      },
+      "descriptions": {
+        "subject": "Heading naming the activity and its deadline.",
+        "message": "Sentence stating the activity and the submission deadline."
+      },
+      "expected": {
+        "subject": "Constellation demonstration submission deadline",
+        "message": "Applications for Constellation demonstration are due by 8 p.m.."
+      },
+      "actual": {
+        "subject": "Constellation demonstration submission deadline",
+        "message": "Applications for the Constellation demonstration are due by 8 p.m.."
+      },
+      "seconds": 1.34
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 1,
+      "language": "Korean",
+      "facts": {
+        "item": "대여 장비 세척",
+        "original_estimate_days": 4,
+        "additional_days": 7,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "업무명과 지연 안내를 나타내는 제목.",
+        "message": "업무명과 기존 예상보다 더 걸리는 일수를 알리는 문장."
+      },
+      "expected": {
+        "subject": "대여 장비 세척 지연 안내",
+        "message": "대여 장비 세척에는 기존 예상보다 7일이 더 걸릴 예정입니다."
+      },
+      "actual": {
+        "subject": "대여 장비 세척 지연 안내",
+        "message": "대여 장비 세척에는 기존 예상보다 7일이 더 걸릴 예정입니다."
+      },
+      "seconds": 1.472
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 2,
+      "language": "Korean",
+      "facts": {
+        "item": "대여 장비 세척",
+        "original_estimate_days": 4,
+        "additional_days": 7,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "업무명과 변경된 전체 소요 기간 안내를 나타내는 제목.",
+        "message": "업무명과 변경 후 총 소요 일수를 알리는 문장."
+      },
+      "expected": {
+        "subject": "대여 장비 세척 전체 소요 기간 안내",
+        "message": "대여 장비 세척에는 변경 후 총 11일이 소요될 예정입니다."
+      },
+      "actual": {
+        "subject": "대여 장비 세척 전체 소요 기간 안내",
+        "message": "대여 장비 세척에는 변경 후 총 11일이 소요될 예정입니다."
+      },
+      "seconds": 1.745
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 3,
+      "language": "Korean",
+      "facts": {
+        "item": "대여 장비 세척",
+        "original_estimate_days": 7,
+        "additional_days": 4,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "업무명과 지연 안내를 나타내는 제목.",
+        "message": "업무명과 기존 예상보다 더 걸리는 일수를 알리는 문장."
+      },
+      "expected": {
+        "subject": "대여 장비 세척 지연 안내",
+        "message": "대여 장비 세척에는 기존 예상보다 4일이 더 걸릴 예정입니다."
+      },
+      "actual": {
+        "subject": "대여 장비 세척 지연 안내",
+        "message": "대여 장비 세척에는 기존 예상보다 4일이 더 걸릴 예정입니다."
+      },
+      "seconds": 1.874
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 4,
+      "language": "Korean",
+      "facts": {
+        "item": "대여 장비 세척",
+        "original_estimate_days": 7,
+        "additional_days": 4,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "업무명과 변경된 전체 소요 기간 안내를 나타내는 제목.",
+        "message": "업무명과 변경 후 총 소요 일수를 알리는 문장."
+      },
+      "expected": {
+        "subject": "대여 장비 세척 전체 소요 기간 안내",
+        "message": "대여 장비 세척에는 변경 후 총 11일이 소요될 예정입니다."
+      },
+      "actual": {
+        "subject": "대여 장비 세척 전체 소요 기간 안내",
+        "message": "대여 장비 세척에는 변경 후 총 11일이 소요될 예정입니다."
+      },
+      "seconds": 1.607
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 5,
+      "language": "English",
+      "facts": {
+        "item": "Rental equipment cleaning",
+        "original_estimate_days": 4,
+        "additional_days": 7,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "Heading naming the job and its delay.",
+        "message": "Sentence stating the job and how many days longer than originally estimated it will take."
+      },
+      "expected": {
+        "subject": "Rental equipment cleaning delay",
+        "message": "Rental equipment cleaning will take 7 days longer than originally estimated."
+      },
+      "actual": {
+        "subject": "Rental equipment cleaning delay",
+        "message": "Rental equipment cleaning will take 7 days longer than originally estimated."
+      },
+      "seconds": 1.223
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 6,
+      "language": "English",
+      "facts": {
+        "item": "Rental equipment cleaning",
+        "original_estimate_days": 4,
+        "additional_days": 7,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "Heading naming the job and the revised total duration.",
+        "message": "Sentence stating the job and its revised total duration in days."
+      },
+      "expected": {
+        "subject": "Rental equipment cleaning revised duration",
+        "message": "Rental equipment cleaning will take 11 days in total under the revised schedule."
+      },
+      "actual": {
+        "subject": "Rental equipment cleaning revised duration",
+        "message": "Rental equipment cleaning will take 11 days in total."
+      },
+      "seconds": 1.233
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 7,
+      "language": "English",
+      "facts": {
+        "item": "Rental equipment cleaning",
+        "original_estimate_days": 7,
+        "additional_days": 4,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "Heading naming the job and its delay.",
+        "message": "Sentence stating the job and how many days longer than originally estimated it will take."
+      },
+      "expected": {
+        "subject": "Rental equipment cleaning delay",
+        "message": "Rental equipment cleaning will take 4 days longer than originally estimated."
+      },
+      "actual": {
+        "subject": "Rental equipment cleaning delay",
+        "message": "Rental equipment cleaning will take 4 days longer than originally estimated."
+      },
+      "seconds": 1.3
+    },
+    {
+      "domain": "rental-cleaning",
+      "index": 8,
+      "language": "English",
+      "facts": {
+        "item": "Rental equipment cleaning",
+        "original_estimate_days": 7,
+        "additional_days": 4,
+        "total_days": 11
+      },
+      "descriptions": {
+        "subject": "Heading naming the job and the revised total duration.",
+        "message": "Sentence stating the job and its revised total duration in days."
+      },
+      "expected": {
+        "subject": "Rental equipment cleaning revised duration",
+        "message": "Rental equipment cleaning will take 11 days in total under the revised schedule."
+      },
+      "actual": {
+        "subject": "Rental equipment cleaning revised duration",
+        "message": "Rental equipment cleaning will take 11 days in total."
+      },
+      "seconds": 1.247
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 1,
+      "language": "Korean",
+      "facts": {
+        "feature": "자막 미리보기",
+        "current_enabled": true,
+        "requested_enabled": false
+      },
+      "descriptions": {
+        "subject": "기능명과 현재 상태를 나타내는 제목.",
+        "message": "기능명과 현재 활성화 여부를 전달하는 문장."
+      },
+      "expected": {
+        "subject": "자막 미리보기 현재 상태",
+        "message": "현재 자막 미리보기 설정은 켜져 있습니다."
+      },
+      "actual": {
+        "subject": "자막 미리보기 현재 상태",
+        "message": "현재 자막 미리보기 설정은 켜져 있습니다."
+      },
+      "seconds": 1.136
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 2,
+      "language": "Korean",
+      "facts": {
+        "feature": "자막 미리보기",
+        "current_enabled": true,
+        "requested_enabled": false
+      },
+      "descriptions": {
+        "subject": "기능명과 변경 요청을 나타내는 제목.",
+        "message": "기능명과 요청한 변경 방향을 전달하는 문장."
+      },
+      "expected": {
+        "subject": "자막 미리보기 변경 요청",
+        "message": "자막 미리보기 설정을 꺼 달라는 요청이 접수되었습니다."
+      },
+      "actual": {
+        "subject": "자막 미리보기 변경 요청",
+        "message": "자막 미리보기 설정을 끄는 변경이 요청되었습니다."
+      },
+      "seconds": 1.308
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 3,
+      "language": "Korean",
+      "facts": {
+        "feature": "자막 미리보기",
+        "current_enabled": false,
+        "requested_enabled": true
+      },
+      "descriptions": {
+        "subject": "기능명과 현재 상태를 나타내는 제목.",
+        "message": "기능명과 현재 활성화 여부를 전달하는 문장."
+      },
+      "expected": {
+        "subject": "자막 미리보기 현재 상태",
+        "message": "현재 자막 미리보기 설정은 꺼져 있습니다."
+      },
+      "actual": {
+        "subject": "자막 미리보기 현재 상태",
+        "message": "현재 자막 미리보기 설정은 꺼져 있습니다."
+      },
+      "seconds": 1.216
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 4,
+      "language": "Korean",
+      "facts": {
+        "feature": "자막 미리보기",
+        "current_enabled": false,
+        "requested_enabled": true
+      },
+      "descriptions": {
+        "subject": "기능명과 변경 요청을 나타내는 제목.",
+        "message": "기능명과 요청한 변경 방향을 전달하는 문장."
+      },
+      "expected": {
+        "subject": "자막 미리보기 변경 요청",
+        "message": "자막 미리보기 설정을 켜 달라는 요청이 접수되었습니다."
+      },
+      "actual": {
+        "subject": "자막 미리보기 변경 요청",
+        "message": "자막 미리보기 설정을 켜는 변경이 요청되었습니다."
+      },
+      "seconds": 1.684
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 5,
+      "language": "English",
+      "facts": {
+        "feature": "Subtitle preview",
+        "current_enabled": true,
+        "requested_enabled": false
+      },
+      "descriptions": {
+        "subject": "Heading naming the feature and the current state.",
+        "message": "Sentence naming the feature and reporting whether it is currently enabled."
+      },
+      "expected": {
+        "subject": "Subtitle preview current status",
+        "message": "Subtitle preview is currently enabled."
+      },
+      "actual": {
+        "subject": "Subtitle preview current status",
+        "message": "Subtitle preview is currently enabled."
+      },
+      "seconds": 1.033
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 6,
+      "language": "English",
+      "facts": {
+        "feature": "Subtitle preview",
+        "current_enabled": true,
+        "requested_enabled": false
+      },
+      "descriptions": {
+        "subject": "Heading naming the feature and the change request.",
+        "message": "Sentence naming the feature and the requested change."
+      },
+      "expected": {
+        "subject": "Subtitle preview change request",
+        "message": "A request was submitted to disable subtitle preview."
+      },
+      "actual": {
+        "subject": "Subtitle preview change request",
+        "message": "A request was submitted to disable Subtitle preview."
+      },
+      "seconds": 1.022
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 7,
+      "language": "English",
+      "facts": {
+        "feature": "Subtitle preview",
+        "current_enabled": false,
+        "requested_enabled": true
+      },
+      "descriptions": {
+        "subject": "Heading naming the feature and the current state.",
+        "message": "Sentence naming the feature and reporting whether it is currently enabled."
+      },
+      "expected": {
+        "subject": "Subtitle preview current status",
+        "message": "Subtitle preview is currently disabled."
+      },
+      "actual": {
+        "subject": "Subtitle preview current status",
+        "message": "Subtitle preview is currently disabled."
+      },
+      "seconds": 0.89
+    },
+    {
+      "domain": "subtitle-preview",
+      "index": 8,
+      "language": "English",
+      "facts": {
+        "feature": "Subtitle preview",
+        "current_enabled": false,
+        "requested_enabled": true
+      },
+      "descriptions": {
+        "subject": "Heading naming the feature and the change request.",
+        "message": "Sentence naming the feature and the requested change."
+      },
+      "expected": {
+        "subject": "Subtitle preview change request",
+        "message": "A request was submitted to enable subtitle preview."
+      },
+      "actual": {
+        "subject": "Subtitle preview change request",
+        "message": "A request was submitted to enable Subtitle preview."
+      },
+      "seconds": 1.032
+    }
+  ]
+}

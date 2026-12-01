@@ -1,0 +1,390 @@
+[
+  {
+    "split": "train",
+    "domain": "tool-dispatch",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "장비 수령 안내",
+        "description": "신청이 승인된 장비의 수령 장소를 신청자에게 알리는 기록.",
+        "facts": {
+          "item": "접이식 사다리",
+          "location": "동쪽 창고"
+        },
+        "subject": "접이식 사다리 수령 안내",
+        "message": "접이식 사다리는 동쪽 창고에서 수령하실 수 있습니다."
+      },
+      {
+        "language": "Korean",
+        "title": "장비 수령 안내",
+        "description": "신청이 승인된 장비의 수령 장소를 신청자에게 알리는 기록.",
+        "facts": {
+          "item": "연장 케이블",
+          "location": "본관 안내대"
+        },
+        "subject": "연장 케이블 수령 안내",
+        "message": "연장 케이블은 본관 안내대에서 수령하실 수 있습니다."
+      },
+      {
+        "language": "Korean",
+        "title": "장비 수령 안내",
+        "description": "신청이 승인된 장비의 수령 장소를 신청자에게 알리는 기록.",
+        "facts": {
+          "item": "공구 상자",
+          "location": "지하 대여실"
+        },
+        "subject": "공구 상자 수령 안내",
+        "message": "공구 상자는 지하 대여실에서 수령하실 수 있습니다."
+      },
+      {
+        "language": "English",
+        "title": "Equipment pickup notice",
+        "description": "Notification sent to the requester with the pickup location for approved equipment.",
+        "facts": {
+          "item": "folding ladder",
+          "location": "east storeroom"
+        },
+        "subject": "folding ladder pickup",
+        "message": "You can collect the folding ladder at the east storeroom."
+      },
+      {
+        "language": "English",
+        "title": "Equipment pickup notice",
+        "description": "Notification sent to the requester with the pickup location for approved equipment.",
+        "facts": {
+          "item": "extension cable",
+          "location": "main reception"
+        },
+        "subject": "extension cable pickup",
+        "message": "You can collect the extension cable at the main reception."
+      },
+      {
+        "language": "English",
+        "title": "Equipment pickup notice",
+        "description": "Notification sent to the requester with the pickup location for approved equipment.",
+        "facts": {
+          "item": "toolbox",
+          "location": "basement rental desk"
+        },
+        "subject": "toolbox pickup",
+        "message": "You can collect the toolbox at the basement rental desk."
+      }
+    ]
+  },
+  {
+    "split": "train",
+    "domain": "archive-return",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "기록물 반납 안내",
+        "description": "대여 기록물을 돌려줄 장소를 이용자에게 알리는 기록.",
+        "facts": {
+          "item": "옛 지도 사본",
+          "location": "기록관 접수대"
+        },
+        "subject": "옛 지도 사본 반납 안내",
+        "message": "옛 지도 사본은 기록관 접수대에 반납해 주세요."
+      },
+      {
+        "language": "Korean",
+        "title": "기록물 반납 안내",
+        "description": "대여 기록물을 돌려줄 장소를 이용자에게 알리는 기록.",
+        "facts": {
+          "item": "사진집",
+          "location": "열람실 안내대"
+        },
+        "subject": "사진집 반납 안내",
+        "message": "사진집은 열람실 안내대에 반납해 주세요."
+      },
+      {
+        "language": "Korean",
+        "title": "기록물 반납 안내",
+        "description": "대여 기록물을 돌려줄 장소를 이용자에게 알리는 기록.",
+        "facts": {
+          "item": "행사 자료집",
+          "location": "별관 사무실"
+        },
+        "subject": "행사 자료집 반납 안내",
+        "message": "행사 자료집은 별관 사무실에 반납해 주세요."
+      },
+      {
+        "language": "English",
+        "title": "Archive return notice",
+        "description": "Notice telling patrons where to return borrowed archival materials.",
+        "facts": {
+          "item": "historical map copy",
+          "location": "archive reception"
+        },
+        "subject": "historical map copy return",
+        "message": "Please return the historical map copy to the archive reception."
+      },
+      {
+        "language": "English",
+        "title": "Archive return notice",
+        "description": "Notice telling patrons where to return borrowed archival materials.",
+        "facts": {
+          "item": "photo album",
+          "location": "reading-room desk"
+        },
+        "subject": "photo album return",
+        "message": "Please return the photo album to the reading-room desk."
+      },
+      {
+        "language": "English",
+        "title": "Archive return notice",
+        "description": "Notice telling patrons where to return borrowed archival materials.",
+        "facts": {
+          "item": "event booklet",
+          "location": "annex office"
+        },
+        "subject": "event booklet return",
+        "message": "Please return the event booklet to the annex office."
+      }
+    ]
+  },
+  {
+    "split": "train",
+    "domain": "film-screening",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "상영 시작 안내",
+        "description": "관객에게 작품명과 실제 상영 시작 시각을 알리는 기록.",
+        "facts": {
+          "item": "바람의 지도",
+          "time": "오후 6시"
+        },
+        "subject": "바람의 지도 상영 안내",
+        "message": "바람의 지도 상영은 오후 6시에 시작됩니다."
+      },
+      {
+        "language": "Korean",
+        "title": "상영 시작 안내",
+        "description": "관객에게 작품명과 실제 상영 시작 시각을 알리는 기록.",
+        "facts": {
+          "item": "골목의 여름",
+          "time": "오전 11시"
+        },
+        "subject": "골목의 여름 상영 안내",
+        "message": "골목의 여름 상영은 오전 11시에 시작됩니다."
+      },
+      {
+        "language": "Korean",
+        "title": "상영 시작 안내",
+        "description": "관객에게 작품명과 실제 상영 시작 시각을 알리는 기록.",
+        "facts": {
+          "item": "파도의 편지",
+          "time": "오후 8시 30분"
+        },
+        "subject": "파도의 편지 상영 안내",
+        "message": "파도의 편지 상영은 오후 8시 30분에 시작됩니다."
+      },
+      {
+        "language": "English",
+        "title": "Screening start notice",
+        "description": "Notice for viewers giving the film and the screening start time.",
+        "facts": {
+          "item": "Map of the Wind",
+          "time": "6 p.m."
+        },
+        "subject": "Map of the Wind screening",
+        "message": "The screening of Map of the Wind starts at 6 p.m."
+      },
+      {
+        "language": "English",
+        "title": "Screening start notice",
+        "description": "Notice for viewers giving the film and the screening start time.",
+        "facts": {
+          "item": "Summer in the Alley",
+          "time": "11 a.m."
+        },
+        "subject": "Summer in the Alley screening",
+        "message": "The screening of Summer in the Alley starts at 11 a.m."
+      },
+      {
+        "language": "English",
+        "title": "Screening start notice",
+        "description": "Notice for viewers giving the film and the screening start time.",
+        "facts": {
+          "item": "Letters from the Sea",
+          "time": "8:30 p.m."
+        },
+        "subject": "Letters from the Sea screening",
+        "message": "The screening of Letters from the Sea starts at 8:30 p.m."
+      }
+    ]
+  },
+  {
+    "split": "train",
+    "domain": "audio-upload",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "오디오 제출 마감",
+        "description": "제작자에게 오디오 자료명과 제출 마감 시각을 알리는 기록.",
+        "facts": {
+          "item": "도시 산책 인터뷰",
+          "time": "오후 5시"
+        },
+        "subject": "도시 산책 인터뷰 제출 안내",
+        "message": "도시 산책 인터뷰 제출 마감은 오후 5시입니다."
+      },
+      {
+        "language": "Korean",
+        "title": "오디오 제출 마감",
+        "description": "제작자에게 오디오 자료명과 제출 마감 시각을 알리는 기록.",
+        "facts": {
+          "item": "시장 풍경 녹음",
+          "time": "정오"
+        },
+        "subject": "시장 풍경 녹음 제출 안내",
+        "message": "시장 풍경 녹음 제출 마감은 정오입니다."
+      },
+      {
+        "language": "Korean",
+        "title": "오디오 제출 마감",
+        "description": "제작자에게 오디오 자료명과 제출 마감 시각을 알리는 기록.",
+        "facts": {
+          "item": "공연 리허설 음원",
+          "time": "오후 9시"
+        },
+        "subject": "공연 리허설 음원 제출 안내",
+        "message": "공연 리허설 음원 제출 마감은 오후 9시입니다."
+      },
+      {
+        "language": "English",
+        "title": "Audio submission deadline",
+        "description": "Notice for contributors giving the audio title and its submission deadline.",
+        "facts": {
+          "item": "City Walk Interview",
+          "time": "5 p.m."
+        },
+        "subject": "City Walk Interview submission",
+        "message": "Please submit the City Walk Interview by 5 p.m."
+      },
+      {
+        "language": "English",
+        "title": "Audio submission deadline",
+        "description": "Notice for contributors giving the audio title and its submission deadline.",
+        "facts": {
+          "item": "Market Ambience Recording",
+          "time": "noon"
+        },
+        "subject": "Market Ambience Recording submission",
+        "message": "Please submit the Market Ambience Recording by noon."
+      },
+      {
+        "language": "English",
+        "title": "Audio submission deadline",
+        "description": "Notice for contributors giving the audio title and its submission deadline.",
+        "facts": {
+          "item": "Rehearsal Audio",
+          "time": "9 p.m."
+        },
+        "subject": "Rehearsal Audio submission",
+        "message": "Please submit the Rehearsal Audio by 9 p.m."
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "domain": "costume-collection",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "공연 의상 배부",
+        "description": "공연 참가자에게 배정된 의상을 수령할 장소를 알리는 기록.",
+        "facts": {
+          "item": "검정 재킷",
+          "location": "무대 뒤 안내대"
+        },
+        "subject": "검정 재킷 수령 안내",
+        "message": "검정 재킷은 무대 뒤 안내대에서 수령하실 수 있습니다."
+      },
+      {
+        "language": "Korean",
+        "title": "공연 의상 배부",
+        "description": "공연 참가자에게 배정된 의상을 수령할 장소를 알리는 기록.",
+        "facts": {
+          "item": "흰색 셔츠",
+          "location": "준비실 입구"
+        },
+        "subject": "흰색 셔츠 수령 안내",
+        "message": "흰색 셔츠는 준비실 입구에서 수령하실 수 있습니다."
+      },
+      {
+        "language": "English",
+        "title": "Costume distribution notice",
+        "description": "Notice telling performers where to collect their assigned costumes.",
+        "facts": {
+          "item": "black jacket",
+          "location": "backstage desk"
+        },
+        "subject": "black jacket pickup",
+        "message": "You can collect the black jacket at the backstage desk."
+      },
+      {
+        "language": "English",
+        "title": "Costume distribution notice",
+        "description": "Notice telling performers where to collect their assigned costumes.",
+        "facts": {
+          "item": "white shirt",
+          "location": "dressing-room entrance"
+        },
+        "subject": "white shirt pickup",
+        "message": "You can collect the white shirt at the dressing-room entrance."
+      }
+    ]
+  },
+  {
+    "split": "test",
+    "domain": "poster-dropoff",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "공모 포스터 제출 마감",
+        "description": "참가자에게 공모 포스터와 제출 마감 시각을 알리는 기록.",
+        "facts": {
+          "item": "도시의 나무 포스터",
+          "time": "오후 4시"
+        },
+        "subject": "도시의 나무 포스터 제출 안내",
+        "message": "도시의 나무 포스터 제출 마감은 오후 4시입니다."
+      },
+      {
+        "language": "Korean",
+        "title": "공모 포스터 제출 마감",
+        "description": "참가자에게 공모 포스터와 제출 마감 시각을 알리는 기록.",
+        "facts": {
+          "item": "우리 동네 포스터",
+          "time": "오후 7시 30분"
+        },
+        "subject": "우리 동네 포스터 제출 안내",
+        "message": "우리 동네 포스터 제출 마감은 오후 7시 30분입니다."
+      },
+      {
+        "language": "English",
+        "title": "Poster contest submission deadline",
+        "description": "Notice telling contest entrants the poster submission deadline.",
+        "facts": {
+          "item": "Urban Trees poster",
+          "time": "4 p.m."
+        },
+        "subject": "Urban Trees poster submission",
+        "message": "Please submit the Urban Trees poster by 4 p.m."
+      },
+      {
+        "language": "English",
+        "title": "Poster contest submission deadline",
+        "description": "Notice telling contest entrants the poster submission deadline.",
+        "facts": {
+          "item": "Our Neighborhood poster",
+          "time": "7:30 p.m."
+        },
+        "subject": "Our Neighborhood poster submission",
+        "message": "Please submit the Our Neighborhood poster by 7:30 p.m."
+      }
+    ]
+  }
+]

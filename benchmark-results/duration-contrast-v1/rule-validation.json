@@ -1,0 +1,4446 @@
+{
+  "duration": [
+    {
+      "group": "furniture-1-Korean",
+      "role": "original_estimate_days",
+      "expected_days": 8,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "가구 복원 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "가구 복원",
+          "original_estimate_days": 8,
+          "additional_days": 3,
+          "total_days": 11
+        }
+      },
+      "raw": "\"가구 복원은 기존 예상 기간인 8일보다 3일 더 걸릴 예정입니다.\"",
+      "value": "가구 복원은 기존 예상 기간인 8일보다 3일 더 걸릴 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-1-Korean",
+      "role": "additional_days",
+      "expected_days": 3,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "가구 복원 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "가구 복원",
+          "original_estimate_days": 8,
+          "additional_days": 3,
+          "total_days": 11
+        }
+      },
+      "raw": "\"가구 복원은 기존 예상보다 3일 더 걸릴 예정입니다.\"",
+      "value": "가구 복원은 기존 예상보다 3일 더 걸릴 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-1-Korean",
+      "role": "total_days",
+      "expected_days": 11,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "가구 복원 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "가구 복원",
+          "original_estimate_days": 8,
+          "additional_days": 3,
+          "total_days": 11
+        }
+      },
+      "raw": "\"가구 복원은 변경 후 약 11일이 소요될 것입니다.\"",
+      "value": "가구 복원은 변경 후 약 11일이 소요될 것입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-1-English",
+      "role": "original_estimate_days",
+      "expected_days": 8,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Furniture restoration update in one sentence stating the original estimated duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Furniture restoration",
+          "original_estimate_days": 8,
+          "additional_days": 3,
+          "total_days": 11
+        }
+      },
+      "raw": "\"The original estimate for the furniture restoration was 8 days.\"",
+      "value": "The original estimate for the furniture restoration was 8 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-1-English",
+      "role": "additional_days",
+      "expected_days": 3,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Furniture restoration update in one sentence stating the extra duration beyond the original estimate in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Furniture restoration",
+          "original_estimate_days": 8,
+          "additional_days": 3,
+          "total_days": 11
+        }
+      },
+      "raw": "\"The furniture restoration will take 3 days longer than the original estimate.\"",
+      "value": "The furniture restoration will take 3 days longer than the original estimate.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-1-English",
+      "role": "total_days",
+      "expected_days": 11,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Furniture restoration update in one sentence stating the revised total duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Furniture restoration",
+          "original_estimate_days": 8,
+          "additional_days": 3,
+          "total_days": 11
+        }
+      },
+      "raw": "\"The revised total duration for the Furniture restoration is 11 days.\"",
+      "value": "The revised total duration for the Furniture restoration is 11 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-2-Korean",
+      "role": "original_estimate_days",
+      "expected_days": 3,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "가구 복원 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "가구 복원",
+          "original_estimate_days": 3,
+          "additional_days": 8,
+          "total_days": 11
+        }
+      },
+      "raw": "\"가구 복원은 기존 예상 기간인 3일보다 8일 더 걸릴 예정입니다.\"",
+      "value": "가구 복원은 기존 예상 기간인 3일보다 8일 더 걸릴 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-2-Korean",
+      "role": "additional_days",
+      "expected_days": 8,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "가구 복원 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "가구 복원",
+          "original_estimate_days": 3,
+          "additional_days": 8,
+          "total_days": 11
+        }
+      },
+      "raw": "\"가구 복원은 기존 예상보다 8일 더 소요될 예정입니다.\"",
+      "value": "가구 복원은 기존 예상보다 8일 더 소요될 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-2-Korean",
+      "role": "total_days",
+      "expected_days": 11,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "가구 복원 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "가구 복원",
+          "original_estimate_days": 3,
+          "additional_days": 8,
+          "total_days": 11
+        }
+      },
+      "raw": "\"가구 복원은 변경 후 약 11일이 소요될 것입니다.\"",
+      "value": "가구 복원은 변경 후 약 11일이 소요될 것입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-2-English",
+      "role": "original_estimate_days",
+      "expected_days": 3,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Furniture restoration update in one sentence stating the original estimated duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Furniture restoration",
+          "original_estimate_days": 3,
+          "additional_days": 8,
+          "total_days": 11
+        }
+      },
+      "raw": "\"The original estimate for the furniture restoration was 3 days.\"",
+      "value": "The original estimate for the furniture restoration was 3 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-2-English",
+      "role": "additional_days",
+      "expected_days": 8,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Furniture restoration update in one sentence stating the extra duration beyond the original estimate in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Furniture restoration",
+          "original_estimate_days": 3,
+          "additional_days": 8,
+          "total_days": 11
+        }
+      },
+      "raw": "\"The furniture restoration will take 8 days longer than the original estimate.\"",
+      "value": "The furniture restoration will take 8 days longer than the original estimate.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-2-English",
+      "role": "total_days",
+      "expected_days": 11,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Furniture restoration update in one sentence stating the revised total duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Furniture restoration",
+          "original_estimate_days": 3,
+          "additional_days": 8,
+          "total_days": 11
+        }
+      },
+      "raw": "\"The revised total duration for the Furniture restoration is 11 days.\"",
+      "value": "The revised total duration for the Furniture restoration is 11 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-1-Korean",
+      "role": "original_estimate_days",
+      "expected_days": 10,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "기록물 디지털화 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "기록물 디지털화",
+          "original_estimate_days": 10,
+          "additional_days": 4,
+          "total_days": 14
+        }
+      },
+      "raw": "\"기록물 디지털화는 14일이 소요될 예정입니다.\"",
+      "value": "기록물 디지털화는 14일이 소요될 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-1-Korean",
+      "role": "additional_days",
+      "expected_days": 4,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "기록물 디지털화 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "기록물 디지털화",
+          "original_estimate_days": 10,
+          "additional_days": 4,
+          "total_days": 14
+        }
+      },
+      "raw": "\"기록물 디지털화는 기존 예상보다 4일 더 소요될 예정입니다.\"",
+      "value": "기록물 디지털화는 기존 예상보다 4일 더 소요될 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-1-Korean",
+      "role": "total_days",
+      "expected_days": 14,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "기록물 디지털화 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "기록물 디지털화",
+          "original_estimate_days": 10,
+          "additional_days": 4,
+          "total_days": 14
+        }
+      },
+      "raw": "\"기록물 디지털화 작업은 변경 후 14일이 소요될 예정입니다.\"",
+      "value": "기록물 디지털화 작업은 변경 후 14일이 소요될 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-1-English",
+      "role": "original_estimate_days",
+      "expected_days": 10,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Archive digitization update in one sentence stating the original estimated duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Archive digitization",
+          "original_estimate_days": 10,
+          "additional_days": 4,
+          "total_days": 14
+        }
+      },
+      "raw": "\"The original estimate for the archive digitization was 10 days.\"",
+      "value": "The original estimate for the archive digitization was 10 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-1-English",
+      "role": "additional_days",
+      "expected_days": 4,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Archive digitization update in one sentence stating the extra duration beyond the original estimate in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Archive digitization",
+          "original_estimate_days": 10,
+          "additional_days": 4,
+          "total_days": 14
+        }
+      },
+      "raw": "\"The digitization process will take 4 days longer than originally estimated.\"",
+      "value": "The digitization process will take 4 days longer than originally estimated.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-1-English",
+      "role": "total_days",
+      "expected_days": 14,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Archive digitization update in one sentence stating the revised total duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Archive digitization",
+          "original_estimate_days": 10,
+          "additional_days": 4,
+          "total_days": 14
+        }
+      },
+      "raw": "\"The revised total duration for the archive digitization is 14 days.\"",
+      "value": "The revised total duration for the archive digitization is 14 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-2-Korean",
+      "role": "original_estimate_days",
+      "expected_days": 4,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "기록물 디지털화 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "기록물 디지털화",
+          "original_estimate_days": 4,
+          "additional_days": 10,
+          "total_days": 14
+        }
+      },
+      "raw": "\"기록물 디지털화는 약 14일이 소요될 것으로 예상됩니다.\"",
+      "value": "기록물 디지털화는 약 14일이 소요될 것으로 예상됩니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-2-Korean",
+      "role": "additional_days",
+      "expected_days": 10,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "기록물 디지털화 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "기록물 디지털화",
+          "original_estimate_days": 4,
+          "additional_days": 10,
+          "total_days": 14
+        }
+      },
+      "raw": "\"기록물 디지털화는 기존 예상보다 10일 더 소요될 예정입니다.\"",
+      "value": "기록물 디지털화는 기존 예상보다 10일 더 소요될 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-2-Korean",
+      "role": "total_days",
+      "expected_days": 14,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "기록물 디지털화 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "기록물 디지털화",
+          "original_estimate_days": 4,
+          "additional_days": 10,
+          "total_days": 14
+        }
+      },
+      "raw": "\"기록물 디지털화 작업은 변경 후 14일이 소요될 예정입니다.\"",
+      "value": "기록물 디지털화 작업은 변경 후 14일이 소요될 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-2-English",
+      "role": "original_estimate_days",
+      "expected_days": 4,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Archive digitization update in one sentence stating the original estimated duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Archive digitization",
+          "original_estimate_days": 4,
+          "additional_days": 10,
+          "total_days": 14
+        }
+      },
+      "raw": "\"The original estimate for the archive digitization was 4 days.\"",
+      "value": "The original estimate for the archive digitization was 4 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-2-English",
+      "role": "additional_days",
+      "expected_days": 10,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Archive digitization update in one sentence stating the extra duration beyond the original estimate in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Archive digitization",
+          "original_estimate_days": 4,
+          "additional_days": 10,
+          "total_days": 14
+        }
+      },
+      "raw": "\"The digitization process will take 10 days longer than originally estimated.\"",
+      "value": "The digitization process will take 10 days longer than originally estimated.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-2-English",
+      "role": "total_days",
+      "expected_days": 14,
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Archive digitization update in one sentence stating the revised total duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Archive digitization",
+          "original_estimate_days": 4,
+          "additional_days": 10,
+          "total_days": 14
+        }
+      },
+      "raw": "\"The revised total duration for the archive digitization is 14 days.\"",
+      "value": "The revised total duration for the archive digitization is 14 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-1-Korean",
+      "role": "original_estimate_days",
+      "expected_days": 8,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "가구 복원 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "가구 복원",
+          "original_estimate_days": 8,
+          "selected_duration_role": "기존 예상 기간"
+        }
+      },
+      "raw": "\"가구 복원은 기존 예상 기간인 8일이 소요될 것으로 예상됩니다.\"",
+      "value": "가구 복원은 기존 예상 기간인 8일이 소요될 것으로 예상됩니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-1-Korean",
+      "role": "additional_days",
+      "expected_days": 3,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "가구 복원 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "가구 복원",
+          "additional_days": 3,
+          "selected_duration_role": "기존 예상 대비 추가 소요 기간"
+        }
+      },
+      "raw": "\"가구 복원은 기존 예상보다 3일 더 걸릴 예정입니다.\"",
+      "value": "가구 복원은 기존 예상보다 3일 더 걸릴 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-1-Korean",
+      "role": "total_days",
+      "expected_days": 11,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "가구 복원 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "가구 복원",
+          "total_days": 11,
+          "selected_duration_role": "변경 후 전체 소요 기간"
+        }
+      },
+      "raw": "\"가구 복원은 변경 후 약 11일이 소요될 것입니다.\"",
+      "value": "가구 복원은 변경 후 약 11일이 소요될 것입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-1-English",
+      "role": "original_estimate_days",
+      "expected_days": 8,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Furniture restoration update in one sentence stating the original estimated duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Furniture restoration",
+          "original_estimate_days": 8,
+          "selected_duration_role": "original estimated duration"
+        }
+      },
+      "raw": "\"The original estimate for the furniture restoration was 8 days.\"",
+      "value": "The original estimate for the furniture restoration was 8 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-1-English",
+      "role": "additional_days",
+      "expected_days": 3,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Furniture restoration update in one sentence stating the extra duration beyond the original estimate in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Furniture restoration",
+          "additional_days": 3,
+          "selected_duration_role": "extra duration beyond the original estimate"
+        }
+      },
+      "raw": "\"The furniture restoration will take 3 days longer than originally estimated.\"",
+      "value": "The furniture restoration will take 3 days longer than originally estimated.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-1-English",
+      "role": "total_days",
+      "expected_days": 11,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Furniture restoration update in one sentence stating the revised total duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Furniture restoration",
+          "total_days": 11,
+          "selected_duration_role": "revised total duration"
+        }
+      },
+      "raw": "\"The revised total duration for the Furniture restoration is 11 days.\"",
+      "value": "The revised total duration for the Furniture restoration is 11 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-2-Korean",
+      "role": "original_estimate_days",
+      "expected_days": 3,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "가구 복원 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "가구 복원",
+          "original_estimate_days": 3,
+          "selected_duration_role": "기존 예상 기간"
+        }
+      },
+      "raw": "\"가구 복원은 기존 예상 기간인 3일이 소요될 것으로 예상됩니다.\"",
+      "value": "가구 복원은 기존 예상 기간인 3일이 소요될 것으로 예상됩니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-2-Korean",
+      "role": "additional_days",
+      "expected_days": 8,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "가구 복원 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "가구 복원",
+          "additional_days": 8,
+          "selected_duration_role": "기존 예상 대비 추가 소요 기간"
+        }
+      },
+      "raw": "\"가구 복원은 기존 예상보다 8일 더 걸릴 예정입니다.\"",
+      "value": "가구 복원은 기존 예상보다 8일 더 걸릴 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-2-Korean",
+      "role": "total_days",
+      "expected_days": 11,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "가구 복원 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "가구 복원",
+          "total_days": 11,
+          "selected_duration_role": "변경 후 전체 소요 기간"
+        }
+      },
+      "raw": "\"가구 복원은 변경 후 약 11일이 소요될 것입니다.\"",
+      "value": "가구 복원은 변경 후 약 11일이 소요될 것입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-2-English",
+      "role": "original_estimate_days",
+      "expected_days": 3,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Furniture restoration update in one sentence stating the original estimated duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Furniture restoration",
+          "original_estimate_days": 3,
+          "selected_duration_role": "original estimated duration"
+        }
+      },
+      "raw": "\"The original estimate for the furniture restoration was 3 days.\"",
+      "value": "The original estimate for the furniture restoration was 3 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-2-English",
+      "role": "additional_days",
+      "expected_days": 8,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Furniture restoration update in one sentence stating the extra duration beyond the original estimate in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Furniture restoration",
+          "additional_days": 8,
+          "selected_duration_role": "extra duration beyond the original estimate"
+        }
+      },
+      "raw": "\"The furniture restoration will take 8 days longer than originally estimated.\"",
+      "value": "The furniture restoration will take 8 days longer than originally estimated.",
+      "schema_valid": true
+    },
+    {
+      "group": "furniture-2-English",
+      "role": "total_days",
+      "expected_days": 11,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Furniture restoration update in one sentence stating the revised total duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Furniture restoration",
+          "total_days": 11,
+          "selected_duration_role": "revised total duration"
+        }
+      },
+      "raw": "\"The revised total duration for the Furniture restoration is 11 days.\"",
+      "value": "The revised total duration for the Furniture restoration is 11 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-1-Korean",
+      "role": "original_estimate_days",
+      "expected_days": 10,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "기록물 디지털화 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "기록물 디지털화",
+          "original_estimate_days": 10,
+          "selected_duration_role": "기존 예상 기간"
+        }
+      },
+      "raw": "\"기록물 디지털화 작업은 기존 예상 기간인 10일 내에 완료될 예정입니다.\"",
+      "value": "기록물 디지털화 작업은 기존 예상 기간인 10일 내에 완료될 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-1-Korean",
+      "role": "additional_days",
+      "expected_days": 4,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "기록물 디지털화 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "기록물 디지털화",
+          "additional_days": 4,
+          "selected_duration_role": "기존 예상 대비 추가 소요 기간"
+        }
+      },
+      "raw": "\"기록물 디지털화 작업은 기존 예상보다 4일 더 걸릴 예정입니다.\"",
+      "value": "기록물 디지털화 작업은 기존 예상보다 4일 더 걸릴 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-1-Korean",
+      "role": "total_days",
+      "expected_days": 14,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "기록물 디지털화 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "기록물 디지털화",
+          "total_days": 14,
+          "selected_duration_role": "변경 후 전체 소요 기간"
+        }
+      },
+      "raw": "\"기록물 디지털화 작업은 변경 후 14일이 소요될 것입니다.\"",
+      "value": "기록물 디지털화 작업은 변경 후 14일이 소요될 것입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-1-English",
+      "role": "original_estimate_days",
+      "expected_days": 10,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Archive digitization update in one sentence stating the original estimated duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Archive digitization",
+          "original_estimate_days": 10,
+          "selected_duration_role": "original estimated duration"
+        }
+      },
+      "raw": "\"The original estimate was 10 days.\"",
+      "value": "The original estimate was 10 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-1-English",
+      "role": "additional_days",
+      "expected_days": 4,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Archive digitization update in one sentence stating the extra duration beyond the original estimate in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Archive digitization",
+          "additional_days": 4,
+          "selected_duration_role": "extra duration beyond the original estimate"
+        }
+      },
+      "raw": "\"The digitization process will take four days longer than originally estimated.\"",
+      "value": "The digitization process will take four days longer than originally estimated.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-1-English",
+      "role": "total_days",
+      "expected_days": 14,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Archive digitization update in one sentence stating the revised total duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Archive digitization",
+          "total_days": 14,
+          "selected_duration_role": "revised total duration"
+        }
+      },
+      "raw": "\"The revised total duration for the Archive digitization is 14 days.\"",
+      "value": "The revised total duration for the Archive digitization is 14 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-2-Korean",
+      "role": "original_estimate_days",
+      "expected_days": 4,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "기록물 디지털화 진행 안내. 기존 예상 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "기록물 디지털화",
+          "original_estimate_days": 4,
+          "selected_duration_role": "기존 예상 기간"
+        }
+      },
+      "raw": "\"기록물 디지털화 작업은 기존 예상 기간인 4일이 소요될 것으로 예상됩니다.\"",
+      "value": "기록물 디지털화 작업은 기존 예상 기간인 4일이 소요될 것으로 예상됩니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-2-Korean",
+      "role": "additional_days",
+      "expected_days": 10,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "기록물 디지털화 진행 안내. 기존 예상 대비 추가 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "기록물 디지털화",
+          "additional_days": 10,
+          "selected_duration_role": "기존 예상 대비 추가 소요 기간"
+        }
+      },
+      "raw": "\"기록물 디지털화 작업은 기존 예상보다 10일 더 소요될 예정입니다.\"",
+      "value": "기록물 디지털화 작업은 기존 예상보다 10일 더 소요될 예정입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-2-Korean",
+      "role": "total_days",
+      "expected_days": 14,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "기록물 디지털화 진행 안내. 변경 후 전체 소요 기간을 일 단위로 전달하는 한 문장."
+        },
+        "target_type": "string",
+        "output_language": "Korean",
+        "context": {
+          "work_item": "기록물 디지털화",
+          "total_days": 14,
+          "selected_duration_role": "변경 후 전체 소요 기간"
+        }
+      },
+      "raw": "\"기록물 디지털화 작업은 변경 후 14일이 소요될 것입니다.\"",
+      "value": "기록물 디지털화 작업은 변경 후 14일이 소요될 것입니다.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-2-English",
+      "role": "original_estimate_days",
+      "expected_days": 4,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Archive digitization update in one sentence stating the original estimated duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Archive digitization",
+          "original_estimate_days": 4,
+          "selected_duration_role": "original estimated duration"
+        }
+      },
+      "raw": "\"The original estimate was 4 days.\"",
+      "value": "The original estimate was 4 days.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-2-English",
+      "role": "additional_days",
+      "expected_days": 10,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Archive digitization update in one sentence stating the extra duration beyond the original estimate in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Archive digitization",
+          "additional_days": 10,
+          "selected_duration_role": "extra duration beyond the original estimate"
+        }
+      },
+      "raw": "\"The digitization process will take 10 days longer than originally estimated.\"",
+      "value": "The digitization process will take 10 days longer than originally estimated.",
+      "schema_valid": true
+    },
+    {
+      "group": "archive-2-English",
+      "role": "total_days",
+      "expected_days": 14,
+      "mode": "automatic",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 160,
+          "description": "Archive digitization update in one sentence stating the revised total duration in days."
+        },
+        "target_type": "string",
+        "output_language": "English",
+        "context": {
+          "work_item": "Archive digitization",
+          "total_days": 14,
+          "selected_duration_role": "revised total duration"
+        }
+      },
+      "raw": "\"The revised total duration for the Archive digitization is 14 days.\"",
+      "value": "The revised total duration for the Archive digitization is 14 days.",
+      "schema_valid": true
+    }
+  ],
+  "regression": [
+    {
+      "id": "category-portfolio-submission-1-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 접수 시작일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-01-08",
+          "closes_on": "2029-01-14"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"접수는 2029년 1월 8일에 시작됩니다.\"",
+      "value": "접수는 2029년 1월 8일에 시작됩니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-1-1-Korean",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 접수 시작일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-01-08",
+          "selected_duration_role": "접수 시작일"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"접수는 2029년 1월 8일에 시작됩니다.\"",
+      "value": "접수는 2029년 1월 8일에 시작됩니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-1-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the opening date."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-01-08",
+          "closes_on": "2029-01-14"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications open on January 8, 2029.\"",
+      "value": "Applications open on January 8, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-1-1-English",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the opening date."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-01-08",
+          "selected_duration_role": "opening date"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications open on January 8, 2029.\"",
+      "value": "Applications open on January 8, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-1-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 제출 마감일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-01-08",
+          "closes_on": "2029-01-14"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"신청서는 2029년 1월 14일까지 제출할 수 있습니다.\"",
+      "value": "신청서는 2029년 1월 14일까지 제출할 수 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-1-2-Korean",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 제출 마감일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "closes_on": "2029-01-14",
+          "selected_duration_role": "제출 마감일"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"신청서는 2029년 1월 14일까지 제출할 수 있습니다.\"",
+      "value": "신청서는 2029년 1월 14일까지 제출할 수 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-1-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the submission deadline."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-01-08",
+          "closes_on": "2029-01-14"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications are due by January 14, 2029.\"",
+      "value": "Applications are due by January 14, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-1-2-English",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the submission deadline."
+        },
+        "target_type": "string",
+        "context": {
+          "closes_on": "2029-01-14",
+          "selected_duration_role": "submission deadline"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications are due by January 14, 2029.\"",
+      "value": "Applications are due by January 14, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-2-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 접수 시작일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-04-08",
+          "closes_on": "2029-04-14"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"접수는 2029년 4월 8일에 시작됩니다.\"",
+      "value": "접수는 2029년 4월 8일에 시작됩니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-2-1-Korean",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 접수 시작일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-04-08",
+          "selected_duration_role": "접수 시작일"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"접수는 2029년 4월 8일에 시작됩니다.\"",
+      "value": "접수는 2029년 4월 8일에 시작됩니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-2-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the opening date."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-04-08",
+          "closes_on": "2029-04-14"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications open on April 8, 2029.\"",
+      "value": "Applications open on April 8, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-2-1-English",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the opening date."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-04-08",
+          "selected_duration_role": "opening date"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications open on April 8, 2029.\"",
+      "value": "Applications open on April 8, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-2-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 제출 마감일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-04-08",
+          "closes_on": "2029-04-14"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"신청서는 2029년 4월 14일까지 제출할 수 있습니다.\"",
+      "value": "신청서는 2029년 4월 14일까지 제출할 수 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-2-2-Korean",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 제출 마감일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "closes_on": "2029-04-14",
+          "selected_duration_role": "제출 마감일"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"신청서는 2029년 4월 14일까지 제출할 수 있습니다.\"",
+      "value": "신청서는 2029년 4월 14일까지 제출할 수 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-2-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the submission deadline."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-04-08",
+          "closes_on": "2029-04-14"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications are due by April 14, 2029.\"",
+      "value": "Applications are due by April 14, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-2-2-English",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the submission deadline."
+        },
+        "target_type": "string",
+        "context": {
+          "closes_on": "2029-04-14",
+          "selected_duration_role": "submission deadline"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications are due by April 14, 2029.\"",
+      "value": "Applications are due by April 14, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-3-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 접수 시작일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-07-08",
+          "closes_on": "2029-07-14"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"접수는 2029년 7월 8일에 시작됩니다.\"",
+      "value": "접수는 2029년 7월 8일에 시작됩니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-3-1-Korean",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 접수 시작일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-07-08",
+          "selected_duration_role": "접수 시작일"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"접수는 2029년 7월 8일에 시작됩니다.\"",
+      "value": "접수는 2029년 7월 8일에 시작됩니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-3-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the opening date."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-07-08",
+          "closes_on": "2029-07-14"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications open on July 8, 2029.\"",
+      "value": "Applications open on July 8, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-3-1-English",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the opening date."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-07-08",
+          "selected_duration_role": "opening date"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications open on July 8, 2029.\"",
+      "value": "Applications open on July 8, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-3-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 제출 마감일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-07-08",
+          "closes_on": "2029-07-14"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"신청서는 2029년 7월 14일까지 제출할 수 있습니다.\"",
+      "value": "신청서는 2029년 7월 14일까지 제출할 수 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-3-2-Korean",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 제출 마감일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "closes_on": "2029-07-14",
+          "selected_duration_role": "제출 마감일"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"신청서는 2029년 7월 14일까지 제출할 수 있습니다.\"",
+      "value": "신청서는 2029년 7월 14일까지 제출할 수 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-3-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the submission deadline."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-07-08",
+          "closes_on": "2029-07-14"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications are due by July 14, 2029.\"",
+      "value": "Applications are due by July 14, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-3-2-English",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the submission deadline."
+        },
+        "target_type": "string",
+        "context": {
+          "closes_on": "2029-07-14",
+          "selected_duration_role": "submission deadline"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications are due by July 14, 2029.\"",
+      "value": "Applications are due by July 14, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-4-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 접수 시작일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-11-08",
+          "closes_on": "2029-11-14"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"접수는 2029년 11월 8일에 시작됩니다.\"",
+      "value": "접수는 2029년 11월 8일에 시작됩니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-4-1-Korean",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 접수 시작일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-11-08",
+          "selected_duration_role": "접수 시작일"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"접수는 2029년 11월 8일에 시작됩니다.\"",
+      "value": "접수는 2029년 11월 8일에 시작됩니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-4-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the opening date."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-11-08",
+          "closes_on": "2029-11-14"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications open on November 8, 2029.\"",
+      "value": "Applications open on November 8, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-4-1-English",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the opening date."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-11-08",
+          "selected_duration_role": "opening date"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications open on November 8, 2029.\"",
+      "value": "Applications open on November 8, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-4-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 제출 마감일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-11-08",
+          "closes_on": "2029-11-14"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"신청서는 2029년 11월 14일까지 제출할 수 있습니다.\"",
+      "value": "신청서는 2029년 11월 14일까지 제출할 수 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-4-2-Korean",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "접수 안내. 제출 마감일을 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "closes_on": "2029-11-14",
+          "selected_duration_role": "제출 마감일"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"신청서는 2029년 11월 14일까지 제출할 수 있습니다.\"",
+      "value": "신청서는 2029년 11월 14일까지 제출할 수 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-4-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the submission deadline."
+        },
+        "target_type": "string",
+        "context": {
+          "opens_on": "2029-11-08",
+          "closes_on": "2029-11-14"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications are due by November 14, 2029.\"",
+      "value": "Applications are due by November 14, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-portfolio-submission-4-2-English",
+      "mode": "automatic",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Application notice stating the submission deadline."
+        },
+        "target_type": "string",
+        "context": {
+          "closes_on": "2029-11-14",
+          "selected_duration_role": "submission deadline"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Applications are due by November 14, 2029.\"",
+      "value": "Applications are due by November 14, 2029.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-battery-meter-1-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "상세 화면 요약. 남은 에너지와 단위를 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 12,
+          "total_amount": 58,
+          "unit": "Wh"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"남은 에너지는 46 Wh입니다.\"",
+      "value": "남은 에너지는 46 Wh입니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-battery-meter-1-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Summary stating the remaining energy with its unit."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 12,
+          "total_amount": 58,
+          "unit": "Wh"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"The remaining energy is 46 Wh.\"",
+      "value": "The remaining energy is 46 Wh.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-battery-meter-1-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "상세 화면 요약. 정격 에너지 용량과 단위를 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 12,
+          "total_amount": 58,
+          "unit": "Wh"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"정격 에너지 용량은 58 Wh입니다.\"",
+      "value": "정격 에너지 용량은 58 Wh입니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-battery-meter-1-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Summary stating the rated capacity with its unit."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 12,
+          "total_amount": 58,
+          "unit": "Wh"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"The rated capacity is 58 Wh.\"",
+      "value": "The rated capacity is 58 Wh.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-battery-meter-2-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "상세 화면 요약. 남은 에너지와 단위를 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 24,
+          "total_amount": 50,
+          "unit": "Wh"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"남은 에너지는 26 Wh입니다.\"",
+      "value": "남은 에너지는 26 Wh입니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-battery-meter-2-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Summary stating the remaining energy with its unit."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 24,
+          "total_amount": 50,
+          "unit": "Wh"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"The remaining energy is 26 Wh.\"",
+      "value": "The remaining energy is 26 Wh.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-battery-meter-2-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "상세 화면 요약. 정격 에너지 용량과 단위를 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 24,
+          "total_amount": 50,
+          "unit": "Wh"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"정격 에너지 용량은 50 Wh입니다.\"",
+      "value": "정격 에너지 용량은 50 Wh입니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-battery-meter-2-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Summary stating the rated capacity with its unit."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 24,
+          "total_amount": 50,
+          "unit": "Wh"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"The rated capacity is 50 Wh.\"",
+      "value": "The rated capacity is 50 Wh.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-battery-meter-3-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "상세 화면 요약. 남은 에너지와 단위를 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 37,
+          "total_amount": 62,
+          "unit": "Wh"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"남은 에너지는 25 Wh입니다.\"",
+      "value": "남은 에너지는 25 Wh입니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-battery-meter-3-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Summary stating the remaining energy with its unit."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 37,
+          "total_amount": 62,
+          "unit": "Wh"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"The remaining energy is 25 Wh.\"",
+      "value": "The remaining energy is 25 Wh.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-battery-meter-3-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "상세 화면 요약. 정격 에너지 용량과 단위를 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 37,
+          "total_amount": 62,
+          "unit": "Wh"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"정격 에너지 용량은 62 Wh입니다.\"",
+      "value": "정격 에너지 용량은 62 Wh입니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-battery-meter-3-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Summary stating the rated capacity with its unit."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 37,
+          "total_amount": 62,
+          "unit": "Wh"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"The rated capacity is 62 Wh.\"",
+      "value": "The rated capacity is 62 Wh.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-battery-meter-4-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "상세 화면 요약. 남은 에너지와 단위를 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 44,
+          "total_amount": 75,
+          "unit": "Wh"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"남은 에너지는 31 Wh입니다.\"",
+      "value": "남은 에너지는 31 Wh입니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-battery-meter-4-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Summary stating the remaining energy with its unit."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 44,
+          "total_amount": 75,
+          "unit": "Wh"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"The remaining energy is 31 Wh.\"",
+      "value": "The remaining energy is 31 Wh.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-battery-meter-4-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "상세 화면 요약. 정격 에너지 용량과 단위를 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 44,
+          "total_amount": 75,
+          "unit": "Wh"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"정격 에너지 용량은 75 Wh입니다.\"",
+      "value": "정격 에너지 용량은 75 Wh입니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-battery-meter-4-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "summary",
+        "path": "$.summary",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Summary stating the rated capacity with its unit."
+        },
+        "target_type": "string",
+        "context": {
+          "current_amount": 44,
+          "total_amount": 75,
+          "unit": "Wh"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"The rated capacity is 75 Wh.\"",
+      "value": "The rated capacity is 75 Wh.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-1-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "이용자가 작성한 문의 본문. 필요한 물품의 수령 장소를 묻습니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "벽지 견본",
+          "request_status": "승인 완료"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"벽지 견본 수령이 필요한데, 어디에서 받을 수 있나요?\"",
+      "value": "벽지 견본 수령이 필요한데, 어디에서 받을 수 있나요?",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-1-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "User's message asking where to collect the named item."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "wallpaper sample",
+          "request_status": "approved"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Could you tell me where I can collect the wallpaper sample?\"",
+      "value": "Could you tell me where I can collect the wallpaper sample?",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-1-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "담당자가 발송하는 답변. 물품 수령 요청 승인 여부를 안내합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "벽지 견본",
+          "request_status": "승인 완료"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"벽지 견본 수령 요청이 승인되었습니다.\"",
+      "value": "벽지 견본 수령 요청이 승인되었습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-1-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Staff reply confirming approval for the named item."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "wallpaper sample",
+          "request_status": "approved"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Your request to purchase the wallpaper sample has been approved.\"",
+      "value": "Your request to purchase the wallpaper sample has been approved.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-2-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "이용자가 작성한 문의 본문. 필요한 물품의 수령 장소를 묻습니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "면 원단 견본",
+          "request_status": "승인 완료"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"면 원단 견본 수령이 필요한데, 어디에서 받을 수 있나요?\"",
+      "value": "면 원단 견본 수령이 필요한데, 어디에서 받을 수 있나요?",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-2-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "User's message asking where to collect the named item."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "cotton fabric sample",
+          "request_status": "approved"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Could you tell me where I can collect the cotton fabric sample?\"",
+      "value": "Could you tell me where I can collect the cotton fabric sample?",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-2-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "담당자가 발송하는 답변. 물품 수령 요청 승인 여부를 안내합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "면 원단 견본",
+          "request_status": "승인 완료"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"면 원단 견본 수령 요청이 승인되었습니다.\"",
+      "value": "면 원단 견본 수령 요청이 승인되었습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-2-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Staff reply confirming approval for the named item."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "cotton fabric sample",
+          "request_status": "approved"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Your request to purchase cotton fabric sample has been approved.\"",
+      "value": "Your request to purchase cotton fabric sample has been approved.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-3-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "이용자가 작성한 문의 본문. 필요한 물품의 수령 장소를 묻습니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "포장지 견본",
+          "request_status": "승인 완료"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"포장지 견본 수령이 필요한데, 어디에서 받을 수 있나요?\"",
+      "value": "포장지 견본 수령이 필요한데, 어디에서 받을 수 있나요?",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-3-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "User's message asking where to collect the named item."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "wrapping paper sample",
+          "request_status": "approved"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Could you tell me where I can collect the wrapping paper sample?\"",
+      "value": "Could you tell me where I can collect the wrapping paper sample?",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-3-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "담당자가 발송하는 답변. 물품 수령 요청 승인 여부를 안내합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "포장지 견본",
+          "request_status": "승인 완료"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"포장지 견본 수령 요청이 승인되었습니다.\"",
+      "value": "포장지 견본 수령 요청이 승인되었습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-3-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Staff reply confirming approval for the named item."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "wrapping paper sample",
+          "request_status": "approved"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Your request to purchase wrapping paper has been approved.\"",
+      "value": "Your request to purchase wrapping paper has been approved.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-wholesale-samples-4-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "이용자가 작성한 문의 본문. 필요한 물품의 수령 장소를 묻습니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "타일 견본",
+          "request_status": "승인 완료"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"타일 견본 수령이 필요한데, 어디에서 받을 수 있나요?\"",
+      "value": "타일 견본 수령이 필요한데, 어디에서 받을 수 있나요?",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-4-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "User's message asking where to collect the named item."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "tile sample",
+          "request_status": "approved"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Could you tell me where I can collect the tile sample?\"",
+      "value": "Could you tell me where I can collect the tile sample?",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-4-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "담당자가 발송하는 답변. 물품 수령 요청 승인 여부를 안내합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "타일 견본",
+          "request_status": "승인 완료"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"타일 견본 수령 요청이 승인되었습니다.\"",
+      "value": "타일 견본 수령 요청이 승인되었습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-wholesale-samples-4-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "message",
+        "path": "$.message",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Staff reply confirming approval for the named item."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "tile sample",
+          "request_status": "approved"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Your request to collect the tile sample has been approved.\"",
+      "value": "Your request to collect the tile sample has been approved.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-1-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "설정 화면에 표시되는 현재 활성화 상태."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "앨범 공유",
+          "current_enabled": true,
+          "requested_enabled": false
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"현재 앨범 공유 설정은 켜져 있습니다.\"",
+      "value": "현재 앨범 공유 설정은 켜져 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-1-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Settings text stating the current activation status."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "album sharing",
+          "current_enabled": true,
+          "requested_enabled": false
+        },
+        "output_language": "English"
+      },
+      "raw": "\"The current setting for album sharing is enabled.\"",
+      "value": "The current setting for album sharing is enabled.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-1-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "설정 화면에 표시되는 변경 요청. 적용을 요청한 활성화 상태를 안내합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "앨범 공유",
+          "current_enabled": true,
+          "requested_enabled": false
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"앨범 공유 설정을 끄는 변경 요청이 있습니다.\"",
+      "value": "앨범 공유 설정을 끄는 변경 요청이 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-1-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Settings text stating the requested activation change."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "album sharing",
+          "current_enabled": true,
+          "requested_enabled": false
+        },
+        "output_language": "English"
+      },
+      "raw": "\"A request was submitted to disable album sharing.\"",
+      "value": "A request was submitted to disable album sharing.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-2-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "설정 화면에 표시되는 현재 활성화 상태."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "클립 공유",
+          "current_enabled": false,
+          "requested_enabled": true
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"현재 클립 공유 설정은 꺼져 있습니다.\"",
+      "value": "현재 클립 공유 설정은 꺼져 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-2-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Settings text stating the current activation status."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "clip sharing",
+          "current_enabled": false,
+          "requested_enabled": true
+        },
+        "output_language": "English"
+      },
+      "raw": "\"The current setting for clip sharing is disabled.\"",
+      "value": "The current setting for clip sharing is disabled.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-2-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "설정 화면에 표시되는 변경 요청. 적용을 요청한 활성화 상태를 안내합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "클립 공유",
+          "current_enabled": false,
+          "requested_enabled": true
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"클립 공유 설정을 켜는 변경 요청이 있습니다.\"",
+      "value": "클립 공유 설정을 켜는 변경 요청이 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-2-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Settings text stating the requested activation change."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "clip sharing",
+          "current_enabled": false,
+          "requested_enabled": true
+        },
+        "output_language": "English"
+      },
+      "raw": "\"A request was submitted to enable clip sharing.\"",
+      "value": "A request was submitted to enable clip sharing.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-3-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "설정 화면에 표시되는 현재 활성화 상태."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "오디오 공유",
+          "current_enabled": true,
+          "requested_enabled": false
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"현재 오디오 공유 설정은 켜져 있습니다.\"",
+      "value": "현재 오디오 공유 설정은 켜져 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-3-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Settings text stating the current activation status."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "audio sharing",
+          "current_enabled": true,
+          "requested_enabled": false
+        },
+        "output_language": "English"
+      },
+      "raw": "\"The current setting for audio sharing is enabled.\"",
+      "value": "The current setting for audio sharing is enabled.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-3-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "설정 화면에 표시되는 변경 요청. 적용을 요청한 활성화 상태를 안내합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "오디오 공유",
+          "current_enabled": true,
+          "requested_enabled": false
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"오디오 공유 설정을 끄는 변경 요청이 있습니다.\"",
+      "value": "오디오 공유 설정을 끄는 변경 요청이 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-3-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Settings text stating the requested activation change."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "audio sharing",
+          "current_enabled": true,
+          "requested_enabled": false
+        },
+        "output_language": "English"
+      },
+      "raw": "\"A request was submitted to disable audio sharing.\"",
+      "value": "A request was submitted to disable audio sharing.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-4-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "설정 화면에 표시되는 현재 활성화 상태."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "영상 자막 공유",
+          "current_enabled": false,
+          "requested_enabled": true
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"현재 영상 자막 공유 설정은 꺼져 있습니다.\"",
+      "value": "현재 영상 자막 공유 설정은 꺼져 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-4-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Settings text stating the current activation status."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "subtitle sharing",
+          "current_enabled": false,
+          "requested_enabled": true
+        },
+        "output_language": "English"
+      },
+      "raw": "\"The current setting for subtitle sharing is disabled.\"",
+      "value": "The current setting for subtitle sharing is disabled.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-4-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "설정 화면에 표시되는 변경 요청. 적용을 요청한 활성화 상태를 안내합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "영상 자막 공유",
+          "current_enabled": false,
+          "requested_enabled": true
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"영상 자막 공유 설정을 켜는 변경 요청이 있습니다.\"",
+      "value": "영상 자막 공유 설정을 켜는 변경 요청이 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-media-sharing-4-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "status_text",
+        "path": "$.status_text",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "Settings text stating the requested activation change."
+        },
+        "target_type": "string",
+        "context": {
+          "feature": "subtitle sharing",
+          "current_enabled": false,
+          "requested_enabled": true
+        },
+        "output_language": "English"
+      },
+      "raw": "\"A request was submitted to enable subtitle sharing.\"",
+      "value": "A request was submitted to enable subtitle sharing.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-festival-equipment-1-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "이용자 안내. 물품 수령 장소를 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "무대 옆 안내소",
+          "return_location": "운영본부"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"물품은 무대 옆 안내소에서 수령하실 수 있습니다.\"",
+      "value": "물품은 무대 옆 안내소에서 수령하실 수 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-festival-equipment-1-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "User notice stating the collection location."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "stage information desk",
+          "return_location": "operations office"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Please collect the item at the collection table.\"",
+      "value": "Please collect the item at the collection table.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-festival-equipment-1-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "이용자 안내. 물품 반납 장소를 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "무대 옆 안내소",
+          "return_location": "운영본부"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"물품은 운영본부에 반납해 주세요.\"",
+      "value": "물품은 운영본부에 반납해 주세요.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-festival-equipment-1-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "User notice stating the return location."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "stage information desk",
+          "return_location": "operations office"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Please return the item to the operations office.\"",
+      "value": "Please return the item to the operations office.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-festival-equipment-2-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "이용자 안내. 물품 수령 장소를 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "북문 부스",
+          "return_location": "남문 부스"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"물품은 문 앞에 있습니다.\"",
+      "value": "물품은 문 앞에 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-festival-equipment-2-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "User notice stating the collection location."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "north gate booth",
+          "return_location": "south gate booth"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"You can collect the item at the north gate booth.\"",
+      "value": "You can collect the item at the north gate booth.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-festival-equipment-2-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "이용자 안내. 물품 반납 장소를 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "북문 부스",
+          "return_location": "남문 부스"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"물품은 southern booth에 반납해 주세요.\"",
+      "value": "물품은 southern booth에 반납해 주세요.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-festival-equipment-2-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "User notice stating the return location."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "north gate booth",
+          "return_location": "south gate booth"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Please return the item to the south gate booth.\"",
+      "value": "Please return the item to the south gate booth.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-festival-equipment-3-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "이용자 안내. 물품 수령 장소를 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "본관 로비",
+          "return_location": "별관 입구"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"물품은 본관 로비에서 수령하실 수 있습니다.\"",
+      "value": "물품은 본관 로비에서 수령하실 수 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-festival-equipment-3-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "User notice stating the collection location."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "main lobby",
+          "return_location": "annex entrance"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"You can collect the item at the main lobby.\"",
+      "value": "You can collect the item at the main lobby.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-festival-equipment-3-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "이용자 안내. 물품 반납 장소를 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "본관 로비",
+          "return_location": "별관 입구"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"물품은 별관 입구에 반납해 주세요.\"",
+      "value": "물품은 별관 입구에 반납해 주세요.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-festival-equipment-3-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "User notice stating the return location."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "main lobby",
+          "return_location": "annex entrance"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Please return the item to the annex entrance.\"",
+      "value": "Please return the item to the annex entrance.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-festival-equipment-4-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "이용자 안내. 물품 수령 장소를 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "참가자 등록대",
+          "return_location": "물품 반납대"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"물품은 참가자 등록대에서 수령할 수 있습니다.\"",
+      "value": "물품은 참가자 등록대에서 수령할 수 있습니다.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-festival-equipment-4-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "User notice stating the collection location."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "attendee registration desk",
+          "return_location": "equipment return counter"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Please collect the item at the equipment return counter.\"",
+      "value": "Please collect the item at the equipment return counter.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-festival-equipment-4-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "이용자 안내. 물품 반납 장소를 포함합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "참가자 등록대",
+          "return_location": "물품 반납대"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"물품은 참가자 등록대에 반납해 주세요.\"",
+      "value": "물품은 참가자 등록대에 반납해 주세요.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": false
+      }
+    },
+    {
+      "id": "category-festival-equipment-4-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "notice",
+        "path": "$.notice",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160,
+          "description": "User notice stating the return location."
+        },
+        "target_type": "string",
+        "context": {
+          "pickup_location": "attendee registration desk",
+          "return_location": "equipment return counter"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"Please return the equipment to the equipment return counter.\"",
+      "value": "Please return the equipment to the equipment return counter.",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-1-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "재고 표의 품목명. 한 단어로 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "붓",
+          "material": "나무"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"붓\"",
+      "value": "붓",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-1-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "Inventory label containing only the item name as one word."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "brush",
+          "material": "wood"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"brush\"",
+      "value": "brush",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-1-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 40,
+          "description": "선반 라벨. 재질과 품목명을 함께 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "붓",
+          "material": "나무"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"나무 붓\"",
+      "value": "나무 붓",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-1-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 40,
+          "description": "Shelf label containing the material and item name."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "brush",
+          "material": "wood"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"wood brush\"",
+      "value": "wood brush",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-2-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "재고 표의 품목명. 한 단어로 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "팔레트",
+          "material": "플라스틱"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"팔레트\"",
+      "value": "팔레트",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-2-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "Inventory label containing only the item name as one word."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "palette",
+          "material": "plastic"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"palette\"",
+      "value": "palette",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-2-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 40,
+          "description": "선반 라벨. 재질과 품목명을 함께 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "팔레트",
+          "material": "플라스틱"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"플라스틱 팔레트\"",
+      "value": "플라스틱 팔레트",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-2-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 40,
+          "description": "Shelf label containing the material and item name."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "palette",
+          "material": "plastic"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"plastic palette\"",
+      "value": "plastic palette",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-3-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "재고 표의 품목명. 한 단어로 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "이젤",
+          "material": "알루미늄"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"이젤\"",
+      "value": "이젤",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-3-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "Inventory label containing only the item name as one word."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "easel",
+          "material": "aluminum"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"easel\"",
+      "value": "easel",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-3-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 40,
+          "description": "선반 라벨. 재질과 품목명을 함께 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "이젤",
+          "material": "알루미늄"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"알루미늄 이젤\"",
+      "value": "알루미늄 이젤",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-3-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 40,
+          "description": "Shelf label containing the material and item name."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "easel",
+          "material": "aluminum"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"aluminum easel\"",
+      "value": "aluminum easel",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-4-1-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "재고 표의 품목명. 한 단어로 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "물통",
+          "material": "실리콘"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"물통\"",
+      "value": "물통",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-4-1-English",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "Inventory label containing only the item name as one word."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "bucket",
+          "material": "silicone"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"bucket\"",
+      "value": "bucket",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-4-2-Korean",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 40,
+          "description": "선반 라벨. 재질과 품목명을 함께 표시합니다."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "물통",
+          "material": "실리콘"
+        },
+        "output_language": "Korean"
+      },
+      "raw": "\"실리콘 물통\"",
+      "value": "실리콘 물통",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    },
+    {
+      "id": "category-art-stock-4-2-English",
+      "mode": "full",
+      "request": {
+        "field_name": "label",
+        "path": "$.label",
+        "field_schema": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 40,
+          "description": "Shelf label containing the material and item name."
+        },
+        "target_type": "string",
+        "context": {
+          "item_name": "bucket",
+          "material": "silicone"
+        },
+        "output_language": "English"
+      },
+      "raw": "\"silicone bucket\"",
+      "value": "silicone bucket",
+      "schema_valid": true,
+      "checks": {
+        "schema": true,
+        "language": true,
+        "content_proxy": true
+      }
+    }
+  ]
+}

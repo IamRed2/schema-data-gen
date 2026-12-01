@@ -1,0 +1,142 @@
+[
+  {
+    "domain": "portfolio-upload",
+    "split": "test",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "포트폴리오 접수 일정",
+        "description": "작품 검토 시작과 파일 업로드 마감이 있는 일정.",
+        "facts": {
+          "item": "봄학기 포트폴리오",
+          "review_start": "2027-05-04 14:10",
+          "upload_deadline": "2027-05-03 17:35"
+        },
+        "field_descriptions": {
+          "subject": "포트폴리오명과 업로드 마감을 나타내는 제목.",
+          "message": "업로드 마감일과 시각을 표시하는 문장."
+        },
+        "subject": "봄학기 포트폴리오 업로드 마감",
+        "message": "봄학기 포트폴리오는 2027년 5월 3일 오후 5시 35분까지 업로드할 수 있습니다."
+      },
+      {
+        "language": "Korean",
+        "title": "포트폴리오 접수 일정",
+        "description": "작품 검토 시작과 파일 업로드 마감이 있는 일정.",
+        "facts": {
+          "item": "봄학기 포트폴리오",
+          "review_start": "2027-05-04 14:10",
+          "upload_deadline": "2027-05-03 17:35"
+        },
+        "field_descriptions": {
+          "subject": "포트폴리오명과 검토 개시를 나타내는 제목.",
+          "message": "검토가 시작되는 날짜와 시각을 표시하는 문장."
+        },
+        "subject": "봄학기 포트폴리오 검토 시작",
+        "message": "봄학기 포트폴리오 검토는 2027년 5월 4일 오후 2시 10분에 시작됩니다."
+      },
+      {
+        "language": "English",
+        "title": "Portfolio submission schedule",
+        "description": "Contains the review start and the upload deadline.",
+        "facts": {
+          "item": "Spring portfolio",
+          "review_start": "2027-05-04 14:10",
+          "upload_deadline": "2027-05-03 17:35"
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the portfolio and upload cutoff.",
+          "message": "Give the upload cutoff date and time."
+        },
+        "subject": "Spring portfolio upload deadline",
+        "message": "Upload the spring portfolio by 5:35 p.m. on May 3, 2027."
+      },
+      {
+        "language": "English",
+        "title": "Portfolio submission schedule",
+        "description": "Contains the review start and the upload deadline.",
+        "facts": {
+          "item": "Spring portfolio",
+          "review_start": "2027-05-04 14:10",
+          "upload_deadline": "2027-05-03 17:35"
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the portfolio and review start.",
+          "message": "Give the date and time when review begins."
+        },
+        "subject": "Spring portfolio review start",
+        "message": "Review of the spring portfolio begins at 2:10 p.m. on May 4, 2027."
+      }
+    ]
+  },
+  {
+    "domain": "archive-digitization",
+    "split": "test",
+    "examples": [
+      {
+        "language": "Korean",
+        "title": "자료 디지털화 일정",
+        "description": "작업의 변경 후 소요 일수와 검수 기간을 기록한다.",
+        "facts": {
+          "item": "회의록 디지털화",
+          "revised_days": 12,
+          "check_days": 3
+        },
+        "field_descriptions": {
+          "subject": "작업명과 변경 후 전체 작업 기간을 나타내는 제목.",
+          "message": "자료명과 변경 후 전체 작업 기간만 표시하는 문장."
+        },
+        "subject": "회의록 디지털화 변경 후 전체 기간",
+        "message": "회의록 디지털화는 변경된 일정에 따라 총 12일이 걸립니다."
+      },
+      {
+        "language": "Korean",
+        "title": "자료 디지털화 일정",
+        "description": "작업의 변경 후 소요 일수와 검수 기간을 기록한다.",
+        "facts": {
+          "item": "회의록 디지털화",
+          "revised_days": 12,
+          "check_days": 3
+        },
+        "field_descriptions": {
+          "subject": "작업명과 검수 기간을 나타내는 제목.",
+          "message": "자료명과 검수에 필요한 기간을 표시하는 문장."
+        },
+        "subject": "회의록 디지털화 검수 기간",
+        "message": "디지털화한 회의록을 검수하는 데 3일이 걸립니다."
+      },
+      {
+        "language": "English",
+        "title": "Archive digitization schedule",
+        "description": "Records the revised job duration and time for quality checks.",
+        "facts": {
+          "item": "Meeting minutes digitization",
+          "revised_days": 12,
+          "check_days": 3
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the job and revised total duration.",
+          "message": "Report only the revised total duration for the digitization job."
+        },
+        "subject": "Meeting minutes digitization revised duration",
+        "message": "Digitizing the meeting minutes will take 12 days in total under the revised schedule."
+      },
+      {
+        "language": "English",
+        "title": "Archive digitization schedule",
+        "description": "Records the revised job duration and time for quality checks.",
+        "facts": {
+          "item": "Meeting minutes digitization",
+          "revised_days": 12,
+          "check_days": 3
+        },
+        "field_descriptions": {
+          "subject": "Heading naming the job and quality check duration.",
+          "message": "State the time needed to check the digitized material."
+        },
+        "subject": "Meeting minutes digitization review duration",
+        "message": "Checking the digitized meeting minutes takes 3 days."
+      }
+    ]
+  }
+]
