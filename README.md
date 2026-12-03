@@ -2,6 +2,8 @@
 
 현재 버전은 **0.1.0**입니다.
 
+이 프로젝트는 개발, 문서 작성, 생성 결과 검증에 OpenAI Codex를 활용했습니다.
+
 ## 라이선스
 
 이 저장소의 코드는 [Apache License 2.0](LICENSE)을 따릅니다. 배포한 LoRA 어댑터와 Google의 Gemma 기본 모델에도 Apache-2.0이 적용됩니다. [LoRA 모델 카드](https://huggingface.co/amugerna/schema-data-gen-gemma4-e2b/tree/v0.1.0) · [Gemma 모델 카드](https://huggingface.co/google/gemma-4-E2B-it-qat-q4_0-gguf)
