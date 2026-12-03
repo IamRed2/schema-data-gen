@@ -120,7 +120,8 @@ def main():
     parser.add_argument("--seed", type=int, default=42, help="Seed for Python and local model sampling (default: 42)")
     parser.add_argument("--mode", choices=("auto", "record", "field"), default="auto",
                         help="Python builds structures and parses model values; record is a legacy comparison mode")
-    parser.add_argument("--language", choices=("ko", "en"), required=True)
+    parser.add_argument("--language", choices=("ko", "en"),
+                        help="Output language (default: en for *.en.schema.json or *.en.json, otherwise ko)")
     parser.add_argument("--scenario", help="Shared natural-language situation for value generation")
     parser.add_argument("--shared-facts", action="store_true", help="Generate related text fields together using structured sibling values and the scenario")
     parser.add_argument("--reference-date", type=date.fromisoformat, help="Date sampling reference (YYYY-MM-DD; default: today)")
@@ -131,10 +132,18 @@ def main():
     parser.add_argument("--device", choices=("auto", "cpu", "gpu", "npu"), default="auto")
     parser.add_argument("--ov-model", type=Path, help="OpenVINO GenAI model directory for NPU/GPU generation")
     parser.add_argument("--server-runner", type=Path, help="Local llama-server executable to reuse GGUF between fields")
-    runner_name = "llama-completion.exe" if os.name == "nt" else "llama-completion"
-    parser.add_argument("--runner", type=Path, default=APP_DIR / "runtime" / "llama.cpp" / runner_name,
+    suffix = ".exe" if os.name == "nt" else ""
+    runtime = APP_DIR / "runtime" / "llama.cpp"
+    parser.add_argument("--runner", type=Path,
                         help="llama.cpp executable")
     args = parser.parse_args()
+    if args.language is None:
+        args.language = "en" if args.schema.name.lower().endswith((".en.schema.json", ".en.json")) else "ko"
+    default_server = runtime / f"llama-server{suffix}"
+    if (args.server_runner is None and args.runner is None and args.ov_model is None
+            and args.mode != "record" and args.device != "npu" and default_server.is_file()):
+        args.server_runner = default_server
+    runner = args.runner or runtime / f"llama-completion{suffix}"
     if args.count < 1:
         parser.error("--count must be greater than zero")
     if args.mode == "record" and (args.scenario is not None or args.reference_date is not None):
@@ -153,7 +162,7 @@ def main():
             raise ValueError("Only JSON Schema Draft 2020-12 is supported.")
         Draft202012Validator.check_schema(schema)
         model = args.model.resolve()
-        runner = args.runner.resolve()
+        runner = runner.resolve()
         adapter = args.adapter.resolve() if args.adapter is not None else None
         if args.server_runner is not None:
             if args.ov_model is not None or args.mode == "record" or args.device == "npu":

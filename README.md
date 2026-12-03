@@ -1,6 +1,6 @@
 # JSON Schema 기반 합성 데이터 생성기
 
-현재 버전은 **0.1.0**입니다.
+현재 버전은 **0.1.1**입니다.
 
 이 프로젝트의 대부분의 작업은 OpenAI Codex를 활용해 진행했습니다. 여기에는 코드 개발, 문서 작성, 생성 결과 검증이 포함됩니다.
 
@@ -24,17 +24,21 @@ Python 3.10 이상이 필요합니다. Windows에서는 [llama.cpp 릴리스](ht
 
 ```powershell
 py -m pip install -r requirements.txt
-py generate.py examples/support.ko.schema.json --server-runner runtime/llama.cpp/llama-server.exe --out outputs/support.ko.json --count 2 --language ko
-py generate.py examples/support.en.schema.json --server-runner runtime/llama.cpp/llama-server.exe --count 2 --language en
+py generate.py examples/support.ko.schema.json
+py generate.py examples/support.en.schema.json
 ```
 
 Windows에서는 배치 파일에도 같은 인수를 넘길 수 있습니다. 상대 경로는 명령을 실행한 폴더를 기준으로 해석합니다.
 
 ```powershell
-.\generate.bat examples/support.ko.schema.json --server-runner runtime/llama.cpp/llama-server.exe --language ko --count 2 --out outputs/support.ko.json
+.\generate.bat examples/support.ko.schema.json
 ```
 
-명령 형식은 `py generate.py <스키마 파일> [--out <출력 위치>] --language ko|en [--count <건수>]`입니다. `--out`에 파일 경로를 지정하면 해당 파일에 저장하고, 생략하면 표준 출력으로 보냅니다. 기존 파일을 지정하면 생성이 완료된 뒤 덮어씁니다.
+필수 인수는 스키마 파일 경로 하나입니다. 파일명이 `.en.schema.json` 또는 `.en.json`으로 끝나면 영어를, 그 외에는 한국어를 기본으로 사용합니다. `--language`로 바꿀 수 있습니다. `--out`을 생략하면 표준 출력으로 보냅니다.
+
+최소 실행 구성은 `generate.py`, `schema_generator/`, `requirements.txt`, 사용할 스키마 파일입니다. 모델 호출이 필요한 스키마에는 `models/model.gguf`와 `runtime/llama.cpp/llama-server.exe` 및 해당 런타임 DLL을 준비합니다. Linux 실행 파일은 `llama-server`입니다. `generate.bat`은 Windows 단축 명령을 쓸 때만 필요합니다.
+
+GGUF는 모델 가중치 파일입니다. 자연어 생성에는 이를 읽고 실행하는 런타임이 필요합니다. 이 프로젝트는 GGUF 실행에 llama.cpp를 사용합니다. Python 규칙으로 모든 값을 만들 수 있는 스키마는 모델과 llama.cpp 없이 실행됩니다.
 
 `--count`를 생략하면 5건, `--seed`를 생략하면 42를 사용합니다. 값 단위 생성에서는 문자열 길이 제한을 가능한 경우 모델 출력에도 적용합니다. 범위나 배수가 지정된 수치, 불리언, null, 지원하는 문자열 형식은 Python에서 먼저 생성합니다. 모든 필드가 이 경로로 처리되면 모델 파일 없이 실행할 수 있습니다.
 
@@ -60,7 +64,7 @@ py generate.py training/inventory-label.schema.json --count 4 --language ko --ou
 
 [필드 단위 생성 비교 결과](benchmark-results/field-v2/README.md)에서 같은 0.6B 모델을 사용한 처리량과 샘플을 확인할 수 있습니다.
 
-Vulkan GPU에서 모델을 한 번만 로드하려면 `--server-runner`를 지정합니다. [GGUF 가속 실행 방법](docs/accelerators.md)
+기본 위치에 llama-server가 있으면 값 생성에서 자동으로 선택합니다. 다른 위치의 서버는 `--server-runner`로 지정합니다. [GGUF 가속 실행 방법](docs/accelerators.md)
 
 ## 선택 사항인 Gemma LoRA
 

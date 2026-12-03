@@ -10,7 +10,7 @@ py generate.py examples/person.schema.json --count 2 --language ko --seed 42 --o
 
 `schema_generator/cli.py`이 스키마 경로, 생성 건수, 출력 언어와 경로를 읽습니다. 건수는 1 이상이어야 합니다. 스키마는 UTF-8 또는 UTF-8 BOM으로 읽고 Draft 2020-12 형식인지 검사합니다. 값 단위 모드에서는 모델을 처음 사용하는 시점에 모델·런타임·LoRA 파일을 확인합니다.
 
-기본 모델은 `models/model.gguf`, 실행 파일은 `runtime/llama.cpp/llama-completion.exe`입니다. `--model`, `--runner`, `--adapter`로 경로를 지정할 수 있습니다.
+기본 모델 경로는 `models/model.gguf`입니다. 값 생성은 기본 위치의 `runtime/llama.cpp/llama-server.exe`가 있으면 이를 선택합니다. 같은 폴더의 `llama-completion.exe`는 서버가 없거나 기존 레코드 모드를 사용할 때 기본 실행 파일이 됩니다. Linux 실행 파일은 확장자가 없습니다. 파일명이 `.en.schema.json` 또는 `.en.json`이면 영어가 기본이고 그 외에는 한국어입니다.
 
 ## 2. 생성 경로 선택과 스키마 검사
 
@@ -73,7 +73,7 @@ py generate.py training/test/schemas/product-listing.en.schema.json --server-run
 
 예를 들어 모델의 실제 출력 텍스트가 `"27"`이면 첫 JSON 디코딩으로 Python 문자열 `27`을 얻습니다. 그 뒤 아래 단계에서 정수로 변환합니다. `--seed`는 Python의 타입·후보 선택과 각 모델 호출에 사용할 시드의 난수열을 제어합니다. 실행기나 모델이 바뀐 환경의 동일 출력까지 보장하는 옵션은 아닙니다.
 
-기본 GGUF 실행기에서는 모델이 필요한 필드마다 별도 프로세스를 실행합니다. `--server-runner`를 사용하면 첫 모델 호출에서 시작한 프로세스를 재사용합니다. 컨텍스트 크기는 4,096, 출력 토큰 상한은 512이며, 지정한 어댑터가 있으면 같은 호출에 붙입니다.
+llama-server 경로에서는 첫 모델 호출에서 시작한 프로세스를 재사용합니다. 컨텍스트 크기는 4,096, 출력 토큰 상한은 512이며, 지정한 어댑터가 있으면 같은 호출에 붙입니다. llama-completion 경로는 모델이 필요한 필드마다 별도 프로세스를 실행합니다.
 
 ## 6. 타입 파싱과 필드 검증
 
