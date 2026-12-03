@@ -118,6 +118,12 @@ py training/train.py --steps 48 --out .training/value-adapter-v1
 
 `--precision bf16`은 고정 가중치를 BF16으로 보관하고 훈련 연산에 BF16 자동 혼합 정밀도를 적용합니다. 학습 가중치와 AdamW 업데이트는 FP32를 유지합니다. 아래처럼 `--last-blocks 1 --with-lora`를 쓰면 마지막 블록은 직접 학습하고 앞 블록의 `q_proj`·`v_proj`에는 LoRA를 적용합니다. 결합 체크포인트를 쓸 때는 원본에 `updated-blocks.safetensors`를 먼저 적용하고 같은 폴더의 LoRA를 불러옵니다.
 
+Colab Tesla T4에서는 `--device cuda --precision fp16`으로 고정 가중치를 FP16으로 불러오고 학습 가중치에는 FP32와 그래디언트 스케일링을 사용합니다. `--gradient-checkpointing`은 역전파에서 중간 연산을 다시 수행해 GPU 메모리 사용량을 줄입니다.
+
+Gemma 고객 문의 실험에서는 `training/grouped_support.py --extra-source training/source/support-ticket-requests-v2.json --out <새 폴더>`로 기본 학습 36행에 새 상황 24행을 추가합니다. 새 상황은 언어별로 지정된 우선순위 하나를 사용합니다. 학습은 Colab T4에서 이전과 같은 36스텝, 배치 크기 2, 학습률 0.0001로 실행합니다.
+
+GGUF 비교에서 `training/evaluate_grouped_support.py --compare-adapters`에 기본 모델과 이전·후보 어댑터를 전달하면 세 모델이 같은 생성 입력을 사용합니다. `--seed 73 --seed 2026 --seed 9001 --heldout-seed 42`는 언어마다 기존 30건과 학습에 포함되지 않은 문제 설명 6건을 비교합니다. 결과 JSONL에서 `heldout`으로 추가 사례를 식별할 수 있습니다.
+
 ```powershell
 . .training/xpu-venv/Scripts/Activate.ps1
 py training/train.py --base .training/exaone-base --device xpu --precision bf16 --steps 24 --last-blocks 1 --with-lora --out .training/exaone-hybrid-smoke-v1

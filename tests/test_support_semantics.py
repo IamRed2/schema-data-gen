@@ -1,9 +1,23 @@
 import unittest
 
-from schema_generator.speaker import validate_support_topic
+from schema_generator.speaker import validate_customer_message, validate_support_topic
 
 
 class SupportSemanticsTest(unittest.TestCase):
+    def test_korean_direct_request_and_agent_voice(self):
+        description = "고객이 요청한 조치"
+        validate_customer_message("배송 예정일을 확인해 주시기 바랍니다.", description)
+        with self.assertRaisesRegex(ValueError, "agent response"):
+            validate_customer_message("무엇을 도와드릴 수 있을까요? 확인 부탁드립니다.", description)
+
+    def test_agent_can_use_a_contraction_but_not_narrate_in_third_person(self):
+        description = "Write one sentence from a support agent to a customer explaining what will happen next."
+        validate_support_topic("Your parcel is in transit and we'll update you tomorrow.", description,
+                               {"category": "delivery"})
+        with self.assertRaisesRegex(ValueError, "directly"):
+            validate_support_topic("The agent checked your order and will update you tomorrow.", description,
+                                   {"category": "delivery"})
+
     def test_korean_title_accepts_mixed_product_name(self):
         description = "고객 문의 제목."
         with self.assertRaisesRegex(ValueError, "한국어"):

@@ -1,0 +1,218 @@
+[
+  {
+    "domain": "passkey-phone",
+    "split": "train",
+    "category": "account",
+    "priority": "normal",
+    "examples": [
+      {
+        "language": "Korean",
+        "subject": "휴대폰 교체 후 패스키 로그인 실패",
+        "customer": "휴대폰을 바꾼 뒤 계정에 로그인하면 이전 기기의 패스키를 요구합니다. 새 기기에서 다시 등록하려면 어떻게 해야 하나요?"
+      },
+      {
+        "language": "English",
+        "subject": "Passkey stuck on old phone",
+        "customer": "My account still asks for the passkey on my old phone. How can I register a passkey on this one?"
+      }
+    ]
+  },
+  {
+    "domain": "recovery-mail",
+    "split": "train",
+    "category": "account",
+    "priority": "high",
+    "examples": [
+      {
+        "language": "Korean",
+        "subject": "계정 복구 메일 주소 변경 문의",
+        "customer": "계정 복구 링크가 퇴사한 회사의 메일로 가고 있어요. 현재 쓰는 메일로 복구 주소를 바꿔 주실 수 있나요?"
+      },
+      {
+        "language": "English",
+        "subject": "Change account recovery email",
+        "customer": "My account recovery link goes to my former work email. Could you help me replace it with my current address?"
+      }
+    ]
+  },
+  {
+    "domain": "sign-in-sessions",
+    "split": "train",
+    "category": "account",
+    "priority": "low",
+    "examples": [
+      {
+        "language": "Korean",
+        "subject": "모르는 로그인 기록 확인",
+        "customer": "계정 내역에 제가 사용하지 않은 기기의 로그인이 남아 있습니다. 해당 기기에서 로그아웃 처리해 주세요."
+      },
+      {
+        "language": "English",
+        "subject": "Unrecognized account sign-in",
+        "customer": "I found a sign-in on a device I don't recognize. Please end that session and tell me how to secure my account."
+      }
+    ]
+  },
+  {
+    "domain": "invalid-backup-code",
+    "split": "train",
+    "category": "account",
+    "priority": "normal",
+    "examples": [
+      {
+        "language": "Korean",
+        "subject": "로그인 백업 코드 오류",
+        "customer": "이전에 발급받은 백업 코드를 입력해도 계정 로그인이 안 됩니다. 새로운 인증 코드를 받을 수 있을까요?"
+      },
+      {
+        "language": "English",
+        "subject": "Backup codes rejected at login",
+        "customer": "None of my backup codes works at sign-in. Could you tell me how to verify my account and get fresh codes?"
+      }
+    ]
+  },
+  {
+    "domain": "tracking-stalled",
+    "split": "train",
+    "category": "delivery",
+    "priority": "high",
+    "examples": [
+      {
+        "language": "Korean",
+        "subject": "택배 추적 정보 갱신 지연",
+        "customer": "택배 추적이 사흘째 같은 물류센터에서 멈춰 있어요. 지금 어디에 있는지 확인해 주세요."
+      },
+      {
+        "language": "English",
+        "subject": "Package stuck at the depot",
+        "customer": "My package has been listed at the same depot for three days. Can you check where it is now?"
+      }
+    ]
+  },
+  {
+    "domain": "wrong-door-photo",
+    "split": "train",
+    "category": "delivery",
+    "priority": "low",
+    "examples": [
+      {
+        "language": "Korean",
+        "subject": "배송 완료 사진의 현관이 다름",
+        "customer": "배송 완료 알림의 사진이 저희 현관이 아니고 물건도 못 받았어요. 기사님에게 실제 배송 위치를 확인해 주실 수 있나요?"
+      },
+      {
+        "language": "English",
+        "subject": "Package photo shows another door",
+        "customer": "The delivery photo shows a door that isn't mine, and I don't have the package. Could you check where the driver left it?"
+      }
+    ]
+  },
+  {
+    "domain": "signature-window",
+    "split": "train",
+    "category": "delivery",
+    "priority": "normal",
+    "examples": [
+      {
+        "language": "Korean",
+        "subject": "서명이 필요한 택배 수령 시간",
+        "customer": "서명이 필요한 택배인데 오후에는 집을 비웁니다. 오전에 받을 수 있을까요?"
+      },
+      {
+        "language": "English",
+        "subject": "Signature delivery time",
+        "customer": "My parcel requires a signature, and I'll be out in the afternoon. Can you arrange a morning delivery?"
+      }
+    ]
+  },
+  {
+    "domain": "split-parcel",
+    "split": "train",
+    "category": "delivery",
+    "priority": "high",
+    "examples": [
+      {
+        "language": "Korean",
+        "subject": "분할 배송의 두 번째 택배 조회",
+        "customer": "같은 주문에서 두 상자 중 하나만 배송됐어요. 남은 택배는 언제 도착할까요?"
+      },
+      {
+        "language": "English",
+        "subject": "Where is the second package?",
+        "customer": "Only one of the two packages in my order has arrived. When can I expect the second one?"
+      }
+    ]
+  },
+  {
+    "domain": "refund-incomplete",
+    "split": "train",
+    "category": "refund",
+    "priority": "low",
+    "examples": [
+      {
+        "language": "Korean",
+        "subject": "반품 후 한 품목만 환불됨",
+        "customer": "두 품목을 같이 반품했는데 한 품목 금액만 들어왔습니다. 남은 품목에 대해서도 환불을 진행해 주세요."
+      },
+      {
+        "language": "English",
+        "subject": "Refund missing for one returned item",
+        "customer": "I returned two items in the same box, but only one was refunded. Please refund the second item as well."
+      }
+    ]
+  },
+  {
+    "domain": "returned-to-gift-card",
+    "split": "train",
+    "category": "refund",
+    "priority": "normal",
+    "examples": [
+      {
+        "language": "Korean",
+        "subject": "상품 반품 환불 수단 문의",
+        "customer": "반품을 했더니 카드 결제 금액까지 적립금으로 들어왔어요. 카드로 환불해 주실 수 있나요?"
+      },
+      {
+        "language": "English",
+        "subject": "Refund went to store credit",
+        "customer": "I paid partly by card, but the entire refund went to store credit. Could you return the card portion to my card?"
+      }
+    ]
+  },
+  {
+    "domain": "defective-zipper",
+    "split": "train",
+    "category": "refund",
+    "priority": "high",
+    "examples": [
+      {
+        "language": "Korean",
+        "subject": "지퍼 불량 상품 환불 요청",
+        "customer": "수령한 가방의 지퍼가 첫 사용 때부터 걸려 닫히지 않습니다. 교환 대신 환불을 요청합니다."
+      },
+      {
+        "language": "English",
+        "subject": "Refund for a broken zipper",
+        "customer": "The bag's zipper jammed the first time I used it. I would like a refund for the defective bag."
+      }
+    ]
+  },
+  {
+    "domain": "refund-postage-credit",
+    "split": "train",
+    "category": "refund",
+    "priority": "low",
+    "examples": [
+      {
+        "language": "Korean",
+        "subject": "불량 상품 반품 배송비 환불 문의",
+        "customer": "불량으로 반품했는데 반품 배송비가 환불액에서 빠졌어요. 차감된 배송비도 돌려받을 수 있을까요?"
+      },
+      {
+        "language": "English",
+        "subject": "Refund the return postage deduction",
+        "customer": "The item was defective, but return postage was deducted from the refund. Could you refund the postage too?"
+      }
+    ]
+  }
+]

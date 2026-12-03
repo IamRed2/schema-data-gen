@@ -24,6 +24,12 @@ TOPICS = {
     "delivery": r"배송|택배|배달|deliver|shipping|parcel",
 }
 
+DELIVERY_CONTEXT = re.compile(
+    r"\b(?:packages?|tracking(?: number| information)?|order (?:status|tracking)|"
+    r"track (?:my|our|the) order|wrong (?:postal|zip) code|"
+    r"where (?:is|are) (?:my|our|the) (?:order|package)s?)\b", re.I,
+)
+
 
 def checks(case, row, schema, language):
     if case == "purchase-order":
@@ -44,7 +50,11 @@ def checks(case, row, schema, language):
         customer = True
     except ValueError:
         customer = False
-    return {"category_in_both": all(re.search(TOPICS[category], value, re.I) for value in (subject, body)),
+    def matches_category(value):
+        return bool(re.search(TOPICS[category], value, re.I)
+                    or (category == "delivery" and language == "en" and DELIVERY_CONTEXT.search(value)))
+
+    return {"category_in_both": all(matches_category(value) for value in (subject, body)),
             "customer_and_known_topic_rules": customer,
             "language_script": (all(re.search("[가-힣]", value) for value in (subject, body)) if language == "ko"
                                 else not any(re.search("[가-힣]", value) for value in (subject, body)))}

@@ -65,7 +65,7 @@ def sequence_loss(model, prefix, target, device):
     mask = torch.zeros((tokens.shape[-1], tokens.shape[-1]), dtype=torch.float32)
     mask.masked_fill_(positions[None, :] > positions[:, None], torch.finfo(mask.dtype).min)
     attention_mask = mask[None, None].to(device)
-    if model.config.model_type in {"exaone4", "gemma3_text", "qwen3"}:
+    if model.config.model_type in {"exaone4", "gemma3_text", "gemma4", "gemma4_text", "qwen3"}:
         # Prompt positions are masked out of the loss. Project only tokens that
         # predict the answer to avoid allocating vocabulary logits for the full prompt.
         logits = model(input_ids=tokens, attention_mask=attention_mask, logits_to_keep=len(target) + 1).logits
@@ -87,7 +87,7 @@ def batch_loss(model, sequences, device, pad_id):
     inputs = torch.tensor(tokens, device=device)
     attention = torch.tensor(masks, device=device)
     expected = torch.tensor(labels, device=device)
-    if model.config.model_type in {"exaone4", "gemma3_text", "qwen3"}:
+    if model.config.model_type in {"exaone4", "gemma3_text", "gemma4", "gemma4_text", "qwen3"}:
         longest_target = max(len(target) for _, target in sequences)
         logits = model(input_ids=inputs, attention_mask=attention, logits_to_keep=longest_target + 1).logits
         return torch.nn.functional.cross_entropy(
@@ -109,7 +109,8 @@ def main():
     parser.add_argument("--last-blocks", type=int, default=0,
                         help="Directly update this many final Transformer blocks")
     parser.add_argument("--with-lora", action="store_true", help="Apply LoRA to the earlier blocks as well")
-    parser.add_argument("--precision", choices=("fp32", "bf16"), default="fp32")
+    parser.add_argument("--precision", choices=("fp32", "bf16", "fp16"), default="fp32")
+    parser.add_argument("--gradient-checkpointing", action="store_true")
     parser.add_argument("--learning-rate", type=float, help="Default: 0.0003 for LoRA, 0.00001 for final blocks")
     parser.add_argument("--init-adapter", type=Path, help="Continue training an existing LoRA adapter")
     args = parser.parse_args()
@@ -141,13 +142,15 @@ def main():
         parser.error("XPU training currently requires --batch-size 1")
     if args.precision == "bf16" and device != "cpu" and not getattr(torch, device).is_bf16_supported():
         parser.error(f"{device} does not support BF16.")
+    if args.precision == "fp16" and device != "cuda":
+        parser.error("--precision fp16 requires CUDA.")
     args.out.mkdir(parents=True, exist_ok=False)
     print(f"Loading base model on {device}", flush=True)
     tokenizer = AutoTokenizer.from_pretrained(args.base, local_files_only=True)
     sequences = [encode(tokenizer, example) for example in examples]
     test_sequences = [encode(tokenizer, example) for example in test_examples]
     model = AutoModelForCausalLM.from_pretrained(
-        args.base, local_files_only=True, dtype=torch.float32
+        args.base, local_files_only=True, dtype=torch.float16 if args.precision == "fp16" else torch.float32
     )
     updated_blocks = {}
     lora_options = {}
@@ -172,12 +175,20 @@ def main():
     elif not args.last_blocks or args.with_lora:
         from peft import LoraConfig, get_peft_model
 
+        target_modules = ["q_proj", "v_proj"]
+        if model.config.model_type == "gemma4":
+            # Gemma 4's vision and audio towers also have q_proj/v_proj modules.
+            target_modules = r"model\.language_model\.layers\.\d+\.self_attn\.(q_proj|v_proj)"
         model = get_peft_model(model, LoraConfig(
-            r=8, lora_alpha=16, target_modules=["q_proj", "v_proj"], task_type="CAUSAL_LM",
+            r=8, lora_alpha=16, target_modules=target_modules, task_type="CAUSAL_LM",
             **lora_options,
         ))
     for parameter in updated_blocks.values():
         parameter.requires_grad_(True)
+    if args.precision == "fp16":
+        for parameter in model.parameters():
+            if parameter.requires_grad:
+                parameter.data = parameter.data.float()
     if args.precision == "bf16":
         # Keep FP32 master weights only for the tensors the optimizer updates.
         # Otherwise autocast can allocate lower-precision copies of the entire frozen model.
@@ -187,6 +198,8 @@ def main():
     model.to(device)
     model.train()
     model.config.use_cache = False
+    if args.gradient_checkpointing:
+        model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
     trainable = {name: parameter for name, parameter in model.named_parameters() if parameter.requires_grad}
     learning_rate = args.learning_rate if args.learning_rate is not None else (1e-5 if args.last_blocks else 3e-4)
     groups = [{"params": list(trainable.values()), "lr": learning_rate}]
@@ -199,6 +212,8 @@ def main():
             {"params": [p for p in trainable.values() if id(p) not in block_ids], "lr": lora_rate},
         ]
     optimizer = torch.optim.AdamW(groups, lr=learning_rate)
+    scaler = torch.amp.GradScaler("cuda", enabled=args.precision == "fp16")
+    autocast_dtype = torch.float16 if args.precision == "fp16" else torch.bfloat16
     randomizer = random.Random(42)
     pad_id = tokenizer.pad_token_id if tokenizer.pad_token_id is not None else tokenizer.eos_token_id
     accelerator = getattr(torch, device) if device in ("cuda", "xpu") else None
@@ -217,13 +232,14 @@ def main():
         offset += len(batch)
         examples_seen += len(batch)
         optimizer.zero_grad(set_to_none=True)
-        with torch.autocast(device, dtype=torch.bfloat16, enabled=args.precision == "bf16"):
+        with torch.autocast(device, dtype=autocast_dtype, enabled=args.precision != "fp32"):
             if args.batch_size == 1:
                 loss = sequence_loss(model, *batch[0], device)
             else:
                 loss = batch_loss(model, batch, device, pad_id)
-        loss.backward()
-        optimizer.step()
+        scaler.scale(loss).backward()
+        scaler.step(optimizer)
+        scaler.update()
         if step == 0 or (step + 1) % 8 == 0 or step + 1 == args.steps:
             loss_value = loss.item()
             if not math.isfinite(loss_value):
@@ -253,8 +269,9 @@ def main():
         for offset in range(0, len(test_sequences), args.batch_size):
             batch = test_sequences[offset:offset + args.batch_size]
             count = sum(len(target) for _, target in batch)
-            loss = (sequence_loss(model, *batch[0], device) if args.batch_size == 1
-                    else batch_loss(model, batch, device, pad_id))
+            with torch.autocast(device, dtype=torch.float16, enabled=args.precision == "fp16"):
+                loss = (sequence_loss(model, *batch[0], device) if args.batch_size == 1
+                        else batch_loss(model, batch, device, pad_id))
             weighted_loss += loss.item() * count
             target_tokens += count
     metrics = {

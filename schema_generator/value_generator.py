@@ -16,7 +16,7 @@ from schema_generator.context_selection import select_context
 from schema_generator.common_fields import sample_common_string
 from schema_generator.field_order import generation_order
 from schema_generator.speaker import (
-    CUSTOMER_MESSAGE, SPEAKER_INSTRUCTION, validate_customer_message, validate_support_topic,
+    AGENT_REPLY, CUSTOMER_MESSAGE, SPEAKER_INSTRUCTION, validate_customer_message, validate_support_topic,
 )
 from schema_generator.fact_templates import (
     FACT_TEMPLATE_TASK, field_instructions, known_fact_sentence, prepare_fact_template, render_fact_template,
@@ -268,7 +268,9 @@ def decode_value(output):
 
 
 def generate_values(validator, count, language, runner, model, adapter=None, seed=None, backend=None,
-                    scenario=None, reference_date=None, fact_templates=False, stream=False):
+                    scenario=None, reference_date=None, fact_templates=False, stream=False, shared_facts=False):
+    if shared_facts and backend is None:
+        raise ValueError("Shared facts require a backend that accepts an output schema.")
     check_supported(validator.schema)
     sampler = random.Random(seed)
     reference_date = reference_date if reference_date is not None else date.today()
@@ -298,7 +300,32 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
             properties = schema.get("properties", {})
             extra_names = set(schema.get("required", [])) - properties.keys()
             output_order = [*properties, *sorted(extra_names)]
-            for child_name in [*generation_order(properties), *sorted(extra_names)]:
+            children = [*generation_order(properties), *sorted(extra_names)]
+            text_fields = {
+                key: spec for key, spec in properties.items()
+                if isinstance(spec, dict) and spec.get("type") == "string" and spec.get("description")
+                and not spec.keys() & {"const", "enum", "format", "pattern", "x-context-fields"}
+            } if shared_facts else {}
+            if len(text_fields) >= 2:
+                fixed_fields = [
+                    key for key in children if isinstance(spec := properties.get(key), dict)
+                    and (spec.get("type") in ("boolean", "null")
+                         or (spec.get("type") in ("integer", "number") and spec.keys() &
+                             {"minimum", "maximum", "exclusiveMinimum", "exclusiveMaximum", "multipleOf"})
+                         or any(flag in spec for flag in ("const", "enum")))
+                ]
+                children = fixed_fields + [key for key in children if key not in fixed_fields]
+            for child_name in children:
+                if child_name in result:
+                    continue
+                if child_name in text_fields and len(text_fields) >= 2:
+                    known = {key: value for key, value in (context | result).items()
+                             if isinstance(value, (str, int, float, bool)) or value is None}
+                    if known or scenario:
+                        result.update(group_text(current, text_fields, known, path, schema.get("description")))
+                        text_fields = {}
+                        if child_name in result:
+                            continue
                 child_schema = properties.get(child_name, schema.get("additionalProperties", {}))
                 child = current.evolve(schema=child_schema)
                 result[child_name] = build(
@@ -315,6 +342,16 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
             maximum = schema.get("maxItems", default_maximum)
             if schema.get("items") is False:
                 maximum = min(maximum, len(prefix))
+            item_schema = schema.get("items")
+            if schema.get("uniqueItems") and not prefix and isinstance(item_schema, dict) and "enum" in item_schema:
+                item_validator = current.evolve(schema=item_schema)
+                available = []
+                for option in item_schema["enum"]:
+                    if item_validator.is_valid(option) and not any(
+                        current.evolve(schema={"const": used}).is_valid(option) for used in available
+                    ):
+                        available.append(option)
+                maximum = min(maximum, len(available))
             if maximum < minimum:
                 raise ValueError(f"{path}: array bounds cannot be satisfied.")
             length = sampler.randint(minimum, min(maximum, max(minimum, len(prefix), 3)))
@@ -322,6 +359,13 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
             for index in range(length):
                 child_schema = prefix[index] if index < len(prefix) else schema.get("items", {})
                 child = current.evolve(schema=child_schema)
+                if schema.get("uniqueItems") and isinstance(child_schema, dict) and "enum" in child_schema:
+                    remaining = [option for option in child_schema["enum"] if child.is_valid(option) and all(
+                        not current.evolve(schema={"const": used}).is_valid(option) for used in result
+                    )]
+                    if not remaining:
+                        raise ValueError(f"{path}: no unused enum value satisfies the array item schema.")
+                    child = child.evolve(schema={**child_schema, "enum": remaining})
                 for attempt in range(3):
                     value = build(
                         child, name, f"{path}[{index}]", context, depth + 1, schema.get("description")
@@ -366,6 +410,11 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
         customer_message = kind == "string" and CUSTOMER_MESSAGE.search(description)
         if customer_message:
             request["speaker_instruction"] = SPEAKER_INSTRUCTION[language]
+        elif kind == "string" and AGENT_REPLY.search(description):
+            request["speaker_instruction"] = (
+                "상담원으로서 고객에게 직접 답하고, 확인한 내용과 다음 조치를 설명하세요." if language == "ko" else
+                "Address the customer directly. Say what I or we checked, then give a concrete next step."
+            )
         if fact_templates:
             request = prepare_fact_template(request, context)
         if request.get("task") == FACT_TEMPLATE_TASK:
@@ -394,6 +443,35 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
                 failure = error.message if isinstance(error, ValidationError) else str(error)
                 request["previous_validation_error"] = failure
         raise RuntimeError(f"{path}: value generation failed after 3 attempts: {failure}")
+
+    def group_text(current, fields, known, path, description):
+        output = {"type": "object", "properties": fields, "required": list(fields), "additionalProperties": False}
+        request = {"task": "shared_text_fields", "path": path, "fields": fields, "context": known,
+                   "output_language": {"ko": "Korean", "en": "English"}[language]}
+        if scenario:
+            request["scenario"] = scenario
+        if description:
+            request["parent_description"] = description
+        if schema_context:
+            request["schema_context"] = schema_context
+        for _ in range(2):
+            try:
+                values = backend(request, sampler.randrange(2**32 - 1), output_schema=output)
+                current.evolve(schema=output).validate(values)
+                for key, spec in fields.items():
+                    field_description = spec["description"]
+                    value = values[key]
+                    limit = spec.get("maxLength")
+                    if limit is not None and limit >= 80 and len(value) >= limit - 3:
+                        if not value.rstrip().endswith((".", "!", "?", "。", "！", "？")):
+                            raise ValueError(f"{key}: finish the text in a complete sentence before the length limit.")
+                    if CUSTOMER_MESSAGE.search(field_description):
+                        validate_customer_message(value, field_description)
+                    validate_support_topic(value, field_description, known | values, language)
+                return values
+            except (ValueError, ValidationError) as error:
+                request["previous_validation_error"] = error.message if isinstance(error, ValidationError) else str(error)
+        return {}
 
     def records():
         for _ in range(count):

@@ -18,7 +18,7 @@ from schema_generator.fact_templates import FACT_TEMPLATE_TASK, field_instructio
 
 
 @contextmanager
-def load_server_backend(executable, model, adapter=None, device="auto", *, format_messages=None):
+def load_server_backend(executable, model, adapter=None, device="auto", *, format_messages=None, on_usage=None):
     with socket.socket() as listener:
         listener.bind(("127.0.0.1", 0))
         port = listener.getsockname()[1]
@@ -78,6 +78,15 @@ def load_server_backend(executable, model, adapter=None, device="auto", *, forma
                         {"role": "system", "content": field_instructions(request, INSTRUCTIONS)},
                         {"role": "user", "content": json.dumps(request, ensure_ascii=False) + "\n/no_think"},
                     ] if format_messages is None else format_messages(request)
+                    if request.get("task") == "shared_text_fields":
+                        messages[0]["content"] = (
+                            "Return one JSON object containing only the requested text fields. "
+                            "Use the field names and descriptions, preserve the supplied facts, and use one coherent "
+                            "situation across fields. Follow each field's speaker and output language. "
+                            "When a field asks for a customer inquiry, state the requested action in the customer's voice. "
+                            "Write one or two short, complete sentences for each body or description. "
+                            "Avoid repetition and finish well before any maxLength limit."
+                        )
                     payload = {
                         "messages": messages,
                         "response_format": {"type": "json_schema", "schema": (
@@ -92,6 +101,8 @@ def load_server_backend(executable, model, adapter=None, device="auto", *, forma
                     except urllib.error.HTTPError as error:
                         detail = error.read(2000).decode("utf-8", errors="replace")
                         raise RuntimeError(f"llama-server returned HTTP {error.code}: {detail}") from error
+                    if on_usage is not None:
+                        on_usage(result.get("usage", {}))
                     content = result["choices"][0]["message"]["content"]
                     return decode_value(content) if output_schema is None else json.loads(content)
 

@@ -16,6 +16,14 @@ py generate.py examples/person.schema.json --count 2 --language ko --seed 42 --o
 
 기본값 `--mode auto`와 `--mode field`에서는 `value_generator.generate_values()`를 호출합니다. 두 모드는 현재 같은 경로입니다. 설명 유무는 모드 선택에 영향을 주지 않고, 설명이 있으면 필드명과 함께 모델 입력에 포함됩니다.
 
+`--server-runner`를 사용하는 값 생성에서 `--shared-facts`를 지정하면, 같은 객체의 설명 있는 일반 문자열 필드를 함께 생성할 수 있습니다. Python이 먼저 상수, 열거, 불리언, 제한된 수치를 정합니다. 모델에는 이미 정해진 스칼라 값, 필드 이름과 설명, 스키마 요약이 전달됩니다. 사건과 요청 조치처럼 스키마 값에 없는 사실은 `--scenario`로 입력할 수 있습니다. 묶음 경로에서 긴 문장이 길이 상한 근처에서 종결 기호 없이 끝나면 잘렸을 가능성이 있어 재시도합니다. 두 번 검증을 통과하지 못하면 기존 필드별 경로로 돌아갑니다.
+
+```powershell
+py generate.py training/test/schemas/product-listing.en.schema.json --server-runner <llama-server.exe> --shared-facts --language en --seed 42 --out outputs/product-shared.json
+```
+
+`py tools/check.py model --model <base.gguf> --server-runner <llama-server.exe> --shared-facts`는 고객 문의·상담원 답변과 상품 목록의 생성 건수 및 스키마 통과 여부를 검사합니다.
+
 `check_supported()`에서 참조·조합·조건부 스키마 등 현재 생성기가 처리하지 않는 키워드를 발견하면 오류로 알립니다. 원본 검증기는 형식 검사와 최종 결과 검증에 사용합니다.
 
 ## 3. 레코드 생성과 구조 조립

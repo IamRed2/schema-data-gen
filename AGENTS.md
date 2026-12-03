@@ -4,6 +4,7 @@
 - For model-facing changes, run `py tools/check.py model --model <base.gguf> --adapter <adapter.gguf>`. On GPU add `--server-runner <llama-server.exe> --device gpu`. The check saves samples to a fresh directory.
 - A run passes the automated gate when every requested record is generated and passes the project schema validator. For semantic changes, also inspect the relevant samples for Korean/English, category and body agreement, and customer/agent voice. Report semantic issues even if the gate passes.
 - For deeper comparisons, reuse `py tools/benchmark.py --help` and `py training/evaluate_type_role.py --help`. Use seed 42, fix the reference date for date-sensitive cases, and choose fresh output paths.
+- Before release, run `py tools/check.py release --model <base.gguf> --server-runner <llama-server.exe> --device gpu`. It checks 100 records per case and saves per-attempt responses and retry counts.
 - Report changed files, checks run, and failures. Keep existing user outputs and evaluation records intact.
 
 ## Read only what the task needs

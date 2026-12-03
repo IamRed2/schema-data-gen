@@ -122,6 +122,7 @@ def main():
                         help="Python builds structures and parses model values; record is a legacy comparison mode")
     parser.add_argument("--language", choices=("ko", "en"), required=True)
     parser.add_argument("--scenario", help="Shared natural-language situation for value generation")
+    parser.add_argument("--shared-facts", action="store_true", help="Generate related text fields together using structured sibling values and the scenario")
     parser.add_argument("--reference-date", type=date.fromisoformat, help="Date sampling reference (YYYY-MM-DD; default: today)")
     parser.add_argument("--model", type=Path, default=APP_DIR / "models/model.gguf", help="Local GGUF file")
     parser.add_argument("--adapter", type=Path, help="Optional local LoRA adapter in GGUF format")
@@ -140,6 +141,8 @@ def main():
         parser.error("--scenario and --reference-date require value generation mode.")
     if args.fact_templates and args.mode == "record":
         parser.error("--fact-templates requires value generation mode.")
+    if args.shared_facts and (args.server_runner is None or args.mode == "record" or args.fact_templates):
+        parser.error("--shared-facts requires --server-runner and value mode without --fact-templates.")
     if args.format == "jsonl" and args.mode == "record":
         parser.error("--format jsonl requires value generation mode.")
 
@@ -186,7 +189,7 @@ def main():
             with ExitStack() as stack:
                 backend = None
 
-                def generate_field(request, seed):
+                def generate_field(request, seed, **options):
                     nonlocal backend
                     if backend is None:
                         if args.ov_model is not None:
@@ -206,11 +209,12 @@ def main():
                             else:
                                 def backend(request, seed):
                                     return request_value(runner, model, adapter, seed, request)
-                    return backend(request, seed)
+                    return backend(request, seed, **options)
 
                 records = generate_values(
                     validator, args.count, args.language, runner, model,
                     seed=args.seed, backend=generate_field, scenario=args.scenario,
+                    shared_facts=args.shared_facts,
                     reference_date=args.reference_date, fact_templates=args.fact_templates,
                     stream=args.format == "jsonl",
                 )

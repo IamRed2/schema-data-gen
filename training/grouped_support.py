@@ -17,8 +17,11 @@ def grouped_request(schema, context, language):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--extra-source", type=Path, help="Additional annotated customer tickets")
     args = parser.parse_args()
     source = json.loads((ROOT / "source/support-speaker-pairs.json").read_text(encoding="utf-8"))
+    if args.extra_source:
+        source.extend(json.loads(args.extra_source.read_text(encoding="utf-8")))
     schemas = {lang: json.loads((ROOT / f"test/schemas/support-ticket.{code}.schema.json").read_text(encoding="utf-8"))
                for lang, code in (("Korean", "ko"), ("English", "en"))}
     args.out.mkdir(parents=True, exist_ok=False)
@@ -29,7 +32,8 @@ def main():
                 continue
             for example in case["examples"]:
                 language = example["language"]
-                priorities = ("low", "normal", "high") if split == "train" else ("normal",)
+                priorities = ((case["priority"],) if "priority" in case else
+                              ("low", "normal", "high") if split == "train" else ("normal",))
                 for priority in priorities:
                     context = {"category": case["category"], "priority": priority}
                     request = grouped_request(schemas[language], context, language)

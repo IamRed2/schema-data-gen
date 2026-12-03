@@ -1,5 +1,7 @@
 # JSON Schema 기반 합성 데이터 생성기
 
+현재 버전은 **0.1.0**입니다.
+
 필드의 `description`과 같은 레코드 안의 다른 필드를 참고해 합성 데이터를 생성합니다. 스키마 설명은 한국어와 영어로 작성할 수 있으며, 생성할 자연어 값의 언어는 `--language ko` 또는 `--language en`으로 지정합니다.
 
 필드를 생성할 때는 스키마의 제목·설명과 일부 필드의 경로·타입·설명을 요약해 함께 전달합니다. 모델은 전체 레코드의 용도를 참고할 수 있고, 이미 생성한 값은 기존과 같이 별도의 문맥으로 전달합니다.
@@ -12,7 +14,7 @@
 
 Python 3.10 이상이 필요합니다. Windows에서는 [llama.cpp 릴리스](https://github.com/ggml-org/llama.cpp/releases)의 CPU용 `llama-completion.exe`와 DLL을 `runtime/llama.cpp/`에 둡니다. 양자화한 기본 GGUF 모델은 `models/model.gguf`에 둡니다. 다른 경로의 파일은 `--runner`와 `--model`로 지정할 수 있습니다. 생성기는 로컬 실행 파일을 직접 호출하며 서버나 API 키가 필요 없습니다.
 
-용량을 줄이려면 모델은 4비트 양자화 파일 하나를 배치합니다. 초기 평가 후보인 [Qwen3-0.6B Q4_K_M](https://huggingface.co/QuantFactory/Qwen3-0.6B-GGUF/blob/main/Qwen3-0.6B.Q4_K_M.gguf)은 가중치 파일 기준 약 484 MB입니다. 실행 파일과 DLL 용량은 별도입니다.
+권장 모델은 [Gemma 4 E2B IT QAT Q4_0](https://huggingface.co/google/gemma-4-E2B-it-qat-q4_0-gguf)입니다. 텍스트 생성에 사용하는 GGUF 파일은 약 3.35 GB입니다. 배포 검증은 기본 모델로 진행했습니다. 문의용 LoRA는 별도로 평가한 선택 사항입니다.
 
 ```powershell
 py -m pip install -r requirements.txt
