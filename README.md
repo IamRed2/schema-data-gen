@@ -16,20 +16,20 @@
 
 ## 실행
 
-Python 3.10 이상이 필요합니다. Windows에서는 [llama.cpp 릴리스](https://github.com/ggml-org/llama.cpp/releases)의 CPU용 `llama-completion.exe`와 DLL을 `runtime/llama.cpp/`에 둡니다. 양자화한 기본 GGUF 모델은 `models/model.gguf`에 둡니다. 다른 경로의 파일은 `--runner`와 `--model`로 지정할 수 있습니다. 생성기는 로컬 실행 파일을 직접 호출하며 서버나 API 키가 필요 없습니다.
+Python 3.10 이상이 필요합니다. Windows에서는 [llama.cpp 릴리스](https://github.com/ggml-org/llama.cpp/releases)에서 Gemma 4를 지원하는 `llama-server.exe`와 DLL을 받아 `runtime/llama.cpp/`에 둡니다. 검증에 사용한 버전은 b12502입니다. GGUF는 `models/model.gguf`로 저장하거나 `--model`에 경로를 지정합니다. CLI가 필요한 동안 로컬 작업 서버를 실행합니다.
 
 권장 모델은 [Gemma 4 E2B IT QAT Q4_0](https://huggingface.co/google/gemma-4-E2B-it-qat-q4_0-gguf)입니다. 텍스트 생성에 사용하는 GGUF 파일은 약 3.35 GB입니다. 배포 검증은 기본 모델로 진행했습니다. 문의용 LoRA는 별도로 평가한 선택 사항입니다.
 
 ```powershell
 py -m pip install -r requirements.txt
-py generate.py examples/support.ko.schema.json --out outputs/support.ko.json --count 2 --language ko
-py generate.py examples/support.ko.schema.json --count 2 --language en
+py generate.py examples/support.ko.schema.json --server-runner runtime/llama.cpp/llama-server.exe --out outputs/support.ko.json --count 2 --language ko
+py generate.py examples/support.en.schema.json --server-runner runtime/llama.cpp/llama-server.exe --count 2 --language en
 ```
 
 Windows에서는 배치 파일에도 같은 인수를 넘길 수 있습니다. 상대 경로는 명령을 실행한 폴더를 기준으로 해석합니다.
 
 ```powershell
-.\generate.bat examples/support.ko.schema.json --language ko --count 2 --out outputs/support.ko.json
+.\generate.bat examples/support.ko.schema.json --server-runner runtime/llama.cpp/llama-server.exe --language ko --count 2 --out outputs/support.ko.json
 ```
 
 명령 형식은 `py generate.py <스키마 파일> [--out <출력 위치>] --language ko|en [--count <건수>]`입니다. `--out`에 파일 경로를 지정하면 해당 파일에 저장하고, 생략하면 표준 출력으로 보냅니다. 기존 파일을 지정하면 생성이 완료된 뒤 덮어씁니다.
@@ -60,22 +60,15 @@ py generate.py training/inventory-label.schema.json --count 4 --language ko --ou
 
 Vulkan GPU에서 모델을 한 번만 로드하려면 `--server-runner`를 지정합니다. [GGUF 가속 실행 방법](docs/accelerators.md)
 
-## 전용 모델
+## 선택 사항인 Gemma LoRA
 
-Qwen3-0.6B 기본 모델에 GGUF LoRA 어댑터를 붙이면 기존 가중치 한 벌을 공유할 수 있습니다. `models/schema-lora.gguf`를 적용하려면 다음과 같이 실행합니다.
-
-```powershell
-py generate.py examples/support.ko.schema.json --adapter models/schema-lora.gguf --out outputs/support.ko.json --count 4 --language ko
-```
-
-첫 어댑터는 약 2.3 MB입니다. 기본 GGUF와 합쳐 가중치가 약 486.5 MB이며, `.training`은 학습과 재현에 쓰는 작업 폴더입니다. 어댑터는 초기 실험용입니다. 시설 점검 검증에서 출력 언어와 스키마 형식은 맞았지만, 한국어 표현과 작성자 역할 구분에 오류가 있었습니다.
-
-`training/train.py`는 `training/train/values.jsonl`로 값 단위 LoRA를 학습하고 `training/test/values.jsonl`로 토큰 손실을 평가합니다. [학습 실행 방법](training/README.md)에 환경 준비와 데이터 형식, GGUF 변환 절차를 정리했습니다. 이전 레코드 단위 학습 원본은 `training/source/record-examples.json`에 보관했습니다.
+[공개 어댑터](https://huggingface.co/amugerna/schema-data-gen-gemma4-e2b/tree/v0.1.0)의 `adapter-lr.gguf`는 위에서 안내한 Gemma QAT GGUF와 함께 사용하는 문의 생성 실험용 가중치입니다. 아래 명령은 어댑터를 기본 강도인 1.0으로 적용합니다.
 
 ```powershell
-py training/train.py --steps 48 --out .training/value-adapter-v1
-py .training/llama.cpp-b12502/convert_lora_to_gguf.py --base .training/base --outtype f16 --outfile models/schema-value-lora.gguf .training/value-adapter-v1
+py generate.py examples/support.ko.schema.json --server-runner runtime/llama.cpp/llama-server.exe --model models/model.gguf --adapter models/adapter-lr.gguf --out outputs/support-lora.ko.json --count 4 --language ko
 ```
+
+[학습 실행 방법](training/README.md)에 공개 Gemma 어댑터 재현 조건과 이전 학습 절차를 정리했습니다.
 
 `training/maintenance.schema.json`과 `training/maintenance-request.schema.json`은 학습에 사용하지 않은 비교용 스키마입니다. 두 파일은 `notice`의 설명만 달라서, 같은 필드에서 관리자의 점검 안내와 입주자의 수리 요청이 각각 생성되는지 확인할 수 있습니다. `ko`와 `en`에서 각각 언어, 작성자 역할, 시설 유형, 문장 자연스러움을 확인합니다.
 
@@ -93,7 +86,7 @@ py .training/llama.cpp-b12502/convert_lora_to_gguf.py --base .training/base --ou
 py tools/benchmark.py --candidate models/qwen3.5-0.8b-q4.gguf --out benchmark-results/backbone-v2 --count 4
 ```
 
-새 결과 폴더에 `summary.json`과 조합별 생성 샘플이 저장됩니다. 기본 비교는 두 백본을 사용합니다. 기존 LoRA를 기준 모델에 적용하려면 `--baseline-adapter models/schema-lora.gguf`를 추가합니다.
+새 결과 폴더에 `summary.json`과 조합별 생성 샘플이 저장됩니다. 이전 Qwen LoRA를 비교할 때는 `--baseline`에 해당 Qwen GGUF의 경로를, `--baseline-adapter`에 어댑터 경로를 함께 지정합니다.
 
 같은 모델에서 레코드 전체와 필드 단위 생성을 비교하려면 아래와 같이 실행합니다. `--case`를 생략하면 전체 스키마로 평가합니다.
 

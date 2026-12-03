@@ -25,7 +25,7 @@
 - 의미를 직접 드러내는 필드명과 `text`, `value` 같은 필드명을 함께 사용한다.
 - 이름·나이·도시처럼 익숙한 필드는 설명을 생략한 예제도 포함한다. 설명이 있는 예제는 필드명과 설명을 함께 해석해야 정답이 나오도록 구성한다. 예를 들어 `name`에 “행사에 사용할 가상의 단체 이름”을 지정하면 단체명을 생성하게 한다.
 
-외부 데이터를 가공할 때는 `source_revision`, `source_id`, `license`, `domain`, `description_language` 메타데이터를 보존한다. 현재 `training/train.py`는 필드 단위 추론과 같은 `request`와 문자열 `target`, 분할용 `split_group`을 읽는다. 직접 작성한 초기 데이터는 `training/train/values.jsonl`과 `training/test/values.jsonl`에 배치했다. [학습 데이터 형식](../training/README.md)을 참고한다.
+외부 데이터를 가공할 때는 `source_revision`, `source_id`, `license`, `domain`, `description_language` 메타데이터를 보존한다. 초기 필드 학습은 `request`와 문자열 `target`, 분할용 `split_group`을 사용했다. 초기 데이터는 `training/train/values.jsonl`과 `training/test/values.jsonl`에 있다. 현재 학습 코드는 묶음 생성용 객체 정답도 읽는다. [학습 데이터 형식](../training/README.md)을 참고한다.
 
 ## 첫 데이터셋 제안
 

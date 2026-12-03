@@ -1,6 +1,6 @@
 # Colab T4에서 학습하기
 
-프로젝트 학습은 WSL Ubuntu에서 공식 Colab CLI로 관리한다. `schema-train` 세션의 GPU를 사용하고, Windows 프로젝트에서는 코드·데이터 편집과 로컬 GGUF 추론을 이어간다. 아래 명령은 현재 세션과 ADC가 유효한 상태를 기준으로 한다.
+프로젝트 학습은 WSL Ubuntu에서 공식 Colab CLI로 관리한다. 아래 명령은 `schema-train` 세션과 ADC 인증이 유효한 상태를 기준으로 한다. 이 문서의 자동 하네스와 수동 학습 예제는 기존 EXAONE 실험용이다. 공개 어댑터는 [Gemma 재현 절차](../training/README.md#공개-gemma-어댑터-재현)를 사용한다.
 
 ## 하네스로 실행
 

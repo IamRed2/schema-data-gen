@@ -2,7 +2,7 @@
 
 목표는 다양한 분야의 JSON Schema를 받아 자연스러운 테스트 레코드를 로컬에서 대량 생성하는 것이다. 한국어와 영어 설명을 읽고, 지정한 출력 언어로 필드 의미에 맞는 단어·짧은 문구·문장을 생성한다. 예를 들어 같은 `text` 필드에 물품명 설명을 주면 “주전자”, 상태 기록 설명을 주면 “주전자 손잡이에 금이 가 있습니다.”처럼 출력한다. 자료형과 범주, 길이 등 스키마 제약도 적용한다.
 
-현재 기준 모델은 Qwen3-0.6B Q4_K_M이다. 기존 2.3 MB LoRA는 학습에서 제외한 스키마에서도 형식을 맞췄지만, 어색한 한국어와 작성자 역할 혼동이 관찰됐다.
+이 문서는 초기 조사 기록이다. 당시 기준 모델은 Qwen3-0.6B Q4_K_M이었다. 기존 2.3 MB LoRA는 학습에서 제외한 스키마에서도 형식을 맞췄지만, 어색한 한국어와 작성자 역할 혼동이 관찰됐다. 현재 배포 권장 모델은 [프로젝트 README](../README.md#실행)를 참고한다.
 
 ## 관련 프로젝트
 
@@ -23,7 +23,7 @@
 
 | 백본 | 4비트 가중치 크기 | 비교 목적 |
 |---|---:|---|
-| Qwen3-0.6B | 484 MB | 현재 기준. [GGUF](https://huggingface.co/QuantFactory/Qwen3-0.6B-GGUF/blob/main/Qwen3-0.6B.Q4_K_M.gguf) |
+| Qwen3-0.6B | 484 MB | 조사 당시 기준. [GGUF](https://huggingface.co/QuantFactory/Qwen3-0.6B-GGUF/blob/main/Qwen3-0.6B.Q4_K_M.gguf) |
 | Qwen3.5-0.8B | 542 MB | 현재에 가까운 크기의 후보. [공식 모델 카드](https://huggingface.co/Qwen/Qwen3.5-0.8B) · [평가용 GGUF](https://huggingface.co/axteam/Qwen3.5-0.8B-GGUF/blob/main/Qwen3.5-0.8B-Q4_K_M.gguf) |
 | Qwen3-1.7B | 약 1.28 GB | 용량 상한을 올릴 수 있을 때의 후속 후보. [GGUF](https://huggingface.co/bartowski/Qwen_Qwen3-1.7B-GGUF) |
 

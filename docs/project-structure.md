@@ -11,14 +11,15 @@
 | `schema_generator/value_generator.py` | 스키마 순회, 객체·배열 조립, enum·const 선택, 모델 값 요청, 숫자·불리언·null 파싱, 필드 재시도와 검증 |
 | `schema_generator/llama_server_backend.py`, `schema_generator/openvino_backend.py` | GPU 모델 재사용 및 OpenVINO 추론 연결 |
 | `runtime/llama.cpp/` | 서버 없이 로컬 추론을 실행하는 실행 파일과 DLL |
-| `models/model.gguf` | 기본 Qwen3-0.6B 양자화 가중치 |
+| `models/model.gguf` | CLI가 기본으로 찾는 로컬 GGUF 경로. 배포 권장 모델은 Gemma 4 E2B IT QAT Q4_0 |
 | `models/schema-lora.gguf` | 이전 레코드 단위 학습으로 만든 초기 LoRA. 새 값 단위 학습 결과는 별도 경로에 생성 |
 | `models/qwen3.5-0.8b-q4.gguf` | 비교용 백본 가중치 |
 | `examples/` | 사용자가 CLI로 실행할 예제 스키마 |
 | `outputs/` | 생성 결과 파일 |
 | `tools/benchmark.py` | 같은 스키마·언어·시드에서 두 모델이나 실행 방식을 비교 |
+| `tools/check.py` | 구조·모델 점검과 스키마당 100건 출시 검증 |
 | `benchmark-results/` | 이전 비교 결과와 생성 샘플. 이전 구현의 측정치는 당시 구현에 해당 |
-| `training/train.py` | 필드 입력을 받아 값 문자열을 예측하는 LoRA 학습, test 데이터의 토큰 손실 측정 |
+| `training/train.py` | 문자열·객체 정답으로 LoRA 또는 마지막 블록을 학습하고 평가 토큰 손실 측정 |
 | `training/prepare_data.py` | 기존 프로젝트 예제를 값 단위 데이터로 변환하고 스칼라 타입 예제를 추가 |
 | `training/train/values.jsonl` | 가중치 업데이트에 사용하는 입력·정답 |
 | `training/test/values.jsonl` | 가중치 업데이트에서 제외한 도메인의 입력·정답 |

@@ -41,7 +41,7 @@ py generate.py training/test/schemas/product-listing.en.schema.json --server-run
 
 객체 필드는 `properties`에 적힌 순서를 따릅니다. 선언된 선택 필드도 생성하며, `required`에만 있는 필드는 이름순으로 뒤에 생성합니다. 그 필드의 스키마는 `additionalProperties`를 사용합니다.
 
-배열은 `minItems`·`maxItems`를 만족하는 길이를 선택합니다. 기본 상한은 3이지만 최소 길이나 `prefixItems` 길이가 더 크면 이를 고려합니다. 각 항목에는 해당 위치의 `prefixItems`, 이후에는 `items`를 적용합니다. `uniqueItems`이면 기존 항목과 중복되는 값을 최대 세 번까지 다시 생성합니다.
+배열은 `minItems`·`maxItems`를 만족하는 길이를 선택합니다. 기본 상한은 3이지만 최소 길이나 `prefixItems` 길이가 더 크면 이를 고려합니다. 각 항목에는 해당 위치의 `prefixItems`, 이후에는 `items`를 적용합니다. `uniqueItems`가 있으면 열거형 항목은 사용하지 않은 후보에서 뽑고, 다른 항목은 중복 여부를 검사하며 최대 세 번 시도합니다. `prefixItems`가 없는 균일한 열거형 배열에서는 서로 다른 유효 후보 수로 길이 상한을 제한합니다.
 
 ## 4. 규칙 생성과 필드별 모델 입력
 

@@ -20,9 +20,9 @@ optimum-cli export openvino -m .training/base --task text-generation-with-past -
 
 위 명령은 기본 모델을 변환합니다. 학습 결과까지 OpenVINO에서 쓰려면 Hugging Face 원본에 PEFT 어댑터를 병합한 모델을 변환 입력으로 사용합니다. 기존 GGUF 어댑터는 기존 GGUF 경로에서 `--adapter`로 적용할 수 있습니다. [Intel NPU 변환 문서](https://docs.openvino.ai/2026/openvino-workflow-generative/inference-with-genai/inference-with-genai-on-npu.html)
 
-Intel AI Boost에서 장치 연산과 위 생성 명령을 실행했습니다. 실행기가 `NPU`를 표시했고 [샘플 JSON](../outputs/npu-smoke.json)이 스키마 검증을 통과했습니다. 기본 모델이 생성한 주방용품명은 `errors:123`으로 내용 조건을 충족하지 못했습니다.
+Intel AI Boost에서 장치 연산과 위 생성 명령을 실행했습니다. 실행기가 `NPU`를 표시했고 당시 로컬 출력 `outputs/npu-smoke.json`이 스키마 검증을 통과했습니다. 기본 모델이 생성한 주방용품명은 `errors:123`으로 내용 조건을 충족하지 못했습니다.
 
-Intel Arc에서도 같은 명령에 `--device gpu`를 지정해 실행했습니다. 장치 표시가 `GPU`였고 [출력 JSON](../outputs/gpu-smoke.json)이 검증을 통과했습니다. 값은 NPU 샘플과 같았습니다.
+Intel Arc에서도 같은 명령에 `--device gpu`를 지정해 실행했습니다. 장치 표시가 `GPU`였고 당시 로컬 출력 `outputs/gpu-smoke.json`이 검증을 통과했습니다. 값은 NPU 샘플과 같았습니다.
 
 ## GGUF 모델 재사용
 

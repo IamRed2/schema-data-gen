@@ -85,7 +85,7 @@ CPU용 PyTorch를 선택하려면 학습 의존성 설치 전에 아래 명령�
 py -m pip install torch --index-url https://download.pytorch.org/whl/cpu
 ```
 
-학습은 Hugging Face 형식의 Qwen3-0.6B 원본 가중치를 사용합니다. `.training/base/`에 `config.json`, `model.safetensors`, `tokenizer.json`, `tokenizer_config.json`을 준비합니다. 추론용 4비트 `models/model.gguf`와 별도의 학습 입력입니다.
+아래의 초기 Qwen 학습 예제는 Hugging Face 형식의 Qwen3-0.6B 원본 가중치를 사용합니다. `.training/base/`에 `config.json`, `model.safetensors`, `tokenizer.json`, `tokenizer_config.json`을 준비합니다. 배포한 Gemma 어댑터를 다시 학습하려면 [공개 Gemma 어댑터 재현](#공개-gemma-어댑터-재현)을 참고합니다.
 
 ## 실행
 
@@ -120,7 +120,7 @@ py training/train.py --steps 48 --out .training/value-adapter-v1
 
 Colab Tesla T4에서는 `--device cuda --precision fp16`으로 고정 가중치를 FP16으로 불러오고 학습 가중치에는 FP32와 그래디언트 스케일링을 사용합니다. `--gradient-checkpointing`은 역전파에서 중간 연산을 다시 수행해 GPU 메모리 사용량을 줄입니다.
 
-Gemma 고객 문의 실험에서는 `training/grouped_support.py --extra-source training/source/support-ticket-requests-v2.json --out <새 폴더>`로 기본 학습 36행에 새 상황 24행을 추가합니다. 새 상황은 언어별로 지정된 우선순위 하나를 사용합니다. 학습은 Colab T4에서 이전과 같은 36스텝, 배치 크기 2, 학습률 0.0001로 실행합니다.
+Gemma 고객 문의 데이터는 `training/grouped_support.py --extra-source training/source/support-ticket-requests-v2.json --out <새 폴더>`로 기본 학습 36행에 새 상황 24행을 추가합니다. 새 상황은 언어별로 지정된 우선순위 하나를 사용합니다. 초기 데이터 확장 비교에는 36스텝, 배치 크기 2, 학습률 0.0001을 사용했습니다.
 
 GGUF 비교에서 `training/evaluate_grouped_support.py --compare-adapters`에 기본 모델과 이전·후보 어댑터를 전달하면 세 모델이 같은 생성 입력을 사용합니다. `--seed 73 --seed 2026 --seed 9001 --heldout-seed 42`는 언어마다 기존 30건과 학습에 포함되지 않은 문제 설명 6건을 비교합니다. 결과 JSONL에서 `heldout`으로 추가 사례를 식별할 수 있습니다.
 
@@ -153,3 +153,17 @@ py generate.py examples/person.schema.json --adapter models/schema-value-lora.gg
 ```
 
 변환 도구를 다른 위치에 준비했다면 해당 경로로 바꿉니다. 새 어댑터는 기존 기본 GGUF와 함께 사용합니다.
+
+## 공개 Gemma 어댑터 재현
+
+Colab T4에 [Gemma 4 E2B IT QAT 비양자화 원본](https://huggingface.co/google/gemma-4-E2B-it-qat-q4_0-unquantized)을 `/content/gemma-base`에 준비합니다. 공개 `v0.1.0` 어댑터는 학습 60행, 검증 6행, 36스텝, 배치 크기 2, 학습률 **0.00003**으로 학습했습니다. 프로젝트 루트에서 아래 명령을 실행합니다. Colab Linux에서는 `python`으로 실행합니다.
+
+재현에 사용한 Colab 환경은 PyTorch 2.14.1+cu130, Transformers 5.22.1, PEFT 0.21.2, torchao 0.18.0입니다. 기존 `training/requirements.txt`의 Transformers 4.x 설정은 초기 백본 실험용입니다. GGUF 변환 스크립트는 llama.cpp b12502 소스에서 준비합니다.
+
+```bash
+python training/grouped_support.py --extra-source training/source/support-ticket-requests-v2.json --out /content/gemma-data
+python training/train.py --base /content/gemma-base --data /content/gemma-data/train.jsonl --test-data /content/gemma-data/test.jsonl --out /content/gemma-adapter --device cuda --precision fp16 --gradient-checkpointing --steps 36 --batch-size 2 --learning-rate 0.00003
+python /content/llama.cpp-b12502/convert_lora_to_gguf.py --base /content/gemma-base --outtype f16 --outfile /content/adapter-lr.gguf /content/gemma-adapter
+```
+
+변환 후 어댑터는 [Gemma QAT Q4_0 GGUF](https://huggingface.co/google/gemma-4-E2B-it-qat-q4_0-gguf)와 함께 사용합니다. [공개 모델 카드](https://huggingface.co/amugerna/schema-data-gen-gemma4-e2b/tree/v0.1.0)에서 가중치와 평가 결과를 확인할 수 있습니다.
