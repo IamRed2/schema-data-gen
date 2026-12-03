@@ -2,6 +2,10 @@
 
 현재 버전은 **0.1.0**입니다.
 
+## 라이선스
+
+이 저장소의 코드는 [Apache License 2.0](LICENSE)을 따릅니다. 배포한 LoRA 어댑터와 Google의 Gemma 기본 모델에도 Apache-2.0이 적용됩니다. [LoRA 모델 카드](https://huggingface.co/amugerna/schema-data-gen-gemma4-e2b/tree/v0.1.0) · [Gemma 모델 카드](https://huggingface.co/google/gemma-4-E2B-it-qat-q4_0-gguf)
+
 필드의 `description`과 같은 레코드 안의 다른 필드를 참고해 합성 데이터를 생성합니다. 스키마 설명은 한국어와 영어로 작성할 수 있으며, 생성할 자연어 값의 언어는 `--language ko` 또는 `--language en`으로 지정합니다.
 
 필드를 생성할 때는 스키마의 제목·설명과 일부 필드의 경로·타입·설명을 요약해 함께 전달합니다. 모델은 전체 레코드의 용도를 참고할 수 있고, 이미 생성한 값은 기존과 같이 별도의 문맥으로 전달합니다.
