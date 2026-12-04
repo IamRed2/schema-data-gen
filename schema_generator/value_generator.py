@@ -65,11 +65,19 @@ def check_supported(schema, path="$"):
         kinds = [kinds]
     if set(kinds) - TYPES:
         raise ValueError(f"{path}: unsupported type.")
-    for name, child in schema.get("properties", {}).items():
-        check_supported(child, f"{path}.{name}")
-    for index, child in enumerate(schema.get("prefixItems", [])):
+    properties = schema.get("properties", {})
+    for name in schema.get("required", []):
+        if name in properties:
+            check_supported(properties[name], f"{path}.{name}")
+    prefix = schema.get("prefixItems", [])
+    maximum_items = schema.get("maxItems")
+    reaches_items = maximum_items is None or maximum_items > len(prefix)
+    for index, child in enumerate(prefix[:maximum_items]):
+        if child is False:
+            reaches_items = False
+            break
         check_supported(child, f"{path}[{index}]")
-    if "items" in schema and schema["items"] is not False:
+    if reaches_items and "items" in schema and schema["items"] is not False:
         check_supported(schema["items"], f"{path}[]")
     if isinstance(schema.get("additionalProperties"), dict):
         check_supported(schema["additionalProperties"], path + ".*")
@@ -108,6 +116,10 @@ def sample_bounded_number(validator, kind, sampler):
     else:
         exclusive_upper = None
     multiple = schema.get("multipleOf")
+    if lower is not None and upper is not None and (
+        lower > upper or (lower == upper and (exclusive_lower is not None or exclusive_upper is not None))
+    ):
+        raise ValueError("Numeric bounds cannot be satisfied.")
     if lower is None and upper is None and multiple is None:
         return None
     step = Fraction(str(multiple)) if multiple is not None else Fraction(1)
@@ -131,6 +143,8 @@ def sample_bounded_number(validator, kind, sampler):
                 value = int(number) if number.denominator == 1 else float(number)
                 if validator.is_valid(value):
                     return value
+        else:
+            raise ValueError("Numeric bounds contain no allowed multiple.")
     else:
         first = math.nextafter(lower, math.inf) if exclusive_lower is not None else lower
         last = math.nextafter(upper, -math.inf) if exclusive_upper is not None else upper
@@ -276,10 +290,36 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
     reference_date = reference_date if reference_date is not None else date.today()
     schema_context = summarize_schema(validator.schema)
 
+    def unused_choices(child, used):
+        spec = child.schema
+        if spec is False:
+            return []
+        if spec is True:
+            return None
+        if "const" in spec:
+            candidates = [spec["const"]]
+        elif "enum" in spec:
+            candidates = spec["enum"]
+        elif spec.get("type") == "boolean":
+            candidates = [False, True]
+        elif spec.get("type") == "null":
+            candidates = [None]
+        else:
+            return None
+        choices = []
+        for value in candidates:
+            if child.is_valid(value) and not any(
+                child.evolve(schema={"const": value}).is_valid(other) for other in (*used, *choices)
+            ):
+                choices.append(value)
+        return choices
+
     def build(current, name, path, context, depth=0, parent_description=None, siblings=None):
         if depth > 32:
             raise ValueError(f"{path}: maximum generation depth exceeded.")
         schema = current.schema
+        if schema is False:
+            raise ValueError(f"{path}: a false schema cannot generate a value.")
         if schema is True:
             schema = {}
         if "const" in schema:
@@ -294,18 +334,40 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
         if kind is None:
             kind = "object" if "properties" in schema else "array" if "items" in schema or "prefixItems" in schema else "string"
         if isinstance(kind, list):
-            kind = sampler.choice(kind)
+            first = sampler.choice(kind)
+            for alternative in (first, *(item for item in kind if item != first)):
+                branch = current.evolve(schema={**schema, "type": alternative})
+                try:
+                    value = build(branch, name, path, context, depth, parent_description, siblings)
+                    branch.validate(value)
+                    return value
+                except (ValueError, ValidationError, RuntimeError) as error:
+                    failure = error
+            raise ValueError(f"{path}: no type alternative could be generated: {failure}") from failure
         if kind == "object":
             result = {}
             properties = schema.get("properties", {})
-            extra_names = set(schema.get("required", [])) - properties.keys()
+            required = set(schema.get("required", []))
+            name_validator = current.evolve(schema=schema.get("propertyNames", True))
+            forbidden = sorted(key for key in required if not name_validator.is_valid(key))
+            if forbidden:
+                raise ValueError(f"{path}: required property {forbidden[0]!r} violates propertyNames.")
+            properties = {key: spec for key, spec in properties.items() if name_validator.is_valid(key)}
+            additional = schema.get("additionalProperties", {})
+            minimum_properties = schema.get("minProperties", 0)
+            maximum_properties = schema.get("maxProperties")
+            if maximum_properties is not None and minimum_properties > maximum_properties:
+                raise ValueError(f"{path}: minProperties is greater than maxProperties.")
+            if maximum_properties is not None and len(required) > maximum_properties:
+                raise ValueError(f"{path}: maxProperties is smaller than the required property count.")
+            extra_names = required - properties.keys()
             output_order = [*properties, *sorted(extra_names)]
             children = [*generation_order(properties), *sorted(extra_names)]
             text_fields = {
                 key: spec for key, spec in properties.items()
                 if isinstance(spec, dict) and spec.get("type") == "string" and spec.get("description")
                 and not spec.keys() & {"const", "enum", "format", "pattern", "x-context-fields"}
-            } if shared_facts else {}
+            } if shared_facts and (maximum_properties is None or len(children) <= maximum_properties) else {}
             if len(text_fields) >= 2:
                 fixed_fields = [
                     key for key in children if isinstance(spec := properties.get(key), dict)
@@ -318,6 +380,10 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
             for child_name in children:
                 if child_name in result:
                     continue
+                optional = child_name not in required
+                if optional and maximum_properties is not None:
+                    if len(result.keys() | required) >= maximum_properties:
+                        continue
                 if child_name in text_fields and len(text_fields) >= 2:
                     known = {key: value for key, value in (context | result).items()
                              if isinstance(value, (str, int, float, bool)) or value is None}
@@ -326,13 +392,40 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
                         text_fields = {}
                         if child_name in result:
                             continue
-                child_schema = properties.get(child_name, schema.get("additionalProperties", {}))
+                child_schema = properties.get(child_name, additional)
                 child = current.evolve(schema=child_schema)
-                result[child_name] = build(
-                    child, child_name, f"{path}.{child_name}", context | result,
-                    depth + 1, schema.get("description"), properties,
-                )
-            ordered = {key: result[key] for key in output_order}
+                child_path = f"{path}.{child_name}"
+                try:
+                    if optional:
+                        check_supported(child_schema, child_path)
+                    value = build(child, child_name, child_path, context | result,
+                                  depth + 1, schema.get("description"), properties)
+                    child.validate(value)
+                except (ValueError, ValidationError, RuntimeError):
+                    if not optional:
+                        raise
+                else:
+                    result[child_name] = value
+            ordered = {key: result[key] for key in output_order if key in result}
+            if len(ordered) < minimum_properties and additional is not False:
+                child = current.evolve(schema=additional)
+                check_supported(additional, path + ".*")
+                names = unused_choices(name_validator, ())
+                if names is None:
+                    digits = str.maketrans("0123456789", "abcdefghij")
+                    names = (candidate for index in range(minimum_properties + len(properties) + 16)
+                             for candidate in (f"field{index}", "field" + str(index).translate(digits)))
+                for key in names:
+                    if len(ordered) >= minimum_properties:
+                        break
+                    if (not isinstance(key, str) or key in schema.get("properties", {})
+                            or key in ordered or not name_validator.is_valid(key)):
+                        continue
+                    if child.is_valid(None):
+                        ordered[key] = None
+                    else:
+                        ordered[key] = build(child, key, f"{path}.{key}", context | ordered, depth + 1,
+                                             schema.get("description"), properties)
             current.validate(ordered)
             return ordered
         if kind == "array":
@@ -340,18 +433,16 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
             prefix = schema.get("prefixItems", [])
             default_maximum = max(minimum, len(prefix), 3)
             maximum = schema.get("maxItems", default_maximum)
+            first_forbidden = next((index for index, item in enumerate(prefix) if item is False), len(prefix))
+            if first_forbidden < len(prefix):
+                maximum = min(maximum, first_forbidden)
             if schema.get("items") is False:
                 maximum = min(maximum, len(prefix))
             item_schema = schema.get("items")
-            if schema.get("uniqueItems") and not prefix and isinstance(item_schema, dict) and "enum" in item_schema:
-                item_validator = current.evolve(schema=item_schema)
-                available = []
-                for option in item_schema["enum"]:
-                    if item_validator.is_valid(option) and not any(
-                        current.evolve(schema={"const": used}).is_valid(option) for used in available
-                    ):
-                        available.append(option)
-                maximum = min(maximum, len(available))
+            if schema.get("uniqueItems") and not prefix and isinstance(item_schema, dict):
+                available = unused_choices(current.evolve(schema=item_schema), ())
+                if available is not None:
+                    maximum = min(maximum, len(available))
             if maximum < minimum:
                 raise ValueError(f"{path}: array bounds cannot be satisfied.")
             length = sampler.randint(minimum, min(maximum, max(minimum, len(prefix), 3)))
@@ -359,13 +450,15 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
             for index in range(length):
                 child_schema = prefix[index] if index < len(prefix) else schema.get("items", {})
                 child = current.evolve(schema=child_schema)
-                if schema.get("uniqueItems") and isinstance(child_schema, dict) and "enum" in child_schema:
-                    remaining = [option for option in child_schema["enum"] if child.is_valid(option) and all(
-                        not current.evolve(schema={"const": used}).is_valid(option) for used in result
-                    )]
-                    if not remaining:
-                        raise ValueError(f"{path}: no unused enum value satisfies the array item schema.")
-                    child = child.evolve(schema={**child_schema, "enum": remaining})
+                if schema.get("uniqueItems"):
+                    remaining = unused_choices(child, result)
+                    if remaining is not None:
+                        if remaining:
+                            result.append(sampler.choice(remaining))
+                            continue
+                        if index >= minimum:
+                            break
+                        raise ValueError(f"{path}: no unused value satisfies the array item schema.")
                 for attempt in range(3):
                     value = build(
                         child, name, f"{path}[{index}]", context, depth + 1, schema.get("description")
@@ -375,12 +468,20 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
                     ):
                         break
                 else:
+                    if index >= minimum:
+                        break
                     raise ValueError(f"{path}: could not generate unique array items.")
                 result.append(value)
             current.validate(result)
             return result
 
         if kind == "string":
+            maximum_length = schema.get("maxLength")
+            if maximum_length is not None and schema.get("minLength", 0) > maximum_length:
+                raise ValueError(f"{path}: minLength is greater than maxLength.")
+            if maximum_length == 0:
+                current.validate("")
+                return ""
             candidate = sample_formatted_string(current, name, context, reference_date, sampler)
             if candidate is not None:
                 return candidate
@@ -469,7 +570,7 @@ def generate_values(validator, count, language, runner, model, adapter=None, see
                         validate_customer_message(value, field_description)
                     validate_support_topic(value, field_description, known | values, language)
                 return values
-            except (ValueError, ValidationError) as error:
+            except (ValueError, ValidationError, RuntimeError) as error:
                 request["previous_validation_error"] = error.message if isinstance(error, ValidationError) else str(error)
         return {}
 

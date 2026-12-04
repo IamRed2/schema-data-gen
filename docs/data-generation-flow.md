@@ -39,9 +39,9 @@ py generate.py training/test/schemas/product-listing.en.schema.json --server-run
 | 스칼라 타입 | 정형 값은 Python에서 먼저 생성. 다른 값은 모델에 요청하고 Python이 파싱 |
 | 타입 목록 | 목록에서 타입 하나를 난수 선택 |
 
-객체 필드는 `properties`에 적힌 순서를 따릅니다. 선언된 선택 필드도 생성하며, `required`에만 있는 필드는 이름순으로 뒤에 생성합니다. 그 필드의 스키마는 `additionalProperties`를 사용합니다.
+출력 필드는 `properties`에 적힌 순서를 따릅니다. `maxProperties`에 걸리거나, 이름이 `propertyNames`에 맞지 않거나, 값을 생성할 수 없는 선택 필드는 생략합니다. `required`에만 있는 필드는 `additionalProperties` 스키마를 사용합니다. `minProperties`를 채우기 위해 추가 필드가 필요하면 허용된 이름이나 생성기가 준비한 이름 후보를 시도합니다. 복잡한 이름 패턴을 만족하는 이름을 찾지 못하면 최종 객체 검증에서 오류가 납니다.
 
-배열은 `minItems`·`maxItems`를 만족하는 길이를 선택합니다. 기본 상한은 3이지만 최소 길이나 `prefixItems` 길이가 더 크면 이를 고려합니다. 각 항목에는 해당 위치의 `prefixItems`, 이후에는 `items`를 적용합니다. `uniqueItems`가 있으면 열거형 항목은 사용하지 않은 후보에서 뽑고, 다른 항목은 중복 여부를 검사하며 최대 세 번 시도합니다. `prefixItems`가 없는 균일한 열거형 배열에서는 서로 다른 유효 후보 수로 길이 상한을 제한합니다.
+배열은 `minItems`·`maxItems`를 만족하는 길이를 선택합니다. 기본 상한은 3이지만 최소 길이나 `prefixItems` 길이가 더 크면 이를 고려합니다. 각 항목에는 해당 위치의 `prefixItems`, 이후에는 `items`를 적용합니다. `uniqueItems`가 있으면 열거형·상수·불리언·null 항목은 사용하지 않은 후보에서 뽑고, 다른 항목은 중복 여부를 검사하며 최대 세 번 시도합니다. `prefixItems`가 없는 균일한 배열에서 가능한 값이 유한하면 후보 수로 길이 상한을 제한합니다. 중복 없는 값을 더 만들 수 없어도 최소 길이를 채웠으면 배열을 반환합니다.
 
 ## 4. 규칙 생성과 필드별 모델 입력
 
